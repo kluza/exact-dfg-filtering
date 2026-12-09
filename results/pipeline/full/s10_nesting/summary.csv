@@ -1,0 +1,15 @@
+dataset,k_min,k_max,budgets,pairs,nested,not_nested,removed_median,removed_max
+example-01,13,18,6,5,4,1,0.0,1
+example-02,13,18,6,5,4,1,0.0,1
+Logboek-3-casus-UWI,16,21,6,5,4,1,0.0,2
+Road-Traffic-Fine-Management-Process,12,19,8,7,4,3,0.0,3
+Sepsis-Cases-Event-Log,18,27,10,9,3,6,2.0,6
+BPIC-2012,26,39,14,13,7,6,0.0,3
+Hospital-Billing-Event-Log,19,30,12,11,5,6,1.0,6
+Conformance-Checking-Challenge-2019,30,46,17,16,12,4,0.0,5
+BPIC-2017-Application-log,28,42,15,14,6,8,1.0,10
+BPIC-2019,43,66,24,23,14,9,0.0,8
+BPIC-2020-Permit-Log,55,79,25,24,7,17,1.0,10
+BPIC-2018,42,64,23,22,9,13,1.0,12
+BPIC-2014-Detail-Incident-Activity,41,61,21,20,13,7,0.0,15
+BPIC-2011,824,939,116,115,86,29,0.0,3

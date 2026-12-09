@@ -1,0 +1,14 @@
+{"dfgx_version": "1.0.0", "exact_code": "c99b62e106c664f39b91c97d3ee2c629197fd4da7af57d32089cfd6336b57020", "format": "dfgx-front/1", "highs_version": "1.15.1", "machine": {"cpu_count": 8, "machine": "arm64", "processor": "arm", "system": "Darwin"}, "min_weight": 1, "model_hash": "e61ab3ff8f1fb1ac8cecb2a45314bd16042de1e80a4bb0489af60ce924b5b637", "n_edges": 77, "n_vertices": 13, "solver": {"mip_abs_gap": 0.0, "mip_rel_gap": 0.0, "random_seed": 0, "threads": 1, "tighten": true}, "w_full": 707534}
+{"W": 531861, "certified": true, "dual_bound": 7958559.0, "k": 12, "node_count": 1, "source": "kmin_lexico", "time_build": 0.0002925419248640537, "time_run": 0.012192334048449993}
+{"W": 595369, "certified": true, "dual_bound": 595369.0, "k": 13, "node_count": 1, "source": "fixed_k", "time_build": 0.00030375015921890736, "time_run": 0.008104040985926986}
+{"W": 643674, "certified": true, "dual_bound": 643674.0, "k": 14, "node_count": 1, "source": "fixed_k", "time_build": 0.00030091707594692707, "time_run": 0.010317541193217039}
+{"W": 664429, "certified": true, "dual_bound": 664429.0, "k": 15, "node_count": 1, "source": "fixed_k", "time_build": 0.00030233385041356087, "time_run": 0.011189375072717667}
+{"W": 683050, "certified": true, "dual_bound": 683050.0, "k": 16, "node_count": 1, "source": "fixed_k", "time_build": 0.00029624998569488525, "time_run": 0.007041000062599778}
+{"W": 686952, "certified": true, "dual_bound": 686952.0, "k": 17, "node_count": 1, "source": "fixed_k", "time_build": 0.000297625083476305, "time_run": 0.008772458881139755}
+{"W": 690843, "certified": true, "dual_bound": 690843.0, "k": 18, "node_count": 1, "source": "fixed_k", "time_build": 0.00030095805414021015, "time_run": 0.007935249945148826}
+{"W": 694390, "certified": true, "dual_bound": 694390.0, "k": 19, "node_count": 1, "source": "fixed_k", "time_build": 0.000295375008136034, "time_run": 0.007765458198264241}
+{"W": 697690, "certified": true, "dual_bound": 697690.0, "k": 20, "node_count": 1, "source": "fixed_k", "time_build": 0.00029816688038408756, "time_run": 0.007747292052954435}
+{"W": 700834, "certified": true, "dual_bound": 700834.0, "k": 21, "node_count": 1, "source": "fixed_k", "time_build": 0.0003036661073565483, "time_run": 0.007967458106577396}
+{"W": 702372, "certified": true, "dual_bound": 702372.0, "k": 22, "node_count": 1, "source": "fixed_k", "time_build": 0.00029775011353194714, "time_run": 0.007872916990891099}
+{"W": 703531, "certified": true, "dual_bound": 703531.0, "k": 23, "node_count": 1, "source": "fixed_k", "time_build": 0.00030095805414021015, "time_run": 0.0065612089820206165}
+{"W": 704189, "certified": true, "dual_bound": 704189.0, "k": 24, "node_count": 1, "source": "fixed_k", "time_build": 0.0002995419781655073, "time_run": 0.0064752919133752584}

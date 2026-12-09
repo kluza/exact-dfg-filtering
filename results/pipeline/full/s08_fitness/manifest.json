@@ -1,0 +1,98 @@
+{
+ "stage": "s08_fitness",
+ "key": "cec694b223abac99408ac6e37aad826fdb3154d7985ef48d78693687e98a9af1",
+ "key_parts": {
+  "stage": "s08_fitness",
+  "version": 1,
+  "code": "4b2d29c6160c80d85c61d4128cc9fad7226bec4a8def4d9fd36120da3c37b994",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "48cc077f59eb3d649446bdc7c2b13823d57d47b71de82f5a3a7eb643e4142fad",
+  "depends": {
+   "s02_facts": "7ff13eba565848edaa50731bd963df5d71e55379c7e21511dd9adb2c93981608",
+   "s03_heuristics": "10084922c1a48bafd81b02706f2e3852d56a2036730af248e15e59eccdffe1cd",
+   "s04_kmin": "d83bc004d7fbfa1cef247b0fd111ac9a3ffe41a2a5c4673246bcbc720d5c9e90",
+   "s06_knee": "b90be76775e445c324e52f4b7fe395098f4dfe20a159d534df1f5bf7b912a268",
+   "s07_equal_budget": "36e2a066e4422ad374ad0e4af9efb8aee9ad4a0bb80f41ea80a8680ee4039a07"
+  },
+  "data": {
+   "data/dfgs/real-life/Logboek-3-casus-UWI-full.tgf": "5d7f9bdc729ee40d523132c95312561f466f30dd8a73abe25a3b4c4cb6f9634a",
+   "event_logs/UTI_Cases.xes": "3445ac81752c1b26cda564ebadbb5d40de755571d9473caf185d1c9b3bc78e85",
+   "data/dfgs/real-life/Road-Traffic-Fine-Management-Process-full.tgf": "7420d3ce32f0e22e765299186d7e933811a9b4316d4ffdfc70634eac7c1fa0fb",
+   "event_logs/Road_Traffic.xes": "283c0de1ceab52f8e5727e5fc45364df67dcc820a15e93068de398baaddb280e",
+   "data/dfgs/real-life/Sepsis-Cases-Event-Log-full.tgf": "a557ce7ae126c5e7cff90c2c6f3fe59b259d8e8eda7e220e9e48b2f12d30b66d",
+   "event_logs/Sepsis_Cases.xes": "b501d2063678b9471e3cb1be04d961f924ae5be6ecc8154701bb57a24c7ae0ab",
+   "data/dfgs/real-life/Hospital-Billing-Event-Log-full.tgf": "79f50e8431093dc0c7cda7c8db730000f3fdcec3e42f93425d5a22e56f1277e8",
+   "event_logs/Hospital_Billing.xes": "8f8d3b25f089b23458f0e01b36f8237b49c33e1ed1b70bd23c2f220c6889569f",
+   "data/dfgs/real-life/BPIC-2012-full.tgf": "4f0ed873c0d4193e2dfa918d781c794d2501c5d299e9bae6e86a70f27caec665",
+   "event_logs/BPIC_2012.xes": "a5927a3dd02b13c0eb39b0208c3332eb305ad54b9d911b452aa5f92beca7889f",
+   "data/dfgs/real-life/BPIC-2017-Application-log-full.tgf": "1ffc0940d6e9b147c0baa8431dd50692c72d651614037b66a5d365bc95951172",
+   "event_logs/BPIC_2017.xes.gz": "183c5e5189282779c811c78c33ff936351b3dd201165d612211fc220936f8249",
+   "data/dfgs/real-life/Conformance-Checking-Challenge-2019-full.tgf": "ecabe8fca64fc9b13857ba89b64e00ab485663f535f3a11a0c4c550b98184ec7",
+   "event_logs/CCC_2019.xes": "6f8120d7dd2553c22824936f9fe79f55e93308c39ce3f739f91468d136be04c3",
+   "data/dfgs/real-life/BPIC-2014-Detail-Incident-Activity-full.tgf": "b5b553337152914a449fd9a1131fc64e80ccd68ec3ae06001a1e6fba2d73fed3",
+   "event_logs/BPIC_2014.xes": "16a6a811d41d49a44c919d057027c7ec7d4747a700ea377b7bf3bb8b30fafeb2",
+   "data/dfgs/real-life/BPIC-2018-full.tgf": "9ed59cc2d62de7e336823832ba057c031c89da15af2a465125c869d5ba194de8",
+   "event_logs/BPIC_2018.xes": "17bbef2a758f4ff403acf07511985ca06b6fa15b0ed8e0c301bd83f578bc5c7c",
+   "data/dfgs/real-life/BPIC-2019-full.tgf": "ce7e8f25ba9f0892a1851fcb79ff8db85b827103a1555a1242218450976a8138",
+   "event_logs/BPIC_2019.xes": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
+   "data/dfgs/real-life/BPIC-2020-Permit-Log-full.tgf": "6094a9252bb9001c9cd5f4c3f19d1a2ff6c5521bab1dc8c0063dc5512264ee07",
+   "event_logs/BPIC_2020.xes": "6d86bd098594f30781a00c126f285063d28f92481d5e04bb6244de782b7f6593",
+   "data/dfgs/real-life/BPIC-2015-municipality-1-full.tgf": "f6bf2454895e6b16b9519d1d47012c1a46fbc6a0b0c9c0bb15d314f1b79fcbab",
+   "event_logs/BPIC_2015_Mun1.xes": "7591f70d4a4d536ead76a56c2fa493fbe22bf2ec7e06c8ddd29da79bd666e516",
+   "data/dfgs/real-life/BPIC-2011-full.tgf": "6adf2db065a38e24940da6296d0b5cfff6de33b2af34569c4162964147dec87d",
+   "event_logs/Hospital_Log_2011.xes": "b502e234d8ba3a0904909b8912cff5cf70e4c806a13293fa2eb3e2cdfd362b96"
+  }
+ },
+ "overrides": {},
+ "started": "2026-11-14T09:04:06+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "logs": 13,
+  "logs_missing": [],
+  "logs_failing_gate": [],
+  "self_loops": "none",
+  "models": 292,
+  "ok": {
+   "none": 292,
+   "restore": 292
+  },
+  "timeouts": {
+   "none": 0,
+   "restore": 0
+  },
+  "workers": 4
+ },
+ "finished": "2026-11-14T09:04:10+00:00",
+ "seconds": 3.972,
+ "outputs": {
+  "fitness.csv": "c94772978a88ece215f5ee912a64a6979e76b3047684dd4dc724bd24f457b751",
+  "fitness_alt.csv": "97f043ad361951b3063d76e038126aaf02c6ff50cd2310ced3e6c6fd3921c1c1",
+  "logs.csv": "2ecb304c2e4235d19ca8336a0513fd714d08ac04d41cb891415dfb98379c717c",
+  "models.csv": "3f6d7a67af6abfa5e3771bf74e11aa741a5d1ee28b3759fcac1bc466b2e282c7",
+  "slots.csv": "6dfa67b89d9dc6b9fd737b197527a365e709258e0f9882bcf39ea90ca682750a"
+ },
+ "outputs_digest": "de0eee6922c54c9641fb2f0d723163a047f9f8f7e6f48a4b081ff766aeefaf16"
+}

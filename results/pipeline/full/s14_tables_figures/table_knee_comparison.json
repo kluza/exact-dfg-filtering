@@ -1,0 +1,341 @@
+{
+ "blocks": [
+  {
+   "control": "OKnee3",
+   "rows": [
+    {
+     "model": "G",
+     "size": {
+      "fraction": "-35/496"
+     },
+     "smaller": 10,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 9,
+      "ties": 1,
+      "losses": 3,
+      "median_difference": {
+       "fraction": "1003014750504657404690955898343093/12315847914388199656610094960000000"
+      },
+      "r": 0.641025641,
+      "p_holm": {
+       "fraction": "107/512"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 3,
+      "ties": 1,
+      "losses": 3,
+      "median_difference": {
+       "fraction": "0/1"
+      },
+      "r": 0.1428571429,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "TWE",
+     "size": {
+      "fraction": "-269/1121"
+     },
+     "smaller": 11,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 2,
+      "ties": 1,
+      "losses": 10,
+      "median_difference": {
+       "fraction": "-298091206725968620126130679203/5403689851477016900111631320000"
+      },
+      "r": -0.7435897436,
+      "p_holm": {
+       "fraction": "129/1024"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "71732181943253/4503599627370496"
+      },
+      "r": 0.3333333333,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "TWE+G",
+     "size": {
+      "fraction": "-2/33"
+     },
+     "smaller": 10,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 9,
+      "ties": 1,
+      "losses": 3,
+      "median_difference": {
+       "fraction": "1003014750504657404690955898343093/12315847914388199656610094960000000"
+      },
+      "r": 0.5897435897,
+      "p_holm": {
+       "fraction": "107/512"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "79824961322453/4503599627370496"
+      },
+      "r": 0.3333333333,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "SMf",
+     "size": {
+      "fraction": "-101/385"
+     },
+     "smaller": 12,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 2,
+      "ties": 1,
+      "losses": 10,
+      "median_difference": {
+       "fraction": "-38033874882486688405688032426432452655842325199267535837221811522054679/471225405474281681204418558278004076478765822958476494512012648614136000"
+      },
+      "r": -0.8461538462,
+      "p_holm": {
+       "fraction": "49/1024"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 5,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "196344144523213/9007199254740992"
+      },
+      "r": 0.4285714286,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "SMf+G",
+     "size": {
+      "fraction": "-34/495"
+     },
+     "smaller": 10,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 9,
+      "ties": 1,
+      "losses": 3,
+      "median_difference": {
+       "fraction": "1003014750504657404690955898343093/12315847914388199656610094960000000"
+      },
+      "r": 0.641025641,
+      "p_holm": {
+       "fraction": "107/512"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 5,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "79824961322453/4503599627370496"
+      },
+      "r": 0.4285714286,
+      "p_holm": null
+     }
+    }
+   ],
+   "n_logs": 13,
+   "n_prec": 7
+  },
+  {
+   "control": "OKnee4",
+   "rows": [
+    {
+     "model": "G",
+     "size": {
+      "fraction": "0/1"
+     },
+     "smaller": 6,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 11,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "3048176965954730274513040920961093926011577858666314991503029259/11685203777469115266750256008190325190906143461187807928033422400"
+      },
+      "r": 0.9487179487,
+      "p_holm": {
+       "fraction": "27/2048"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "35769997666377/4503599627370496"
+      },
+      "r": 0.1428571429,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "TWE",
+     "size": {
+      "fraction": "-205/1121"
+     },
+     "smaller": 10,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 9,
+      "ties": 1,
+      "losses": 3,
+      "median_difference": {
+       "fraction": "688056933963120257/20780990811096516000"
+      },
+      "r": 0.6923076923,
+      "p_holm": {
+       "fraction": "175/1024"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "45376936779895/9007199254740992"
+      },
+      "r": 0.2380952381,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "TWE+G",
+     "size": {
+      "fraction": "0/1"
+     },
+     "smaller": 6,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 11,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "96958770002557922633351706703690225242218817985017734940317841461/384313368681206457662008419824926250723135384945732349633099225600"
+      },
+      "r": 0.9487179487,
+      "p_holm": {
+       "fraction": "27/2048"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "35769997666377/4503599627370496"
+      },
+      "r": 0.1428571429,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "SMf",
+     "size": {
+      "fraction": "-1/5"
+     },
+     "smaller": 11,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 7,
+      "ties": 1,
+      "losses": 5,
+      "median_difference": {
+       "fraction": "695008229016385641817820097291231784879751651609622344/55553792124394559121896016780345872393977468430035806375"
+      },
+      "r": 0.4615384615,
+      "p_holm": {
+       "fraction": "107/512"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 5,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "52542413736821/2251799813685248"
+      },
+      "r": 0.7142857143,
+      "p_holm": null
+     }
+    },
+    {
+     "model": "SMf+G",
+     "size": {
+      "fraction": "0/1"
+     },
+     "smaller": 6,
+     "n": 13,
+     "fitness": {
+      "n": 13,
+      "wins": 11,
+      "ties": 1,
+      "losses": 1,
+      "median_difference": {
+       "fraction": "15249791675986801780967860336663555244438609338131885556279236967/60681058212822072262422382077619934324705587096694581521015667200"
+      },
+      "r": 0.9743589744,
+      "p_holm": {
+       "fraction": "5/512"
+      }
+     },
+     "p_ent": {
+      "n": 7,
+      "wins": 4,
+      "ties": 1,
+      "losses": 2,
+      "median_difference": {
+       "fraction": "95583146490615/4503599627370496"
+      },
+      "r": 0.1428571429,
+      "p_holm": null
+     }
+    }
+   ],
+   "n_logs": 13,
+   "n_prec": 7
+  }
+ ],
+ "holm_over": 10,
+ "n_logs": 13,
+ "n_prec": 7
+}

@@ -1,0 +1,30 @@
+1 SEH
+2 Kliniek
+3 Ontslag
+4 Huis
+5 Nazorg in andere instelling
+6 Overleden
+7 Ander ziekenhuis
+8 Onbekend
+9 Hospice
+10 Nog Opgenomen
+11 |>
+12 []
+#
+7 12 24.0
+9 12 16.0
+4 12 1330.0
+2 10 9.0
+2 3 1289.0
+5 12 205.0
+10 12 9.0
+8 12 8.0
+3 7 29.0
+3 9 16.0
+3 4 1545.0
+3 5 231.0
+3 8 9.0
+3 6 53.0
+6 12 53.0
+1 2 1301.0
+11 1 1649.0

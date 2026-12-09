@@ -1,0 +1,37 @@
+0 Admission IC
+1 Admission NC
+2 CRP
+3 ER Registration
+4 ER Sepsis Triage
+5 ER Triage
+6 IV Antibiotics
+7 IV Liquid
+8 LacticAcid
+9 Leucocytes
+10 Release A
+11 Release B
+12 Release C
+13 Release D
+14 Release E
+15 Return ER
+16 []
+17 |>
+#
+0 8 41.0
+1 12 4.0
+2 10 322.0
+2 11 19.0
+3 5 971.0
+4 7 285.0
+5 4 905.0
+6 0 46.0
+7 6 501.0
+8 14 1.0
+9 13 11.0
+10 9 1.0
+11 1 1.0
+12 16 19.0
+13 16 14.0
+14 15 1.0
+15 2 3.0
+17 3 995.0

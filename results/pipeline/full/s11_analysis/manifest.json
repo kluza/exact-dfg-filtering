@@ -1,0 +1,70 @@
+{
+ "stage": "s11_analysis",
+ "key": "d1dfb21ed2256d5a53f07362b6ea35d4efceb6393c7ab75f8cdebbb8dd3bac6e",
+ "key_parts": {
+  "stage": "s11_analysis",
+  "version": 1,
+  "code": "f48f88f8e5d5600b33e39afb50c10b11a4428dab5e102eea384be26dd7164a4b",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "d1eedb139f3d7a914008883261605fd803c3fe3d9fdffebb2fc2aa661ce3228b",
+  "depends": {
+   "s03_heuristics": "10084922c1a48bafd81b02706f2e3852d56a2036730af248e15e59eccdffe1cd",
+   "s07_equal_budget": "36e2a066e4422ad374ad0e4af9efb8aee9ad4a0bb80f41ea80a8680ee4039a07",
+   "s08_fitness": "de0eee6922c54c9641fb2f0d723163a047f9f8f7e6f48a4b081ff766aeefaf16",
+   "s09_entropia": "fa84430714872fef70b3aa28cc54fbc44b0ca6a4b561e559fb33d48119c3eaf3"
+  },
+  "data": {}
+ },
+ "overrides": {},
+ "started": "2026-11-14T09:04:11+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "logs": 13,
+  "fitness": "trace",
+  "self_loops": "none",
+  "fitness_logs": {
+   "OKnee3": 13,
+   "OKnee4": 13
+  },
+  "precision_logs": {
+   "OKnee3": 7,
+   "OKnee4": 7
+  },
+  "equal_budget_rows": 65,
+  "dominated": {
+   "fitness": "31/65",
+   "precision": "14/35"
+  }
+ },
+ "finished": "2026-11-14T09:04:12+00:00",
+ "seconds": 1.03,
+ "outputs": {
+  "analysis.json": "82f28be3c5d78b3beb5253999607626ef1f78dd7da5ebbef16a151b1509d2054",
+  "values.json": "fb082fa5de246d63fd165fe701f841dcbe87b71de2b5f2dbe25b1d3067c81301",
+  "values_alt.json": "fc1664f440a2baf7a0c55333a4101adb7005664e18b14253d15832010b6a7171"
+ },
+ "outputs_digest": "ef7167797c9a44a316bd6607b507ba499438211ca7e3bcd6bfe38bcef7512986"
+}

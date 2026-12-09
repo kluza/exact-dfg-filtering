@@ -1,0 +1,157 @@
+{
+ "example-01": {
+  "files": {
+   "data/dfgs/synthetic/example-01.dgf": "bf51be2e54108a3081fdb997b52eba18d038b3fb36da10ae0fce6e4b94e9b3a5"
+  },
+  "log": null
+ },
+ "example-02": {
+  "files": {
+   "data/dfgs/synthetic/example-02.dgf": "8d5785b5ec2173e6a7c09888d83d799229421788c74c970392d422503d06c9d0"
+  },
+  "log": null
+ },
+ "Logboek-3-casus-UWI": {
+  "files": {
+   "data/dfgs/real-life/Logboek-3-casus-UWI-full.tgf": "5d7f9bdc729ee40d523132c95312561f466f30dd8a73abe25a3b4c4cb6f9634a",
+   "data/paper-results/dfg/greedy/Logboek-3-casus-UWI.tgf": "fdcf58d5e617b4ff814daa63260e60bdd3c0aca8659cde1c8fe60560312ab34d",
+   "data/paper-results/dfg/two-ways-edmonds/Logboek-3-casus-UWI.tgf": "07b2dcce9d5694c76781482d941be660bde61a3763a5bf7cef8c1254b540b0ff",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/Logboek-3-casus-UWI.tgf": "292c7aa824aa92d839d81f45037cb01c80826001457f7be76fc29edaf657bdf1",
+   "data/paper-results/dfg/splitminer-filtering/Logboek-3-casus-UWI.tgf": "89752e09eec6354bb51b51cde8078920097a37d06e3202479bbeef85d6565bce",
+   "data/paper-results/dfg/splitminer-filtering-greedy/Logboek-3-casus-UWI.tgf": "d330ea2d000f3d43089685a5e0736e8281658337d74d32688532e2f1a32f44c7"
+  },
+  "log": "UTI_Cases.xes"
+ },
+ "Road-Traffic-Fine-Management-Process": {
+  "files": {
+   "data/dfgs/real-life/Road-Traffic-Fine-Management-Process-full.tgf": "7420d3ce32f0e22e765299186d7e933811a9b4316d4ffdfc70634eac7c1fa0fb",
+   "data/paper-results/dfg/greedy/Road-Traffic-Fine-Management-Process.tgf": "45ab2af89dfcf099e42f34b1fe4236b789e3acd0575f2ee41f7853eced53f8ed",
+   "data/paper-results/dfg/two-ways-edmonds/Road-Traffic-Fine-Management-Process.tgf": "45c8e92fa1ffffbf0cb271bdb6fc124141be74b6adcf4137898d1984de33fd52",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/Road-Traffic-Fine-Management-Process.tgf": "64966209d61c1e2a81be464d34ade6e4ae7e2a037a7c9202d9207803f663a20b",
+   "data/paper-results/dfg/splitminer-filtering/Road-Traffic-Fine-Management-Process.tgf": "d3d6117c2afc659511acd1c3640d9b822e51c6367145b690c1aaf5c3d585fc78",
+   "data/paper-results/dfg/splitminer-filtering-greedy/Road-Traffic-Fine-Management-Process.tgf": "a457b80052708350b81fb2b40d0eaa8efc0c2b2133698c696565d2e05442f8d2"
+  },
+  "log": "Road_Traffic.xes"
+ },
+ "Sepsis-Cases-Event-Log": {
+  "files": {
+   "data/dfgs/real-life/Sepsis-Cases-Event-Log-full.tgf": "a557ce7ae126c5e7cff90c2c6f3fe59b259d8e8eda7e220e9e48b2f12d30b66d",
+   "data/paper-results/dfg/greedy/Sepsis-Cases-Event-Log.tgf": "7ccb33c3b78bc2b92f61a6ed3ab6489ab69166895a1127f7aef705f42237b08b",
+   "data/paper-results/dfg/two-ways-edmonds/Sepsis-Cases-Event-Log.tgf": "2d2a89d0a44679afd041d6a2ded85ca9206cc77585e1c889572255f6f04578e7",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/Sepsis-Cases-Event-Log.tgf": "ea734533f52f55b7a0f6c4242bb2010d98b99e2eb310ba4dcb41d9b2e1058fde",
+   "data/paper-results/dfg/splitminer-filtering/Sepsis-Cases-Event-Log.tgf": "bcf18ec97188cf8775415e87f0a7c9265e7b7586ff46a36ee296cba8819cf5bd",
+   "data/paper-results/dfg/splitminer-filtering-greedy/Sepsis-Cases-Event-Log.tgf": "cb45281101453a7f77ddaf82a40e36966fe50ac898480e51e0f5c9adfc7b7869"
+  },
+  "log": "Sepsis_Cases.xes"
+ },
+ "Hospital-Billing-Event-Log": {
+  "files": {
+   "data/dfgs/real-life/Hospital-Billing-Event-Log-full.tgf": "79f50e8431093dc0c7cda7c8db730000f3fdcec3e42f93425d5a22e56f1277e8",
+   "data/paper-results/dfg/greedy/Hospital-Billing-Event-Log.tgf": "43fbb22ab2c63db2cc3e2dbe98bb33c7aba1cef497fc674a3e3dac51a45c13b9",
+   "data/paper-results/dfg/two-ways-edmonds/Hospital-Billing-Event-Log.tgf": "1ef0ecf1380dc5653e962c786d0c1439d8331f2f787982e9e38518f5b8d84ac0",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/Hospital-Billing-Event-Log.tgf": "551b18d805a509e51c434c27a05664d9a0d7da6ba90a9881943fd345554f3faa",
+   "data/paper-results/dfg/splitminer-filtering/Hospital-Billing-Event-Log.tgf": "8d36247f8ec52e7db050927690830a9a2b3be26458c7764cc75edc2a0651a4e8",
+   "data/paper-results/dfg/splitminer-filtering-greedy/Hospital-Billing-Event-Log.tgf": "2027920a3ed105631a2abc42464879100544af6a20c975f802ca34847245c583"
+  },
+  "log": "Hospital_Billing.xes"
+ },
+ "BPIC-2012": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2012-full.tgf": "4f0ed873c0d4193e2dfa918d781c794d2501c5d299e9bae6e86a70f27caec665",
+   "data/paper-results/dfg/greedy/BPIC-2012.tgf": "dd289ba34d4e4e0ea9dffeb3994a43bad17618c858bb28acc0cacffa6ba9b8ec",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2012.tgf": "952fdd02b42813a8b01f656b9bca81c28722bf6adcd716f2bff548c544fb1514",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2012.tgf": "1f3a03dce4a2b40ce919e4de61b183226b94645aef2fa2b32a9c78a0143db6e2",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2012.tgf": "e2e9825ba1b2776343cc91244e22eaf83279ddec8c125ebb7dbbcb7a2a37824c",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2012.tgf": "2a8c552a714002ef676e14c7b5781cf7e0bc197dea53d878d19969f80296acf0"
+  },
+  "log": "BPIC_2012.xes"
+ },
+ "BPIC-2017-Application-log": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2017-Application-log-full.tgf": "1ffc0940d6e9b147c0baa8431dd50692c72d651614037b66a5d365bc95951172",
+   "data/paper-results/dfg/greedy/BPIC-2017-Application-log.tgf": "4fb5aad74524c751acaf27ccbee3d26c2c144a839efae054b72bec396e441e8c",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2017-Application-log.tgf": "b820b925518a2394903e9a876403c309ac5c018f0544e58e4e3f3ddf828023d8",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2017-Application-log.tgf": "0bdd97f0408ca730031a18e0e62a572df7cda1b5a75c89a9263be65181373928",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2017-Application-log.tgf": "b9d841d7e16a577415501351111716012d4da516b2ad37b03cc65892ee15069e",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2017-Application-log.tgf": "0e4888c45b8957e68051fc57d09536e24c0d41fadd6c4bc48f0f5dde039a4046"
+  },
+  "log": "BPIC_2017.xes.gz"
+ },
+ "Conformance-Checking-Challenge-2019": {
+  "files": {
+   "data/dfgs/real-life/Conformance-Checking-Challenge-2019-full.tgf": "ecabe8fca64fc9b13857ba89b64e00ab485663f535f3a11a0c4c550b98184ec7",
+   "data/paper-results/dfg/greedy/Conformance-Checking-Challenge-2019.tgf": "007d4be45daf960712bcfd12cdc87e7757297ea5423fa66179a1e5a40bb676fd",
+   "data/paper-results/dfg/two-ways-edmonds/Conformance-Checking-Challenge-2019.tgf": "08414088eed0518390bf37cc58a09d5f559548f9f8abd960b3adaf72325310a1",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/Conformance-Checking-Challenge-2019.tgf": "e0ff4ca1d1baa27185fbc4478193f3a070a7fe9b2a7a377da61c2eaf8dc8f658",
+   "data/paper-results/dfg/splitminer-filtering/Conformance-Checking-Challenge-2019.tgf": "abaa06995c1f860bd4c39300577d28d6744724c0a9902a00b4857f13dc36efe0",
+   "data/paper-results/dfg/splitminer-filtering-greedy/Conformance-Checking-Challenge-2019.tgf": "edc0ebaa9bf79862db98dad4c6493b847c0f88544d0472e9d2c70674840147af"
+  },
+  "log": "CCC_2019.xes"
+ },
+ "BPIC-2014-Detail-Incident-Activity": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2014-Detail-Incident-Activity-full.tgf": "b5b553337152914a449fd9a1131fc64e80ccd68ec3ae06001a1e6fba2d73fed3",
+   "data/paper-results/dfg/greedy/BPIC-2014-Detail-Incident-Activity.tgf": "96da45432cdf06c6461f1adf6c1bfacd92111c7b49c34db082a86208532126ea",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2014-Detail-Incident-Activity.tgf": "b663e36977b2908417419a3d9e13da940fd47e825eb51dc799b6df2a82ce9499",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2014-Detail-Incident-Activity.tgf": "53a638e8a46168b6e9d56dd20160be29a265e7e39427286fe31911ed878ea965",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2014-Detail-Incident-Activity.tgf": "596f84533ae52b515aeab10de787cce547e1ac94b1662a4949f6e8af6f10a9b7",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2014-Detail-Incident-Activity.tgf": "1d334719fe9f58b457f1fbc385983b93cd13cad35b53a9c20c586d89c59780b3"
+  },
+  "log": "BPIC_2014.xes"
+ },
+ "BPIC-2018": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2018-full.tgf": "9ed59cc2d62de7e336823832ba057c031c89da15af2a465125c869d5ba194de8",
+   "data/paper-results/dfg/greedy/BPIC-2018.tgf": "ae12c5f89a57f657e8d5b2d64f3beffdcbb9a1f51eb389e0b303155d03836851",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2018.tgf": "cabb9001d591763149f6112addf8ac8b863047b1878f651b2c98f1ad0a83e83f",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2018.tgf": "04331c536585cdfe2a75fd93e7b9118f991078f8f33d6ebcb1670211776c1706",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2018.tgf": "68e2808a6c48b83524b099c6c8dd4175f9b094de2e9ea972e1be1627856e18aa",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2018.tgf": "ed077d2939821ddb40546f1d5e97a5cab1d7f43d1f8f18c43e1c49ea33ae587f"
+  },
+  "log": "BPIC_2018.xes"
+ },
+ "BPIC-2019": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2019-full.tgf": "ce7e8f25ba9f0892a1851fcb79ff8db85b827103a1555a1242218450976a8138",
+   "data/paper-results/dfg/greedy/BPIC-2019.tgf": "fee37da522940f887fe542a27cacbfe188352195786cf3fcb71368a60cf4c138",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2019.tgf": "67782e3605f0d9d3db7cbb3fc581d4adda5b41aec5447dd36cd7d67ada51754f",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2019.tgf": "8c22cb7d25bace5d8d1210a29494ee9929ac2dc7e1ea0359c648b5306f11cde1",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2019.tgf": "e23de87e95d0c270b227c618d59414cc1f97763ab9443131a059b326f6d39e3e",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2019.tgf": "94ae938b30fb48d64fdaf4bb6b20e3723a5a1267e6f9ff03fe0fc1fec6e7d450"
+  },
+  "log": "BPIC_2019.xes"
+ },
+ "BPIC-2020-Permit-Log": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2020-Permit-Log-full.tgf": "6094a9252bb9001c9cd5f4c3f19d1a2ff6c5521bab1dc8c0063dc5512264ee07",
+   "data/paper-results/dfg/greedy/BPIC-2020-Permit-Log.tgf": "458a0612090aa17820450647a07d9f6b2e63d1094e9ac1f2ad99d98e390ccc5b",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2020-Permit-Log.tgf": "f812929798818c5478842379dc2675a6e150c3ca3288cd86eb3e2dbf090f790d",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2020-Permit-Log.tgf": "bbc1372796bc1850b339fd522f0cf578f8c4563ca97a6621d3d931748395569a",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2020-Permit-Log.tgf": "c36ac22f40a8bc7afb6941c34a3a9d097e89c60755578767633343c327e5464e",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2020-Permit-Log.tgf": "e0d2c951a22694f9d00c8dd6d4b50260f560e0800a8daa2fd3d2f69ae5e5a1bc"
+  },
+  "log": "BPIC_2020.xes"
+ },
+ "BPIC-2015-municipality-1": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2015-municipality-1-full.tgf": "f6bf2454895e6b16b9519d1d47012c1a46fbc6a0b0c9c0bb15d314f1b79fcbab",
+   "data/paper-results/dfg/greedy/BPIC-2015-municipality-1.tgf": "c19d3da9af57fd9c4ef6d55de740ab2d6ccf33fa9fd8b832a52d175e816126c9",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2015-municipality-1.tgf": "9cead8f0d41985081ea7b7a3e58fd2b563519fdd196ff058f37476006d761d46",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2015-municipality-1.tgf": "3cf2912db456a70fa8e09777666539cda94a492d86b4441f39e31458a680a20e",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2015-municipality-1.tgf": "fc8f7bdc31e41d9c42c94d3325043a65f8d8044dafdb8672feb7c6743dc995b7",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2015-municipality-1.tgf": "b5f4d7b3320d88a4ab6234ce5cb27b775d0651f0236e88c59431f589a7bc2396"
+  },
+  "log": "BPIC_2015_Mun1.xes"
+ },
+ "BPIC-2011": {
+  "files": {
+   "data/dfgs/real-life/BPIC-2011-full.tgf": "6adf2db065a38e24940da6296d0b5cfff6de33b2af34569c4162964147dec87d",
+   "data/paper-results/dfg/greedy/BPIC-2011.tgf": "0602d76536570673062483bb82fe24e4a6b9a2173107e6c1058034ee46b4636b",
+   "data/paper-results/dfg/two-ways-edmonds/BPIC-2011.tgf": "d0ad39b4aad24a1bf98a93626dd9232c867df6b274a938c74f10e94fa538aee1",
+   "data/paper-results/dfg/two-ways-edmonds-greedy/BPIC-2011.tgf": "464977905dbab82a25c5a28d8d164983539e448679d27dae36f1a18c8e7f6fea",
+   "data/paper-results/dfg/splitminer-filtering/BPIC-2011.tgf": "7fa94d5ed8398c070f1543ae1dc32ee1332308ace1966b4b86f13a1be90b16df",
+   "data/paper-results/dfg/splitminer-filtering-greedy/BPIC-2011.tgf": "d08832200791e9edbe2a93659fdae827672502482b1844355edd83b3e0ba1cdf"
+  },
+  "log": "Hospital_Log_2011.xes"
+ }
+}

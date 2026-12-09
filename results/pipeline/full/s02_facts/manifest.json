@@ -1,0 +1,66 @@
+{
+ "stage": "s02_facts",
+ "key": "f2ee5ee25c71450dbc1b813dc9be2b32de06cf6dc752950025cb2fd50a06ead6",
+ "key_parts": {
+  "stage": "s02_facts",
+  "version": 1,
+  "code": "4c751b7647d2822375dfb0f280350579cc541b3f947ad858344c74d7ca50ef1a",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "depends": {
+   "s01_data": "ac7e2aabfaa5e0ec28e14d8bf6f0872409e686a58afa391c4878e2b0c8e5941e"
+  },
+  "data": {
+   "data/dfgs/synthetic/example-01.dgf": "bf51be2e54108a3081fdb997b52eba18d038b3fb36da10ae0fce6e4b94e9b3a5",
+   "data/dfgs/synthetic/example-02.dgf": "8d5785b5ec2173e6a7c09888d83d799229421788c74c970392d422503d06c9d0",
+   "data/dfgs/real-life/Logboek-3-casus-UWI-full.tgf": "5d7f9bdc729ee40d523132c95312561f466f30dd8a73abe25a3b4c4cb6f9634a",
+   "data/dfgs/real-life/Road-Traffic-Fine-Management-Process-full.tgf": "7420d3ce32f0e22e765299186d7e933811a9b4316d4ffdfc70634eac7c1fa0fb",
+   "data/dfgs/real-life/Sepsis-Cases-Event-Log-full.tgf": "a557ce7ae126c5e7cff90c2c6f3fe59b259d8e8eda7e220e9e48b2f12d30b66d",
+   "data/dfgs/real-life/Hospital-Billing-Event-Log-full.tgf": "79f50e8431093dc0c7cda7c8db730000f3fdcec3e42f93425d5a22e56f1277e8",
+   "data/dfgs/real-life/BPIC-2012-full.tgf": "4f0ed873c0d4193e2dfa918d781c794d2501c5d299e9bae6e86a70f27caec665",
+   "data/dfgs/real-life/BPIC-2017-Application-log-full.tgf": "1ffc0940d6e9b147c0baa8431dd50692c72d651614037b66a5d365bc95951172",
+   "data/dfgs/real-life/Conformance-Checking-Challenge-2019-full.tgf": "ecabe8fca64fc9b13857ba89b64e00ab485663f535f3a11a0c4c550b98184ec7",
+   "data/dfgs/real-life/BPIC-2014-Detail-Incident-Activity-full.tgf": "b5b553337152914a449fd9a1131fc64e80ccd68ec3ae06001a1e6fba2d73fed3",
+   "data/dfgs/real-life/BPIC-2018-full.tgf": "9ed59cc2d62de7e336823832ba057c031c89da15af2a465125c869d5ba194de8",
+   "data/dfgs/real-life/BPIC-2019-full.tgf": "ce7e8f25ba9f0892a1851fcb79ff8db85b827103a1555a1242218450976a8138",
+   "data/dfgs/real-life/BPIC-2020-Permit-Log-full.tgf": "6094a9252bb9001c9cd5f4c3f19d1a2ff6c5521bab1dc8c0063dc5512264ee07",
+   "data/dfgs/real-life/BPIC-2015-municipality-1-full.tgf": "f6bf2454895e6b16b9519d1d47012c1a46fbc6a0b0c9c0bb15d314f1b79fcbab",
+   "data/dfgs/real-life/BPIC-2011-full.tgf": "6adf2db065a38e24940da6296d0b5cfff6de33b2af34569c4162964147dec87d"
+  }
+ },
+ "overrides": {},
+ "started": "2026-11-14T08:16:38+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "datasets": 15
+ },
+ "finished": "2026-11-14T08:16:38+00:00",
+ "seconds": 0.068,
+ "outputs": {
+  "facts.csv": "e7f6c27dd31de7ff33ff73495595bcf4c9566bbfa9047e1e5b34c64b552f604f"
+ },
+ "outputs_digest": "7ff13eba565848edaa50731bd963df5d71e55379c7e21511dd9adb2c93981608"
+}

@@ -1,0 +1,65 @@
+1 Advance catheter
+2 Anatomic identification
+3 Anesthetize
+4 Blood return
+5 Check catheter position
+6 Check flow and reflow
+7 Check wire in long axis
+8 Check wire in short axis
+9 Clean puncture area
+10 Compression identification
+11 Cover probe
+12 Doppler identification
+13 Drap puncture area
+14 Drop probe
+15 Gel in probe
+16 Get in sterile clothes
+17 Guidewire install
+18 Hand washing
+19 Position patient
+20 Position probe
+21 Prepare implements
+22 Puncture
+23 Put sterile gel
+24 Remove guidewire
+25 Remove syringe
+26 Remove trocar
+27 Ultrasound configuration
+28 Widen pathway
+29 Wire in good position
+30 []
+31 |>
+#
+1 24 19
+2 10 13
+2 27 7
+3 22 7
+4 14 24
+5 30 16
+6 5 16
+7 29 9
+8 7 25
+9 13 16
+10 12 4
+11 23 16
+12 3 2
+13 21 12
+14 25 26
+15 11 13
+16 21 18
+17 26 20
+18 16 19
+19 18 2
+20 2 9
+21 9 13
+21 15 7
+21 19 2
+22 4 24
+23 20 16
+24 6 17
+25 17 23
+26 8 15
+27 2 8
+28 1 19
+29 28 8
+31 21 9

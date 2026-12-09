@@ -1,0 +1,1168 @@
+{
+ "macros": {
+  "AltEqbFitAllN": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "AltEqbFitAllWins": {
+   "value": 55,
+   "kind": "integer",
+   "options": {}
+  },
+  "AltEqbFitPHolmMax": {
+   "value": {
+    "fraction": "5/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "AltFitOKneeFourGreedyPHolmAllMax": {
+   "value": {
+    "fraction": "1/128"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "AltFitOKneeThreevsSMfPHolmAll": {
+   "value": {
+    "fraction": "55/512"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "AltFitPHolmMin": {
+   "value": {
+    "fraction": "5/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "BisectSolvesBpicFifteen": {
+   "value": 15,
+   "kind": "integer",
+   "options": {}
+  },
+  "BisectSolvesFourBpicFifteen": {
+   "value": 17,
+   "kind": "integer",
+   "options": {}
+  },
+  "BisectSolvesMax": {
+   "value": 17,
+   "kind": "integer",
+   "options": {}
+  },
+  "BisectTimeBpicFifteen": {
+   "value": 382.4327,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "BisectTimeFourBpicFifteen": {
+   "value": 419.2109,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "BoxEdgesOKneeFourGreedyMedian": {
+   "value": {
+    "fraction": "0/1"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0,
+    "sign": true
+   }
+  },
+  "BoxEdgesOKneeFourPlainMedian": {
+   "value": {
+    "fraction": "-134945/709593"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0,
+    "sign": true
+   }
+  },
+  "BoxEdgesOKneeThreeFewer": {
+   "value": 53,
+   "kind": "integer",
+   "options": {}
+  },
+  "BoxEdgesOKneeThreeGreedyMedian": {
+   "value": {
+    "fraction": "-34/495"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0,
+    "sign": true
+   }
+  },
+  "BoxEdgesOKneeThreePlainMedian": {
+   "value": {
+    "fraction": "-108393/431585"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0,
+    "sign": true
+   }
+  },
+  "BoxPairsN": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "BoxWeightOKneeThreeGreedyMedian": {
+   "value": {
+    "fraction": "115203/707534"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "BoxWeightOKneeThreePlainMedian": {
+   "value": {
+    "fraction": "-16444487/1003283212"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovGainMedian": {
+   "value": {
+    "fraction": "313260/10657"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKminMax": {
+   "value": {
+    "fraction": "531861/707534"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKminMin": {
+   "value": {
+    "fraction": "17335/91727"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeFourMax": {
+   "value": {
+    "fraction": "341525/353767"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeFourMedian": {
+   "value": {
+    "fraction": "71218/91727"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeFourMin": {
+   "value": {
+    "fraction": "31202/53285"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeMax": {
+   "value": {
+    "fraction": "321837/353767"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeMedian": {
+   "value": {
+    "fraction": "474/709"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "CovKneeMin": {
+   "value": {
+    "fraction": "26684/53285"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompFourGreedyBudgetShiftMean": {
+   "value": {
+    "fraction": "-1672793143117845261923549540343275329149134172814498684205608644850939426930890746916669484637361105392441167798265260576216788161738732793815882188676520946673668003937097248098341957330873351281331727565234460779439293770361941213528512986677/216916912979922674319531758486782234096815135817662439693305646644410211650621016057454305277509106570291190569207420812094562414440752414040063663092637895790751719582558410596784696110857921476136820885734577744138036571620028741818659480000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompFourKminToKneeMedian": {
+   "value": {
+    "fraction": "8143043323024067/16277333019948000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompFourKminToKneeWins": {
+   "value": 13,
+   "kind": "integer",
+   "options": {}
+  },
+  "DecompGreedyBudgetShiftMean": {
+   "value": {
+    "fraction": "-155332088453177951298878958894527710754564065345584453636128873077878788771056702315927874236530535705397446807712457628090708069906520464885462464059835390712048542936325538612231685571903836838527035676064922392973639214330748686186437664617855526355327699578744081751571383720544548115381108908916076327523/1169793621850952021654265087823693040219154662491121988880734760816810425630774453316075897245419265012689786973363150485396936728822571554685373420277134095283333565995492938256632189400285880886587512098527740291855853609825436082502664506560892116652502115867120757903480868528072914319974921603090920000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompGreedyN": {
+   "value": 39,
+   "kind": "integer",
+   "options": {}
+  },
+  "DecompGreedySelectionMean": {
+   "value": {
+    "fraction": "19016227773310342410460453581828260681315363634875834348921476786105487955731912249539059074958095560381904047638162169570459927790846790104261203392643764402444033469587264137177086788082824452948945855138542875709972520698589168400946614887665495642563041969364627823452027441085185201584141232026609211804143984939/79002121219712906925977571684342225624929903045201807059134040969682211704939961561275352417208100723392030607552851426330574263485867072590903651059650569232132039212764514614445567199985787700395856463837209112778576565884803120495777808070117855402290233841857938671357717642397372186289285877183826637138921500000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompGreedyTotalPositive": {
+   "value": 27,
+   "kind": "integer",
+   "options": {}
+  },
+  "DecompKminToKneeMedian": {
+   "value": {
+    "fraction": "388121677/1448370000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompKminToKneeP": {
+   "value": {
+    "fraction": "1/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "DecompKminToKneeWins": {
+   "value": 12,
+   "kind": "integer",
+   "options": {}
+  },
+  "DecompPlainBudgetShiftMean": {
+   "value": {
+    "fraction": "-69975610413331991720216039262232831433635562766211157181244498411198446730215289946146758003320934733221412289934182771777008689535658609704549285930040002937123817147632552661060544203135112329080194358747088560899182755604959946820080277364459017119884580298168017561750672330781949394747125633353753429/373397492738619578956903947653659068454255056182022781308433237449795159840743281720476115579325254711584181052278575833216893660234749365402687458973168864535433721042775280283257092627201213953087147291035241465430669550555497846224316779375686591741282709848658557977121581967928366794962969100464000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompPlainN": {
+   "value": 26,
+   "kind": "integer",
+   "options": {}
+  },
+  "DecompPlainSelectionMean": {
+   "value": {
+    "fraction": "815657722769720218250126045005595715582874775571667075192160735199039041090744099439476592589777234597264784542482019295346464557831926732614073269586421065819261228351058794036466987851641802847153410271027648339827005067035201607254203712045980325810915685199350597677305613750256599363/8533892954337015814728384322623939601179805501756373958138447627143450803361588474389778424449689710162319880921370860371596489521783162156770606156174742264649659919005571895134336941066963288128473158281706899105749764251775039747986186509139464235496032609891819865805855110635320000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "DecompPlainTotalPositive": {
+   "value": 4,
+   "kind": "integer",
+   "options": {}
+  },
+  "DeltaEMaxSMf": {
+   "value": 331,
+   "kind": "integer",
+   "options": {}
+  },
+  "DeltaERelBestMax": {
+   "value": {
+    "fraction": "22/41"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "DeltaERelBestMedian": {
+   "value": {
+    "fraction": "7/26"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "DeltaERelBestMin": {
+   "value": {
+    "fraction": "1/16"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "DomFitEitherCases": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomFitEitherDominated": {
+   "value": 31,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomFitEitherFourDominated": {
+   "value": 40,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomFitOKneeThreeDominated": {
+   "value": 28,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomPrecEitherCases": {
+   "value": 35,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomPrecEitherDominated": {
+   "value": 14,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomPrecEitherFourDominated": {
+   "value": 15,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomPrecNoneLogs": {
+   "value": 3,
+   "kind": "integer",
+   "options": {}
+  },
+  "DomPrecOKneeThreeDominated": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitAllDepends": {
+   "value": 2,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitAllLosses": {
+   "value": 7,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitAllN": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitAllTies": {
+   "value": 5,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitAllWins": {
+   "value": 53,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbFitGMedianDiff": {
+   "value": {
+    "fraction": "20802810223261284837233541375521/74228943257410681278390852000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "EqbFitPHolmMax": {
+   "value": {
+    "fraction": "15/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "EqbFitTWEMedianDiff": {
+   "value": {
+    "fraction": "105035367091/1166833908240"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "EqbPrecAllLosses": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbPrecAllN": {
+   "value": 35,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbPrecAllTies": {
+   "value": 5,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbPrecAllWins": {
+   "value": 19,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbWGapGMedian": {
+   "value": {
+    "fraction": "23461/79058"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "EqbWGapTWEMedian": {
+   "value": {
+    "fraction": "55931/534179"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "EqbWPairs": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "EqbWZeroN": {
+   "value": 5,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitHolmAllM": {
+   "value": 10,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitKneeBelowKminN": {
+   "value": 1,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitNonMonotoneN": {
+   "value": 4,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitOKneeFourGreedyPHolmAllMax": {
+   "value": {
+    "fraction": "27/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeFourvsGMedianDiff": {
+   "value": {
+    "fraction": "3048176965954730274513040920961093926011577858666314991503029259/11685203777469115266750256008190325190906143461187807928033422400"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "FitOKneeFourvsGPHolmAll": {
+   "value": {
+    "fraction": "27/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeFourvsGWins": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitOKneeFourvsSMfMedianDiff": {
+   "value": {
+    "fraction": "695008229016385641817820097291231784879751651609622344/55553792124394559121896016780345872393977468430035806375"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "FitOKneeFourvsSMfPHolmAll": {
+   "value": {
+    "fraction": "107/512"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeFourvsSMfWins": {
+   "value": 7,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitOKneeFourvsTWEMedianDiff": {
+   "value": {
+    "fraction": "688056933963120257/20780990811096516000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "FitOKneeFourvsTWEPHolmAll": {
+   "value": {
+    "fraction": "175/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeFourvsTWEWins": {
+   "value": 9,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitOKneeThreevsGMedianDiff": {
+   "value": {
+    "fraction": "1003014750504657404690955898343093/12315847914388199656610094960000000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "FitOKneeThreevsGPHolm": {
+   "value": {
+    "fraction": "321/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeThreevsGPHolmAll": {
+   "value": {
+    "fraction": "107/512"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeThreevsGWins": {
+   "value": 9,
+   "kind": "integer",
+   "options": {}
+  },
+  "FitOKneeThreevsSMfPHolmAll": {
+   "value": {
+    "fraction": "49/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeThreevsTWEMedianDiff": {
+   "value": {
+    "fraction": "-298091206725968620126130679203/5403689851477016900111631320000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "FitOKneeThreevsTWEPHolm": {
+   "value": {
+    "fraction": "43/512"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOKneeThreevsTWEPHolmAll": {
+   "value": {
+    "fraction": "129/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FitOMMax": {
+   "value": {
+    "fraction": "3482351901010657/4579350051276000"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "FitOMMin": {
+   "value": {
+    "fraction": "24140204679196444078184209335723392262116994575200237635586870552687008625026141772116084962466599682968595590379942413798668037782500756672623329170704347033/222278002766386202393495008479336149199591754272490870880157111791300768490398597755773047624153398143063916833276042699172371147165948367984523212934624424000"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "FitPHolmMin": {
+   "value": {
+    "fraction": "5/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "FrontBudgetsTotal": {
+   "value": 484,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontMedianDk": {
+   "value": {
+    "fraction": "6/1"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "FrontMedianDkFour": {
+   "value": {
+    "fraction": "10/1"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "FrontMedianDkRel": {
+   "value": {
+    "fraction": "1/6"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "FrontMedianDkRelFour": {
+   "value": {
+    "fraction": "5/18"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "FrontNLogs": {
+   "value": 13,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontSmallMaxVertices": {
+   "value": 53,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontSmallN": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontSolveMaxBpicFifteen": {
+   "value": 210.5174,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontSolveMedianBpicFifteen": {
+   "value": 24.3032,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontSolveSmallMax": {
+   "value": 4.9142,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontSolveSmallMedian": {
+   "value": {
+    "fraction": "3458764513820541/288230376151711744"
+   },
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontWindowBudgetsBpicEleven": {
+   "value": 116,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontWindowBudgetsBpicFifteen": {
+   "value": 193,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontWindowBudgetsFourBpicEleven": {
+   "value": 427,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontWindowBudgetsFourBpicFifteen": {
+   "value": 391,
+   "kind": "integer",
+   "options": {}
+  },
+  "FrontWindowBudgetsMedian": {
+   "value": {
+    "fraction": "17/1"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "FrontWindowHoursBpicFifteen": {
+   "value": {
+    "fraction": "306051491512147/197912092999680"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 1
+   }
+  },
+  "FrontWindowTotalBpicEleven": {
+   "value": 85.4857,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontWindowTotalBpicFifteen": {
+   "value": 5567.0442,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontWindowTotalFourBpicFifteen": {
+   "value": 8039.1411,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontWindowTotalMedian": {
+   "value": {
+    "fraction": "5661925451530187/9007199254740992"
+   },
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "FrontWindowTotalSmallMax": {
+   "value": 49.9893,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "GreedyWithinBound": {
+   "value": 12,
+   "kind": "integer",
+   "options": {}
+  },
+  "KminPathN": {
+   "value": 5,
+   "kind": "integer",
+   "options": {}
+  },
+  "KneeFourPerVertexMean": {
+   "value": {
+    "fraction": "3462972078026819/2654569872679725"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneeFourPerVertexSD": {
+   "value": {
+    "fraction": "73980949/885829652"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneeFourSameN": {
+   "value": 1,
+   "kind": "integer",
+   "options": {}
+  },
+  "KneeFourVsGreedyMedian": {
+   "value": {
+    "fraction": "0/1"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0,
+    "sign": true
+   }
+  },
+  "KneeMeanGainRule": {
+   "value": 13,
+   "kind": "integer",
+   "options": {}
+  },
+  "KneePosMax": {
+   "value": {
+    "fraction": "1/2"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneePosMedian": {
+   "value": {
+    "fraction": "7/24"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneePosMin": {
+   "value": {
+    "fraction": "1/5"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneePromMax": {
+   "value": {
+    "fraction": "12461/20820"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneePromMedian": {
+   "value": {
+    "fraction": "1655531/4896960"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "KneePromMin": {
+   "value": {
+    "fraction": "88039/658619"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
+   }
+  },
+  "LoopEqbFitAllN": {
+   "value": 65,
+   "kind": "integer",
+   "options": {}
+  },
+  "LoopEqbFitAllWins": {
+   "value": 53,
+   "kind": "integer",
+   "options": {}
+  },
+  "LoopEqbFitPHolmMax": {
+   "value": {
+    "fraction": "15/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "LoopFitGainMax": {
+   "value": {
+    "fraction": "3258089977477451375289701996221337286888499642902994118478558179/10272683103860823897584669747585009384692466068001369053436496000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "LoopFitGainMedian": {
+   "value": {
+    "fraction": "1697382415233406258641457676017969260709185071865658170006114935692175019894156000424985742042774314791257221077103760607169918104007590966455663177910553/98497345479656907223596290487757223780652096383267608554607134791780500418912791130613893950749215235428741187547499719401135827602324268163823422504768000"
+   },
+   "kind": "pp",
+   "options": {
+    "places": 0
+   }
+  },
+  "LoopFitOKneeFourGreedyPHolmAllMax": {
+   "value": {
+    "fraction": "15/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "LoopFitOKneeThreevsSMfPHolmAll": {
+   "value": {
+    "fraction": "35/1024"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "LoopFitPHolmMin": {
+   "value": {
+    "fraction": "15/2048"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "LoopLogsN": {
+   "value": 12,
+   "kind": "integer",
+   "options": {}
+  },
+  "LoopTraceShareMax": {
+   "value": {
+    "fraction": "1/1"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "LoopTraceShareMin": {
+   "value": {
+    "fraction": "2007/75185"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "LpCutsTightN": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "LpGapNoCutsMax": {
+   "value": {
+    "fraction": "1638092800000000091/1648000000000000000"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "LpGapNoCutsMin": {
+   "value": {
+    "fraction": "14027777777777779/20000000000000000"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "NestLogsN": {
+   "value": 12,
+   "kind": "integer",
+   "options": {}
+  },
+  "NestLogsSome": {
+   "value": 12,
+   "kind": "integer",
+   "options": {}
+  },
+  "NestNotNested": {
+   "value": 109,
+   "kind": "integer",
+   "options": {}
+  },
+  "NestPairs": {
+   "value": 279,
+   "kind": "integer",
+   "options": {}
+  },
+  "NestShare": {
+   "value": {
+    "fraction": "109/279"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "OptKminMultiN": {
+   "value": 2,
+   "kind": "integer",
+   "options": {}
+  },
+  "OptKminUniqueN": {
+   "value": 11,
+   "kind": "integer",
+   "options": {}
+  },
+  "OptMultiLogsN": {
+   "value": 6,
+   "kind": "integer",
+   "options": {}
+  },
+  "OptSpreadFitMax": {
+   "value": {
+    "fraction": "35654100324665943346901679157828755631590513828287749/5730548873695739614783498674346400721010776074792712"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "OptSpreadPrecMax": {
+   "value": {
+    "fraction": "155708466826623675/2251799813685248"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 0
+   }
+  },
+  "PrecOMEmptyN": {
+   "value": 4,
+   "kind": "integer",
+   "options": {}
+  },
+  "SMfOverBound": {
+   "value": 7,
+   "kind": "integer",
+   "options": {}
+  },
+  "TWEOverBound": {
+   "value": 6,
+   "kind": "integer",
+   "options": {}
+  },
+  "TimeCutsP": {
+   "value": {
+    "fraction": "1/4096"
+   },
+   "kind": "pvalue",
+   "options": {}
+  },
+  "TimeCutsSpeedupMedian": {
+   "value": 3.789750294,
+   "kind": "decimal",
+   "options": {
+    "places": 1
+   }
+  },
+  "TimeFixedMax": {
+   "value": 12.04840988,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "TimeHeurMax": {
+   "value": 993.657042,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "TimeLexMax": {
+   "value": 68.58815888,
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "TimeLexMedian": {
+   "value": {
+    "fraction": "1798459573/8589934592"
+   },
+   "kind": "sig",
+   "options": {
+    "digits": 2
+   }
+  },
+  "TimeLexUnderOne": {
+   "value": 10,
+   "kind": "integer",
+   "options": {}
+  },
+  "TimeTwoStageRatioMax": {
+   "value": {
+    "fraction": "57171095075/2275218884"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 1
+   }
+  },
+  "TimeTwoStageSlowerN": {
+   "value": 13,
+   "kind": "integer",
+   "options": {}
+  }
+ }
+}

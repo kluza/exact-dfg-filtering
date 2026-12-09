@@ -1,0 +1,11 @@
+{"dfgx_version": "1.0.0", "exact_code": "c99b62e106c664f39b91c97d3ee2c629197fd4da7af57d32089cfd6336b57020", "format": "dfgx-front/1", "highs_version": "1.15.1", "machine": {"cpu_count": 8, "machine": "arm64", "processor": "arm", "system": "Darwin"}, "min_weight": 1, "model_hash": "310223a90046702dbc6cbac510a4a7948ad7818a2bc79b746339be1cf53270af", "n_edges": 23, "n_vertices": 12, "solver": {"mip_abs_gap": 0.0, "mip_rel_gap": 0.0, "random_seed": 0, "threads": 1, "tighten": true}, "w_full": 172}
+{"W": 147, "certified": true, "dual_bound": 2102.0, "k": 13, "node_count": 1, "source": "kmin_lexico", "time_build": 0.0001468330156058073, "time_run": 0.009805124951526523}
+{"W": 153, "certified": true, "dual_bound": 153.0, "k": 14, "node_count": 1, "source": "fixed_k", "time_build": 0.00014920905232429504, "time_run": 0.005061957985162735}
+{"W": 157, "certified": true, "dual_bound": 157.0, "k": 15, "node_count": 1, "source": "fixed_k", "time_build": 0.00014437478967010975, "time_run": 0.004454208072274923}
+{"W": 161, "certified": true, "dual_bound": 161.0, "k": 16, "node_count": 1, "source": "fixed_k", "time_build": 0.00014383415691554546, "time_run": 0.0036001671105623245}
+{"W": 164, "certified": true, "dual_bound": 164.0, "k": 17, "node_count": 1, "source": "fixed_k", "time_build": 0.00014112493954598904, "time_run": 0.005451417062431574}
+{"W": 167, "certified": true, "dual_bound": 167.0, "k": 18, "node_count": 1, "source": "fixed_k", "time_build": 0.00014320784248411655, "time_run": 0.002574208891019225}
+{"W": 168, "certified": true, "dual_bound": 168.0, "k": 19, "node_count": 1, "source": "fixed_k", "time_build": 0.00014362484216690063, "time_run": 0.0025322078727185726}
+{"W": 169, "certified": true, "dual_bound": 169.0, "k": 20, "node_count": 1, "source": "fixed_k", "time_build": 0.000197957968339324, "time_run": 0.0045113330706954}
+{"W": 170, "certified": true, "dual_bound": 170.0, "k": 21, "node_count": 1, "source": "fixed_k", "time_build": 0.00016620801761746407, "time_run": 0.004970166832208633}
+{"W": 171, "certified": true, "dual_bound": 171.0, "k": 22, "node_count": 1, "source": "fixed_k", "time_build": 0.00015020789578557014, "time_run": 0.0028084160294383764}

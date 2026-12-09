@@ -1,0 +1,8 @@
+{"dfgx_version": "1.0.0", "exact_code": "c99b62e106c664f39b91c97d3ee2c629197fd4da7af57d32089cfd6336b57020", "format": "dfgx-front/1", "highs_version": "1.15.1", "machine": {"cpu_count": 8, "machine": "arm64", "processor": "arm", "system": "Darwin"}, "min_weight": 1, "model_hash": "88cd161b48beee91c396faa3b68108db92a5746ad113ed8294eba1373aa79f4d", "n_edges": 25, "n_vertices": 12, "solver": {"mip_abs_gap": 0.0, "mip_rel_gap": 0.0, "random_seed": 0, "threads": 1, "tighten": true}, "w_full": 8623}
+{"W": 4451, "certified": true, "dual_bound": 133533.0, "k": 16, "node_count": 1, "source": "kmin_lexico", "time_build": 0.0001534998882561922, "time_run": 0.004023290937766433}
+{"W": 7776, "certified": true, "dual_bound": 7776.0, "k": 17, "node_count": 1, "source": "fixed_k", "time_build": 0.00014941697008907795, "time_run": 0.004101875005289912}
+{"W": 8370, "certified": true, "dual_bound": 8370.0, "k": 18, "node_count": 1, "source": "fixed_k", "time_build": 0.0001502919476479292, "time_run": 0.00410612509585917}
+{"W": 8584, "certified": true, "dual_bound": 8584.0, "k": 19, "node_count": 1, "source": "fixed_k", "time_build": 0.00014908285811543465, "time_run": 0.0029076249338686466}
+{"W": 8610, "certified": true, "dual_bound": 8610.0, "k": 20, "node_count": 1, "source": "fixed_k", "time_build": 0.00014758296310901642, "time_run": 0.004032457945868373}
+{"W": 8615, "certified": true, "dual_bound": 8615.0, "k": 21, "node_count": 1, "source": "fixed_k", "time_build": 0.00014637503772974014, "time_run": 0.004006332950666547}
+{"W": 8620, "certified": true, "dual_bound": 8620.0, "k": 22, "node_count": 1, "source": "fixed_k", "time_build": 0.00014725001528859138, "time_run": 0.003852125024423003}

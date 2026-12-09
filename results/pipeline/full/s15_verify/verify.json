@@ -1,0 +1,20 @@
+{
+ "mode": "full",
+ "gates": {
+  "1 input files of [1]": [],
+  "2 logs induce the full DFGs": [],
+  "3 heuristics equal [1]": [],
+  "4 exact models (363)": [],
+  "5 fronts": [],
+  "6 metrics from the current models": [],
+  "7 tables and numbers: round trip, computed again from the results": [],
+  "8 figure inputs": [],
+  "9 solve times": [],
+  "10 knee models at the knee": []
+ },
+ "notes": [
+  "Entropia beyond its limits (---): too_large 7",
+  "solve times: 2 configurations reached the time limit (times are lower bounds)"
+ ],
+ "passed": true
+}

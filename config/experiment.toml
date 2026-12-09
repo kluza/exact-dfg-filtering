@@ -1,0 +1,97 @@
+# Parameters of the pipeline. A change here makes the stages that use the
+# changed section stale; their manifests record the hash of what they used.
+
+[solver]
+threads = 1           # HiGHS threads, set once per process
+random_seed = 0
+
+[optima]
+# list up to max_optima optima within enum_time_limit seconds; if there are more (or the time
+# runs out), the canonical optimum comes from the second MILP stage and the number listed is a
+# lower bound
+max_optima = 10
+enum_time_limit = 600.0
+check_unique = true
+
+[nesting]
+# s10_nesting: the canonical optimum at every budget of the knee window, to test whether optimal
+# edge sets of consecutive budgets are nested. Datasets left out: on BPIC 2015 (193 budgets in the
+# window) one canonical optimum takes from about one minute to twenty, about a day in all.
+exclude = ["BPIC-2015-municipality-1"]
+
+[quality]
+# alignment fitness (stage s08_fitness) of every model of a log: the heuristics, OM (k_min), the
+# knee DFGs OKnee3 (k*_3) and OKnee4 (k*_4) and the exact model at every heuristic's budget; with optima = true also
+# the alternative optima listed in s04, s06 and s07 (ranges over optima)
+timeout = 14400.0          # seconds per model (fresh subprocess each)
+optima = true
+
+[evaluation]
+# Self-loops in the evaluated models (fitness and precision). All methods filter the DFG without
+# its self-loops, which never affect soundness. "restore": every self-loop of the full DFG is
+# added to each filtered DFG before it is evaluated, so a directly repeated activity is not a
+# deviation; "none": the filtered DFG as it is (the released models of [1] have no self-loops).
+# Both are computed; self_loops is the setting of the article (as in [1]), the other one is a
+# robustness check.
+self_loops = "none"
+
+[entropia]
+# entropy-based precision P_ent (Entropia 1.7, controlled partial matching, dense eigenvalue
+# patch v3 of tools/entropia). Entropia is found in the folder named by DFGX_ENTROPIA_DIR, the
+# built patch in tools/entropia/build, Java in DFGX_JAVA or on the PATH. datasets: the seven logs
+# for which [1] reports precision and the illustrative example (quick mode), or "all".
+enabled = true
+datasets = ["Logboek-3-casus-UWI", "Road-Traffic-Fine-Management-Process", "Sepsis-Cases-Event-Log",
+            "Hospital-Billing-Event-Log", "BPIC-2012", "Conformance-Checking-Challenge-2019",
+            "BPIC-2020-Permit-Log", "illustrative-example"]
+skips = 3
+maxn = 6000
+timeout = 14400.0          # seconds per model (4 h, as in [1])
+xmx = "8g"
+optima = true
+
+[analysis]
+# comparisons of stage s11: Friedman and exact Wilcoxon tests with Holm, rank-biserial effect
+# sizes with bootstrap intervals over logs
+alpha = 0.05
+n_boot = 10000
+seed = 42
+level = 0.95
+# fitness of a model: "trace" = mean fitness of the traces,
+# as reported in [1]; "log" = 1 - sum n*cost / sum n*bwc over the whole log. The other measure is
+# computed too, as a robustness check (alternative_fitness in analysis.json, macros Alt...)
+fitness = "trace"
+
+[runtime]
+# solve times (stage s13): warm-up runs, then reps timed runs of Highs.run() for the
+# lexicographic k_min model, the first stage of the two-stage alternative (fewest edges, objective
+# sum x) and the fixed budgets k_min and k*_3 (the knee of the main window), with and without the degree cuts, at gap 0. A run that reaches
+# time_limit is recorded as censored and ends that configuration; after budget_per_configuration
+# seconds of timed runs (and at least three runs) no further repetition starts (slow runs
+# without the cuts on BPIC 2011 and 2015). enabled = false: no measurements (the runtime table
+# is empty).
+enabled = true
+reps = 10
+warmup = 1
+problems = ["lex", "minsize", "kmin", "knee"]
+cuts = [true, false]
+gaps = [0.0]
+time_limit = 1800.0
+budget_per_configuration = 7200.0
+
+[execution]
+# how many models are evaluated at once; no stage key depends on this section, results do not
+fitness_workers = 4
+entropia_workers = 1
+
+[modes.full]
+# "all": the datasets of [1] (real and synthetic), not the illustrative example
+datasets = "all"
+
+[modes.quick]
+# the illustrative example of the article, the two examples of [1] and two small logs; minutes
+# from zero
+datasets = ["illustrative-example", "example-01", "example-02", "Logboek-3-casus-UWI",
+            "Road-Traffic-Fine-Management-Process"]
+analysis = { n_boot = 1000 }
+runtime = { reps = 2, time_limit = 60.0 }

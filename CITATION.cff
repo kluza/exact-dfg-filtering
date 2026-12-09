@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "exact-dfg-filtering: exact models for sound edge filtering of directly-follows graphs"
+type: software
+authors:
+  - family-names: Kluza
+    given-names: Krzysztof
+    affiliation: "AGH University of Krakow"
+repository-code: "https://github.com/kluza/exact-dfg-filtering"
+license: AGPL-3.0-only
+version: "1.0.0"
+keywords:
+  - process mining
+  - directly-follows graph
+  - mixed-integer linear programming
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Kluza
+      given-names: Krzysztof
+      affiliation: "AGH University of Krakow"
+  title: "Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget–frequency frontier"
+  status: submitted
+  notes: "Manuscript submitted for publication"

@@ -1,0 +1,829 @@
+{
+ "windows": [
+  "main",
+  "wide"
+ ],
+ "detector": "kneedle",
+ "rows": [
+  {
+   "key": "Logboek-3-casus-UWI",
+   "label": "UTI Cases",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 12,
+   "n_edges": 25,
+   "k_min": 16,
+   "cov_min": {
+    "fraction": "4451/8623"
+   },
+   "k_max": 21,
+   "points": 6,
+   "k_star": 17,
+   "cov_star": {
+    "fraction": "7776/8623"
+   },
+   "dk": 1,
+   "dk_rel": {
+    "fraction": "1/16"
+   },
+   "position": {
+    "fraction": "1/5"
+   },
+   "prominence": {
+    "fraction": "12461/20820"
+   },
+   "bisection": 4,
+   "time": 0.0231,
+   "time_bisection": 0.0162,
+   "time_median": 0.004,
+   "time_max": 0.0041,
+   "k_max4": 22,
+   "points4": 7,
+   "k_star4": 17,
+   "cov_star4": {
+    "fraction": "7776/8623"
+   },
+   "dk4": 1,
+   "dk_rel4": {
+    "fraction": "1/16"
+   },
+   "position4": {
+    "fraction": "1/6"
+   },
+   "prominence4": {
+    "fraction": "15781/25014"
+   },
+   "bisection4": 5,
+   "time4": 0.027,
+   "time_bisection4": 0.019,
+   "time_median4": 0.004,
+   "time_max4": 0.0041
+  },
+  {
+   "key": "Road-Traffic-Fine-Management-Process",
+   "label": "Road Traffic Fines",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 13,
+   "n_edges": 77,
+   "k_min": 12,
+   "cov_min": {
+    "fraction": "531861/707534"
+   },
+   "k_max": 19,
+   "points": 8,
+   "k_star": 14,
+   "cov_star": {
+    "fraction": "321837/353767"
+   },
+   "dk": 2,
+   "dk_rel": {
+    "fraction": "1/6"
+   },
+   "position": {
+    "fraction": "2/7"
+   },
+   "prominence": {
+    "fraction": "457633/1137703"
+   },
+   "bisection": 5,
+   "time": 0.0733,
+   "time_bisection": 0.0496,
+   "time_median": 0.00845,
+   "time_max": 0.0122,
+   "k_max4": 24,
+   "points4": 13,
+   "k_star4": 16,
+   "cov_star4": {
+    "fraction": "341525/353767"
+   },
+   "dk4": 4,
+   "dk_rel4": {
+    "fraction": "1/3"
+   },
+   "position4": {
+    "fraction": "1/3"
+   },
+   "prominence4": {
+    "fraction": "281239/516984"
+   },
+   "bisection4": 7,
+   "time4": 0.11,
+   "time_bisection4": 0.0639,
+   "time_median4": 0.0079,
+   "time_max4": 0.0122
+  },
+  {
+   "key": "Sepsis-Cases-Event-Log",
+   "label": "Sepsis Cases",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 18,
+   "n_edges": 130,
+   "k_min": 18,
+   "cov_min": {
+    "fraction": "414/1523"
+   },
+   "k_max": 27,
+   "points": 10,
+   "k_star": 21,
+   "cov_star": {
+    "fraction": "867/1523"
+   },
+   "dk": 3,
+   "dk_rel": {
+    "fraction": "1/6"
+   },
+   "position": {
+    "fraction": "1/3"
+   },
+   "prominence": {
+    "fraction": "3161/10902"
+   },
+   "bisection": 6,
+   "time": 0.1151,
+   "time_bisection": 0.082,
+   "time_median": 0.00985,
+   "time_max": 0.0188,
+   "k_max4": 34,
+   "points4": 17,
+   "k_star4": 23,
+   "cov_star4": {
+    "fraction": "979/1523"
+   },
+   "dk4": 5,
+   "dk_rel4": {
+    "fraction": "5/18"
+   },
+   "position4": {
+    "fraction": "5/16"
+   },
+   "prominence4": {
+    "fraction": "23395/69776"
+   },
+   "bisection4": 8,
+   "time4": 0.1703,
+   "time_bisection4": 0.0841,
+   "time_median4": 0.0088,
+   "time_max4": 0.0188
+  },
+  {
+   "key": "Hospital-Billing-Event-Log",
+   "label": "Hospital Billing",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 20,
+   "n_edges": 144,
+   "k_min": 19,
+   "cov_min": {
+    "fraction": "278943/545801"
+   },
+   "k_max": 30,
+   "points": 12,
+   "k_star": 22,
+   "cov_star": {
+    "fraction": "483252/545801"
+   },
+   "dk": 3,
+   "dk_rel": {
+    "fraction": "3/19"
+   },
+   "position": {
+    "fraction": "3/11"
+   },
+   "prominence": {
+    "fraction": "1481691/2807596"
+   },
+   "bisection": 7,
+   "time": 0.2673,
+   "time_bisection": 0.225,
+   "time_median": 0.0095,
+   "time_max": 0.0665,
+   "k_max4": 38,
+   "points4": 20,
+   "k_star4": 23,
+   "cov_star4": {
+    "fraction": "505659/545801"
+   },
+   "dk4": 4,
+   "dk_rel4": {
+    "fraction": "4/19"
+   },
+   "position4": {
+    "fraction": "4/19"
+   },
+   "prominence4": {
+    "fraction": "3258296/4984213"
+   },
+   "bisection4": 8,
+   "time4": 0.3413,
+   "time_bisection4": 0.1717,
+   "time_median4": 0.0098,
+   "time_max4": 0.0665
+  },
+  {
+   "key": "BPIC-2012",
+   "label": "BPIC 2012",
+   "domain": "Finance",
+   "group": "real",
+   "n_vertices": 26,
+   "n_edges": 130,
+   "k_min": 26,
+   "cov_min": {
+    "fraction": "80585/169511"
+   },
+   "k_max": 39,
+   "points": 14,
+   "k_star": 31,
+   "cov_star": {
+    "fraction": "106843/169511"
+   },
+   "dk": 5,
+   "dk_rel": {
+    "fraction": "5/26"
+   },
+   "position": {
+    "fraction": "5/13"
+   },
+   "prominence": {
+    "fraction": "88039/658619"
+   },
+   "bisection": 7,
+   "time": 0.2469,
+   "time_bisection": 0.169,
+   "time_median": 0.012,
+   "time_max": 0.0966,
+   "k_max4": 50,
+   "points4": 25,
+   "k_star4": 36,
+   "cov_star4": {
+    "fraction": "123447/169511"
+   },
+   "dk4": 10,
+   "dk_rel4": {
+    "fraction": "5/13"
+   },
+   "position4": {
+    "fraction": "5/12"
+   },
+   "prominence4": {
+    "fraction": "159269/852180"
+   },
+   "bisection4": 9,
+   "time4": 0.3477,
+   "time_bisection4": 0.1862,
+   "time_median4": 0.0108,
+   "time_max4": 0.0966
+  },
+  {
+   "key": "BPIC-2017-Application-log",
+   "label": "BPIC 2017",
+   "domain": "Finance",
+   "group": "real",
+   "n_vertices": 28,
+   "n_edges": 178,
+   "k_min": 28,
+   "cov_min": {
+    "fraction": "419134/785571"
+   },
+   "k_max": 42,
+   "points": 15,
+   "k_star": 35,
+   "cov_star": {
+    "fraction": "635018/785571"
+   },
+   "dk": 7,
+   "dk_rel": {
+    "fraction": "1/4"
+   },
+   "position": {
+    "fraction": "1/2"
+   },
+   "prominence": {
+    "fraction": "132279/598978"
+   },
+   "bisection": 7,
+   "time": 0.6286,
+   "time_bisection": 0.2913,
+   "time_median": 0.0145,
+   "time_max": 0.2095,
+   "k_max4": 54,
+   "points4": 27,
+   "k_star4": 37,
+   "cov_star4": {
+    "fraction": "223291/261857"
+   },
+   "dk4": 9,
+   "dk_rel4": {
+    "fraction": "9/28"
+   },
+   "position4": {
+    "fraction": "9/26"
+   },
+   "prominence4": {
+    "fraction": "852703/2244957"
+   },
+   "bisection4": 10,
+   "time4": 0.7708,
+   "time_bisection4": 0.3321,
+   "time_median4": 0.0133,
+   "time_max4": 0.2095
+  },
+  {
+   "key": "Conformance-Checking-Challenge-2019",
+   "label": "CCC 2019",
+   "domain": "Medical training",
+   "group": "real",
+   "n_vertices": 31,
+   "n_edges": 146,
+   "k_min": 30,
+   "cov_min": {
+    "fraction": "420/709"
+   },
+   "k_max": 46,
+   "points": 17,
+   "k_star": 35,
+   "cov_star": {
+    "fraction": "474/709"
+   },
+   "dk": 5,
+   "dk_rel": {
+    "fraction": "1/6"
+   },
+   "position": {
+    "fraction": "5/16"
+   },
+   "prominence": {
+    "fraction": "19/112"
+   },
+   "bisection": 8,
+   "time": 0.1953,
+   "time_bisection": 0.1039,
+   "time_median": 0.0107,
+   "time_max": 0.0258,
+   "k_max4": 60,
+   "points4": 31,
+   "k_star4": 40,
+   "cov_star4": {
+    "fraction": "504/709"
+   },
+   "dk4": 10,
+   "dk_rel4": {
+    "fraction": "1/3"
+   },
+   "position4": {
+    "fraction": "1/3"
+   },
+   "prominence4": {
+    "fraction": "43/249"
+   },
+   "bisection4": 10,
+   "time4": 0.338,
+   "time_bisection4": 0.1185,
+   "time_median4": 0.0106,
+   "time_max4": 0.0258
+  },
+  {
+   "key": "BPIC-2014-Detail-Incident-Activity",
+   "label": "BPIC 2014",
+   "domain": "IT service management",
+   "group": "real",
+   "n_vertices": 41,
+   "n_edges": 773,
+   "k_min": 41,
+   "cov_min": {
+    "fraction": "74926/241645"
+   },
+   "k_max": 61,
+   "points": 21,
+   "k_star": 49,
+   "cov_star": {
+    "fraction": "140196/241645"
+   },
+   "dk": 8,
+   "dk_rel": {
+    "fraction": "8/41"
+   },
+   "position": {
+    "fraction": "2/5"
+   },
+   "prominence": {
+    "fraction": "59257/259795"
+   },
+   "bisection": 9,
+   "time": 21.4643,
+   "time_bisection": 10.1214,
+   "time_median": 0.9918,
+   "time_max": 1.5468,
+   "k_max4": 80,
+   "points4": 40,
+   "k_star4": 55,
+   "cov_star4": {
+    "fraction": "330099/483290"
+   },
+   "dk4": 14,
+   "dk_rel4": {
+    "fraction": "14/41"
+   },
+   "position4": {
+    "fraction": "14/39"
+   },
+   "prominence4": {
+    "fraction": "3407609/10089924"
+   },
+   "bisection4": 10,
+   "time4": 29.4938,
+   "time_bisection4": 9.3969,
+   "time_median4": 0.75825,
+   "time_max4": 1.5468
+  },
+  {
+   "key": "BPIC-2018",
+   "label": "BPIC 2018",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 43,
+   "n_edges": 592,
+   "k_min": 42,
+   "cov_min": {
+    "fraction": "1050031/2210711"
+   },
+   "k_max": 64,
+   "points": 23,
+   "k_star": 48,
+   "cov_star": {
+    "fraction": "1514534/2210711"
+   },
+   "dk": 6,
+   "dk_rel": {
+    "fraction": "1/7"
+   },
+   "position": {
+    "fraction": "3/11"
+   },
+   "prominence": {
+    "fraction": "230341/858594"
+   },
+   "bisection": 9,
+   "time": 49.9893,
+   "time_bisection": 15.7397,
+   "time_median": 2.0908,
+   "time_max": 4.9142,
+   "k_max4": 84,
+   "points4": 43,
+   "k_star4": 56,
+   "cov_star4": {
+    "fraction": "1753804/2210711"
+   },
+   "dk4": 14,
+   "dk_rel4": {
+    "fraction": "1/3"
+   },
+   "position4": {
+    "fraction": "1/3"
+   },
+   "prominence4": {
+    "fraction": "1096943/3043128"
+   },
+   "bisection4": 11,
+   "time4": 54.8161,
+   "time_bisection4": 22.9965,
+   "time_median4": 0.8874,
+   "time_max4": 4.9142
+  },
+  {
+   "key": "BPIC-2019",
+   "label": "BPIC 2019",
+   "domain": "Procurement",
+   "group": "real",
+   "n_vertices": 44,
+   "n_edges": 517,
+   "k_min": 43,
+   "cov_min": {
+    "fraction": "198388/545707"
+   },
+   "k_max": 66,
+   "points": 24,
+   "k_star": 52,
+   "cov_star": {
+    "fraction": "450895/545707"
+   },
+   "dk": 9,
+   "dk_rel": {
+    "fraction": "9/43"
+   },
+   "position": {
+    "fraction": "9/23"
+   },
+   "prominence": {
+    "fraction": "9054261/21386734"
+   },
+   "bisection": 9,
+   "time": 3.7649,
+   "time_bisection": 1.581,
+   "time_median": 0.05005,
+   "time_max": 0.5344,
+   "k_max4": 86,
+   "points4": 44,
+   "k_star4": 54,
+   "cov_star4": {
+    "fraction": "1401928/1637121"
+   },
+   "dk4": 11,
+   "dk_rel4": {
+    "fraction": "11/43"
+   },
+   "position4": {
+    "fraction": "11/43"
+   },
+   "prominence4": {
+    "fraction": "23877291/42271193"
+   },
+   "bisection4": 10,
+   "time4": 4.5542,
+   "time_bisection4": 0.9453,
+   "time_median4": 0.04215,
+   "time_max4": 0.5344
+  },
+  {
+   "key": "BPIC-2020-Permit-Log",
+   "label": "BPIC 2020",
+   "domain": "Travel administration",
+   "group": "real",
+   "n_vertices": 53,
+   "n_edges": 548,
+   "k_min": 55,
+   "cov_min": {
+    "fraction": "17335/91727"
+   },
+   "k_max": 79,
+   "points": 25,
+   "k_star": 62,
+   "cov_star": {
+    "fraction": "60249/91727"
+   },
+   "dk": 7,
+   "dk_rel": {
+    "fraction": "7/55"
+   },
+   "position": {
+    "fraction": "7/24"
+   },
+   "prominence": {
+    "fraction": "97379/254664"
+   },
+   "bisection": 9,
+   "time": 4.1551,
+   "time_bisection": 2.0524,
+   "time_median": 0.0953,
+   "time_max": 1.0951,
+   "k_max4": 104,
+   "points4": 50,
+   "k_star4": 68,
+   "cov_star4": {
+    "fraction": "71218/91727"
+   },
+   "dk4": 13,
+   "dk_rel4": {
+    "fraction": "13/55"
+   },
+   "position4": {
+    "fraction": "13/49"
+   },
+   "prominence4": {
+    "fraction": "191781/382886"
+   },
+   "bisection4": 11,
+   "time4": 4.9981,
+   "time_bisection4": 2.032,
+   "time_median4": 0.0352,
+   "time_max4": 1.0951
+  },
+  {
+   "key": "BPIC-2015-municipality-1",
+   "label": "BPIC 2015 (Mun.\\ 1)",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 400,
+   "n_edges": 4812,
+   "k_min": 408,
+   "cov_min": {
+    "fraction": "11021/53285"
+   },
+   "k_max": 600,
+   "points": 193,
+   "k_star": 461,
+   "cov_star": {
+    "fraction": "26684/53285"
+   },
+   "dk": 53,
+   "dk_rel": {
+    "fraction": "53/408"
+   },
+   "position": {
+    "fraction": "53/192"
+   },
+   "prominence": {
+    "fraction": "1655531/4896960"
+   },
+   "bisection": 15,
+   "time": 5567.0442,
+   "time_bisection": 382.4327,
+   "time_median": 24.3032,
+   "time_max": 210.5174,
+   "k_max4": 798,
+   "points4": 391,
+   "k_star4": 508,
+   "cov_star4": {
+    "fraction": "31202/53285"
+   },
+   "dk4": 100,
+   "dk_rel4": {
+    "fraction": "25/102"
+   },
+   "position4": {
+    "fraction": "10/39"
+   },
+   "prominence4": {
+    "fraction": "478739/1202448"
+   },
+   "bisection4": 17,
+   "time4": 8039.1411,
+   "time_bisection4": 419.2109,
+   "time_median4": 15.3615,
+   "time_max4": 210.5174
+  },
+  {
+   "key": "BPIC-2011",
+   "label": "BPIC 2011 (Hospital Log)",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 626,
+   "n_edges": 4124,
+   "k_min": 824,
+   "cov_min": {
+    "fraction": "13667/62446"
+   },
+   "k_max": 939,
+   "points": 116,
+   "k_star": 852,
+   "cov_star": {
+    "fraction": "72041/124892"
+   },
+   "dk": 28,
+   "dk_rel": {
+    "fraction": "7/206"
+   },
+   "position": {
+    "fraction": "28/115"
+   },
+   "prominence": {
+    "fraction": "634833/1615865"
+   },
+   "bisection": 13,
+   "time": 85.4857,
+   "time_bisection": 9.9966,
+   "time_median": 0.73145,
+   "time_max": 1.0564,
+   "k_max4": 1250,
+   "points4": 427,
+   "k_star4": 916,
+   "cov_star4": {
+    "fraction": "23422/31223"
+   },
+   "dk4": 92,
+   "dk_rel4": {
+    "fraction": "23/206"
+   },
+   "position4": {
+    "fraction": "46/213"
+   },
+   "prominence4": {
+    "fraction": "5051119/9333021"
+   },
+   "bisection4": 17,
+   "time4": 301.5436,
+   "time_bisection4": 12.5521,
+   "time_median4": 0.6993,
+   "time_max4": 1.0564
+  }
+ ],
+ "n_real": 13,
+ "summary": {
+  "dk": {
+   "n": 13,
+   "mean": {
+    "fraction": "137/13"
+   },
+   "sd": 14.43730922,
+   "median": {
+    "fraction": "6/1"
+   },
+   "q1": {
+    "fraction": "3/1"
+   },
+   "q3": {
+    "fraction": "8/1"
+   }
+  },
+  "dk_rel": {
+   "n": 13,
+   "mean": {
+    "fraction": "28197763285907/183181128770640"
+   },
+   "sd": 0.05782547241,
+   "median": {
+    "fraction": "1/6"
+   },
+   "q1": {
+    "fraction": "53/408"
+   },
+   "q3": {
+    "fraction": "5/26"
+   }
+  },
+  "prominence": {
+   "n": 13,
+   "mean": {
+    "fraction": "5659732900317051489938310206651462264611173584993012717/16814962254405569268654042300941453257557967255350031680"
+   },
+   "sd": 0.1364146966,
+   "median": {
+    "fraction": "1655531/4896960"
+   },
+   "q1": {
+    "fraction": "59257/259795"
+   },
+   "q3": {
+    "fraction": "457633/1137703"
+   }
+  }
+ },
+ "time_median": 0.6286,
+ "time_bisection_median": 0.2913,
+ "points_real": 484,
+ "bisection_real": 108,
+ "cov_median": {
+  "fraction": "474/709"
+ },
+ "summary4": {
+  "dk": {
+   "n": 13,
+   "mean": {
+    "fraction": "287/13"
+   },
+   "sd": 33.10201791,
+   "median": {
+    "fraction": "10/1"
+   },
+   "q1": {
+    "fraction": "5/1"
+   },
+   "q3": {
+    "fraction": "14/1"
+   }
+  },
+  "dk_rel": {
+   "n": 13,
+   "mean": {
+    "fraction": "145723585572919/549543386311920"
+   },
+   "sd": 0.0941187708,
+   "median": {
+    "fraction": "5/18"
+   },
+   "q1": {
+    "fraction": "13/55"
+   },
+   "q3": {
+    "fraction": "1/3"
+   }
+  },
+  "prominence": {
+   "n": 13,
+   "mean": {
+    "fraction": "1528304603105689833972395133300171535145930411108817286321/3543678467204165081841841707029672493082822628158604959560"
+   },
+   "sd": 0.1554888948,
+   "median": {
+    "fraction": "478739/1202448"
+   },
+   "q1": {
+    "fraction": "3407609/10089924"
+   },
+   "q3": {
+    "fraction": "281239/516984"
+   }
+  }
+ },
+ "time_median4": 0.7708,
+ "time_bisection_median4": 0.3321,
+ "points_real4": 1135,
+ "bisection_real4": 133,
+ "cov_median4": {
+  "fraction": "71218/91727"
+ },
+ "cov_min_median": {
+  "fraction": "1050031/2210711"
+ }
+}

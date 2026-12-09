@@ -1,0 +1,1545 @@
+0 1e consult poliklinisch
+1 administratief tarief       - eerste pol
+2 creatinine
+3 skelet - scintigrafie totale lichaam
+4 histologisch onderzoek - biopten nno
+5 cito histologisch onderzoek
+6 fosfaat
+7 ct bovenbuik
+8 blaas       - uretrocystoscopie nno
+9 vagina      - toucher onder anesthesie
+10 wervelkolom - lumbaal
+11 ct hersenen
+12 differentiatie leukocyten - handmatig
+13 natrium vlamfotometrisch
+14 anesthesie  - bij behandeling met radium
+15 albumine - spoed
+16 bilirubine kwantitatief totaal of direct
+17 alfa amylase - spoed
+18 chloride - spoed
+19 fosfaat - spoed
+20 alkalische fosfatase - kinetisch - spoed
+21 totaal eiwit colorimetrisch - spoed
+22 kreatinine fosfokinase - spoed
+23 hematocriet - spoed
+24 kalium potentiometrisch
+25 gamma glutamyltranspeptidase - spoed
+26 ferritine kwn mbv chemieluminescentie
+27 erythrocyten tellen -electronisch- spoed
+28 osmolaliteit - spoed
+29 bezinkingssnelheid foto-elektrisch
+30 magnesium  -aas - spoed
+31 mri wervelkolom - cervicaal
+32 mri wervelkolom - thoracaal
+33 mri wervelkolom - lumbaal
+34 cortisol immunofluorimetrisch
+35 leukocyten tellen elektronisch
+36 tsh enzym-immunologisch
+37 cortisol
+38 vaten       - venapunctie
+39 acth mbv radioisotopen
+40 e.c.g.      - elektrocardiografie
+41 lithium
+42 vrij t4 mbv ria -ft 4
+43 1e consult      bezoek
+44 lymfeklier - scint sentinel node dynamis
+45 lymfeklier - scint sentinel node vervolg
+46 trombocyten tellen - elektronisch
+47 lymfeklier - scint sentinel node met pro
+48 vulva       - radicale vulvect. znd ingu
+49 vriescoupe
+50 methemoglobine - sulfhemoglobine elk
+51 bicarbonaat
+52 co-hb kwn.
+53 actuele ph - pco2 - stand.bicarbonaat
+54 lithium - spoed
+55 verlosk.-gynaec.   jaarkaart kosten-out
+56 histologisch onderzoek - kleine resectie
+57 ordertarief
+58 vrw.gesl.org- biopsie-punctie-cytologie
+59 buikoverzicht
+60 klinische kaart - anesthesie
+61 arterie     - punctie tbv.verblijfsnaald
+62 thorax - op zaal
+63 protrombinetijd -quick owren of modif.-
+64 heparinebepaling - kaoline - cefalinetij
+65 interc.consult klinisch  longziekten
+66 dieet nno
+67 buik        - primaire stageringsoperati
+68 ligdagen - alle spec.beh.kinderg.-reval.
+69 anti-hiv mbv elisa
+70 patient niet verschenen ngiv- no show -
+71 infuus      - inbrengen
+72 cytologisch onderzoek - vagina -
+73 tumor - petscan totale lichaam
+74 blaas       - cystoscopie met biopsie
+75 cytologisch onderzoek - lymfeklierpuncti
+76 diagnostische punctie onder echocontrole
+77 echo schouder - m-z bovenarm
+78 cytologisch onderzoek - pancreaspunctie
+79 sediment - spoed
+80 echo bovenbuik
+81 hyperthermie
+82 hele bovenbeen met onderbeen en voet
+83 magnesium  -aas
+84 bekken
+85 bekken - liggend
+86 fdp - dimeer - immunologisch
+87 ct art. en ven.pulmonales
+88 paclitaxel
+89 behandeltijd - eenheid t1 - megavolt
+90 bacteriologisch onderzoek met kweek -nie
+91 chloride
+92 bovenbeen
+93 onderbeen
+94 natrium vlamfotometrisch - spoed
+95 cefalinetijd - coagulatie
+96 protrombinetijd
+97 vulva       - incisie - overige
+98 echografie  - blaas - extern
+99 punctie tbv cytologisch onderzoek door p
+100 vulva       - vulvectomie - liesblok
+101 resistentiebepalingen - 5 bepalingen
+102 microscopisch onderzoek  - elektronenmic
+103 buik        - stageringslaparotom.-oment
+104 mammografie thoraxwand
+105 echo mamma
+106 vrw.gesl.org- curettage gefractioneerd
+107 vulva       - biopsie-punctie-cytologie
+108 uterus      - hysteroscopie
+109 uterus      - extirp.abd.rad. - lymfaden
+110 toonaudiometrie - audiologisch centrum
+111 hoogfrequente audiometrie - audiologisch
+112 verlosk.-gynaec. korte kaart kosten-out
+113 hepatitis-b surface antigeen confirmatie
+114 tympanometrie - standaard - audiologisch
+115 patienten kontakt audiologie korter dan
+116 anesthesie  - bij spec.onderz.en verr.ge
+117 bekken - staand
+118 cytologisch onderzoek - nierpunctie -
+119 doorlichting zonder opname thorax
+120 eiwit beperkt - mineralen beperkt
+121 pyelografie antegraad via drain
+122 verwisselen van nefrostomie drain
+123 lipase
+124 urine onderzoek - kwalitatief
+125 hemoglobine a1
+126 190055 zware dagverpleging a009
+127 mri abdomen
+128 directe antiglobulinetest - coombs
+129 antistoffen tegen erys - specificiteit -
+130 ident. irregulaire a.s. tegen erys na po
+131 190034 afwezigheidsdag  a006
+132 ligase chain reaction -lcr-
+133 uterus      - intra-uterine device inbre
+134 mri bijnier
+135 190021 klinische opname a002
+136 melkzuur enzymatisch
+137 blaas       - catheter a demeure - inbre
+138 betasubunit bep. mbv. ria hcg
+139 sikkelcel
+140 alfa-1-foetoproteine
+141 cholesterol totaal
+142 triglyceriden - enzymatisch
+143 cholesterol hdl
+144 afereseplasma gesplitst fq1 en fq2
+145 ca 15.3 - tumormarker mbv meia
+146 190205 klasse 3b        a205
+147 ca-19.9 tumormarker
+148 behandeltijd - eenheid t4 - megavolt
+149 ct bekken
+150 heup
+151 ct wervelkolom - lumbaal
+152 bot - densitometrie lwk
+153 bot - densitometrie femurhals
+154 titratie directe antiglobulinetest - coo
+155 vrw.gesl.org- exc.destruct.path.afwijkin
+156 analgesie   - epiduraal door anesthesist
+157 sgot - asat kinetisch
+158 urinewegen  - urodynamisch onderzoek-vij
+159 uterus      - extirpatie abdominaal radi
+160 maag - ontledig.-scint vast-vloeib.voeds
+161 darm - colonpassage scint.comp.vervolg
+162 mri heup
+163 echo onderbuik
+164 creatine fosfokinase mb - spoed
+165 troponine-t mbv elisa
+166 behandeltijd - eenheid t2 - megavolt
+167 ovarium     - debulking ovariumcarcinoom
+168 sgpt - alat kinetisch
+169 cervix      - lisexcisie portio - diathe
+170 uterus      - extirpatie abdominaal tota
+171 hart        - doppler echocardiografie 2
+172 uterus      - carc. cervix vlgs. werthei
+173 hematologie - ontstek.scint.tot.lichaam
+174 ovarium     - adnex-extirpatie dmv lapar
+175 pyelografie --wo niertransplantaat--
+176 longfunctie - co2 - capnografie
+177 amylase
+178 ammoniak
+179 melkzuurdehydrogenase -ldh- kinetisch
+180 fibrinogeen
+181 trombocyten - leuko verwijderd - 5 donor
+182 haptoglobine
+183 trombinetijd
+184 celkweek en isolatie
+185 determinatie en orient. typering -dmv ce
+186 buik        - proeflaparotomie
+187 blaas       - suprapubische katheter inb
+188 dikke darm  - sigmoidoscopie met flexibe
+189 vulva       - vulvectomie zonder lieskli
+190 differentiele telling automatisch
+191 interc.consult klinisch  radiotherapie
+192 zwangerschapsreactie - spoed
+193 creatinefosfokinase -kinetisch-
+194 ethanol -enzymatisch of gaschromatografi
+195 colon inloop
+196 inwend.geneesk.    jaarkaart kosten-out
+197 vitamine d3
+198 onderzoek dunne darm m-z duodenum
+199 wervelkolom - cervicaal
+200 ammoniak - spoed
+201 trombotest
+202 fenytoine kwantitatief
+203 antitrombine iii mbv chromogeen-n-substr
+204 mri grote hersenen
+205 wervelkolom - thoracaal
+206 wervelkolom - thoracolumbale overgang
+207 toegangschir- c.v.d.-katheter perifeer b
+208 erytrocyten leukocyten verwijderd bestra
+209 interc.consult klinisch  neurologie
+210 echogeleide als ass. bij punctie-biopsie
+211 pijnbestrijd- aanleggen patient controll
+212 crp c-reactief proteine
+213 ct a.pulmonalis
+214 cytologisch onderzoek - liquor cerebrosp
+215 erytrocyten
+216 buffy coat
+217 klinisch tarief
+218 cytologisch onderzoek - diversen -
+219 totaal t4 - thyroxine immunofluorimetris
+220 vagina      - biopsie-punctie-cytologie
+221 blaas       - cystoscopie
+222 sinus
+223 echografie  - genitalia interna
+224 brachytherapie - interstitieel - intensi
+225 clostridium elisa-test
+226 kalium vlamfotometrisch
+227 perif.vaten - duplexonderzoek - veneus
+228 dikke darm  - appendectomie nno
+229 interc.consult klinisch  chirurgie
+230 voet
+231 cytologisch onderzoek - urine niercyste
+232 schoudergewricht
+233 chloride -ionselectief-
+234 antinucleaire factor -anf-
+235 inwend.geneesk.  korte kaart kosten-out
+236 bovenarm
+237 vagina      - scopie incl.evt.vulvabiops
+238 vagina      - overige excisie pathologis
+239 vulva       - ruime lokale excisie van a
+240 nieren - renografie lasix
+241 parathormoon mbv radioisotopen
+242 orthopantomogram 'panoramixopname' gebit
+243 echo hals --waaronder schildklier--
+244 mec-a-bepaling voor mrsa mbv pcr
+245 buik        - punctie ascites ontlastend
+246 vervolgconsult poliklinisch
+247 uterus      - extirpatie - abdominaal me
+248 doxorubicine liposomal --caelyx--
+249 ct lever en galwegen
+250 onderzoek van elders niet beoordeeld
+251 cervix      - conisatie
+252 morfometrie
+253 bloedgroepbep. anders dan abo per bloedg
+254 uitsluiten irregulaire a.s. tegen erys d
+255 punctie cyste tumor ed. door radioloog o
+256 pyelografie antegraad via punctie
+257 creatinine - spoed
+258 vitamine b6
+259 vitamine e -hplc-methode
+260 vitamine b1 - thiamine
+261 interc.consult vervolg klinisch  interne
+262 intensive care ligdag - 1e tot en met 5e
+263 anesthesie  - bij vervoer beademde patie
+264 creatine fosfokinase isoenzym ckmb
+265 cvvhd       --continue veno-veneuze hemo
+266 intensive care ligdag - 6e tot en met 14
+267 uterus      - curettage - diagnostisch
+268 ijzer
+269 cervix      - curettage
+270 buik        - stag.laparotom.-omentect.-
+271 echo tractus urogenitalis-bekken
+272 eiwit -colorimetrisch- totaal
+273 microalbumine immunonefelometrisch
+274 ct hals
+275 aluminium
+276 erytrocyten tellen - elektronisch
+277 duplexscan - venen been
+278 fsh enzym-immunologisch
+279 natrium - vlamfotometrisch - spoed
+280 lh mbv radioisotopen
+281 progesteron mbv radioisotopen
+282 prolactine mbv eia
+283 oestradiol mbv radioisotopen -ria
+284 vrw.gesl.org- plastische operatie van vu
+285 testosteron mbv radioisotopen
+286 sex-hormone-binding globuline mbv ria
+287 vagina      - tension-free vaginal tape
+288 vagina      - colpocleisis lefort
+289 gemcitabine
+290 kalium vlamfotometrisch - spoed
+291 buikoverzicht - op zaal
+292 echografie-doppler vena cava inferior en
+293 echo been
+294 vitamine b2
+295 vitamine b3
+296 vitamine a
+297 beademing - anesthesie - eerste dag
+298 lymf.syst.  - stageringslymfadenectomie
+299 widal agglutinatie - yersinia 3
+300 widal agglutinatie - yersinia 9
+301 foliumzuur mbv radioisotopen
+302 dikke darm  - colonoscopie met biopsie
+303 darm        - katheteriseren stoma
+304 interc.consult vervolg klinisch  anesthe
+305 hart - functie gated bloodpool rust
+306 echografie a vue ivw zwangerschap - met
+307 onderzoek via percutane veneuze katheter
+308 echografie-doppler v.jugularis
+309 ven. d.s.a. vena cava inferior
+310 anti-hepatitis-c-virus mbv elisa
+311 beademing - anesthesie - tweede t-m vijf
+312 vitamine b12 mbv chemieluminescentie
+313 klinische kaart - verloskunde en gynaeco
+314 vulva       - partiele vulvectomie
+315 vrw.gesl.org- adnex-extirpatie dmv lapar
+316 zwangerschapsreactie
+317 rib-sternum
+318 interc.consult klinisch  interne ziekten
+319 brachytherapie - interstitieel - bijzond
+320 osmolaliteit
+321 digoxine
+322 hepatitis-c-virus roche -hcvr- mbv pcr
+323 bloedgroep abo en rhesusfactor
+324 cervix      - portio - lasercoagulatie
+325 vagina      - scopie excl.weefselwegname
+326 cytologisch onderzoek - pleuravocht -
+327 huidplastiek- z-plastiek huid hoofd en h
+328 ct totale lichaam
+329 pyelografie retrograad
+330 echo pancreas en milt
+331 brain natriuretic peptide -bnp- mbv immu
+332 duodenum    - oesofagogastroduodenoscopi
+333 interc.consult klinisch  urologie
+334 simulator - gebruik voor aanvang megavol
+335 rhesusfactor d - centrifugeermethode - e
+336 darm - colonpassage scint.comp.statisch
+337 echo en rontgen als ass. bij drainage ab
+338 gentamycine kwn - immuno-assay
+339 echo thorax
+340 ro-gel. als ass. bij punktie - biopsie t
+341 onderz. naar aanwezigheid van koude anti
+342 geb. antistoffen tegen erys - dir.coombs
+343 geb. antistoffen tegen erys - dir. coomb
+344 ovarium     - redebulking ovarium carcin
+345 ovarium     - excisie cyste via laparosc
+346 haemoglobine foto-electrisch - spoed
+347 behandelen  - in hyperpressietank
+348 perif.vaten - doppler-onderz.oppervl.ven
+349 perif.vaten - duplexscan arterieel cruro
+350 buik        - second-look-oper.stagering
+351 elutie van auto-antistoffen tegen erytro
+352 bloedgroepbepaling anders dan abo  kidd
+353 buik        - excisie patholog.afwijking
+354 17-hydroxyprogesteron mbv ria
+355 delta-4-androsteendion
+356 dhea-sulfaat met extractie mbv ria
+357 trombocyten tellen - spoed
+358 enkel
+359 vrw.gesl.org- aspiratie of microcurett.-
+360 bronchus    - bronch.toilet door verpl.-
+361 immunoglobuline a                    iga
+362 heparine anti-xa
+363 ro-gel. als ass. bij drainage nier-nefro
+364 echo nier
+365 occult bloed - kwalitatief-
+366 echo buikwand
+367 cytologisch onderzoek - buiktumorpunctie
+368 reticulocyten tellen mbv facscan
+369 buik        - omentumplastiek
+370 ct nier
+371 cytologisch onderzoek - leverpunctie -
+372 echogeleide als ass.bij punctie-biopsie
+373 hart        - resuscitatie
+374 uterus      - extirpatie abdom.totaal me
+375 vrw.gesl.org- adhesiolysis ovarium plus
+376 cytologisch onderzoek - vulva -
+377 ct retroperitoneum
+378 anti-hav ig of igg-elisa of ria- in een
+379 cde fenotypering
+380 antist.tegen hepatitis-b surface antigee
+381 hepatitis-b-anti-core igm
+382 buik        - littekenbreuk - plastische
+383 vagina      - operatie vesicovaginale fi
+384 vulva       - hechten van vulva
+385 mycobacterium mbv pcr
+386 huid        - transcutane po2 en pco2 me
+387 glucosebepaling -kwantitatief -
+388 ct-gel. als ass. bij punctie - biopsie i
+389 cytologisch onderzoek - endocervix -
+390 bloedgroepantigenen andere dan abo-rhesu
+391 oestron mbv radioisotopen
+392 lymf.syst.  - lymfadenectomie dmv laparo
+393 cytostatica - infuustherapie
+394 echogeleide als ass. bij drainage intrap
+395 rituximab
+396 vagina      - vaginotomie
+397 echografie a vue ivm zwangerschap - rout
+398 blaas       - voorste en achterste exent
+399 ureter - splintografie cq opspuiten uret
+400 blaas       - bladder wash-out
+401 kruisproef volledig -drie methoden-
+402 duodenum    - inbrengen voedingssonde in
+403 e.m.g.      - elektromyografisch onderzo
+404 knie - m-z onderbeen
+405 ct arterien hersenen
+406 igg antistoffen tegen heparine-pf4-compl
+407 abortus     - overige technieken
+408 echografie  - transuretraal prostaat
+409 eiwitspectrum -elektroforese kwn. bep. f
+410 immunoglobuline g                    igg
+411 immunoglobuline m                    igm
+412 leucocyten tellen -electronisch- spoed
+413 paraproteine typering mbv monospecifieke
+414 eiwitfractionering mbv ief
+415 immunofixatie
+416 immunoforese na concentratie
+417 drainageprocedure onder rontgencontrole
+418 antigeendetectie - direct preparaat - hs
+419 antigeendetectie - direct preparaat - vz
+420 niet declarabele dagverpleging-bv klin.p
+421 interc.consult klinisch  reumatologie
+422 anti-cytomegalovirus ig of igg -elisa
+423 crp c-reactief proteine - spoed
+424 igm-as. tegen cmv virus
+425 anti-epstein-barr vca igm mbv elisa
+426 anti-epstein-barr na igg mbv elisa
+427 anti-epstein-barr vca igg mbv elisa
+428 complementcomponent c3 kwn.
+429 complementcomponent c4 kwn .
+430 dna - farr-assay mbv ria
+431 legionella antigeen sneltest
+432 complementdeficientie ond.bij afwezigh.a
+433 longfunctie - spirometrie
+434 screening antistoffen erytrocyten
+435 longfunctie - stroomvolume curve
+436 sacrum-os coccygis-s.i.gewrichten
+437 proteine-c-activiteit
+438 igm anticardiolipine mbv elisa
+439 igg anticardiolipine mbv elisa
+440 antist. specifiek mbv elisa histonen of
+441 stollingsfactor - viii - activiteit
+442 anticoagulans lupus mbv elisa
+443 proteine-s-antigeen -totaal
+444 proteine-s-antigeen -vrij
+445 behandeltijd - eenheid t3 - megavolt
+446 transferrine mbv ics
+447 factor ii mutatie mbv pcr
+448 factor v leiden -r506q- mbv dna-test
+449 lymf.syst.  - lymfekliertoilet diep - li
+450 tuba uterina- excisie parovariale cyste
+451 echo bovenbeen
+452 ph-meting
+453 spraakaudiometrie  -  standaard - audiol
+454 mandibula-kaakgewricht
+455 mri orbita
+456 high sensitive crp -hscrp- nefelometrisc
+457 190101 bovenreg.toesl.  a101
+458 echo arteriae carotis sinistra
+459 echo arteriae carotis dextra
+460 bloedstollingsfactor xi - activiteit
+461 bloedstollingsfactor xii - activiteit
+462 bloedstollingsfactor ix - coagulatie
+463 uterus      - excisie-destructie path.af
+464 hyperthermie behandeling - h-1 -
+465 inbrengen voedings- of lavagesonde duode
+466 echo pleura
+467 pleura      - punctie - diagnostisch
+468 gefiltreerd erytrocytenconcentraat
+469 alfa-amylase
+470 vancomycine kwn - immuno-assay
+471 interc.consult vervolg klinisch  chirurg
+472 echografie-doppler venen been
+473 mictie-cysto-uretrografie
+474 totale gebitsstatus
+475 vrw.gesl.org- adhesiolysis ovaria-tubae
+476 ct pancreas en milt
+477 doorlichting zonder opname buik
+478 echogeleide als ass. bij punctie abdomen
+479 echo nieren-urinewegen
+480 cytologisch onderzoek tbv bevolkingsonde
+481 bloedstollingsfactor v - kwantitatief -
+482 bloedstollingsfactor vii - coagulatie
+483 von willebrand profiel mbv protease
+484 cytologisch onderzoek - schildklier  pun
+485 uterus      - extirpatie vaginaal totaal
+486 nucleair onderzoek van elders
+487 unknown
+488 peritoneum  - omentectomie
+489 vulva       - therapeutische punctie aan
+490 interc.consult klinisch  anesthesie
+491 urethra     - dilatatie meatus
+492 antist. tegen acetylcholinereceptoren
+493 aspect supernatant
+494 infuus      - bloed
+495 thorax      - zuigdrainage behandeling a
+496 ovarium     - ovariopexie -excl.torsie-
+497 prostaatspecifiek antigeen -psa- mbv imm
+498 antist. tegen hiv-e of hiv-c
+499 direct ondz. naar rs-virus antigeen mbv
+500 para-influenza-1-virus mbv pcr
+501 ureum - spoed
+502 humaan metapneumovirus kwl. mbv dna-rna-
+503 antigeendetectie mbv ift -influenza-a
+504 antigeendetectie mbv ift -influenza-b
+505 buik        - laparoscopie - diagnostisc
+506 wormeieren - uitgebreid -vervolg-
+507 zink
+508 vrw.gesl.org- operatie van clitoris nno
+509 opname volgens barsonie
+510 lymf.syst.  - lymfeklierextirpatie para-
+511 uterus      - extirp.abd.vag.rad.- lymfa
+512 sgpt alat kinetisch - spoed
+513 buikoverzicht - staand
+514 dunne darm  - mech.ileus-adhes.streng.-i
+515 cytologisch onderzoek - hersenen -
+516 anti-rubella igg -elisa - in een monster
+517 anti-chlamydia iga mbv elisa
+518 anti-chlamydia igg mbv ind.ift
+519 buik        - adhesiolyse en biopsie dmv
+520 endoretrograde cholangiografie
+521 cystografie retrograad
+522 doorlichting bij niersteenvergruizing
+523 sgot asat kinetisch - spoed
+524 wisselen drain onder rontgencontrole
+525 kleurproef sabin-feldman - leishmania
+526 toxoplasmose mbv eia toxo-igg
+527 toxoplasmose mbv eia toxo-igm
+528 anti-rubella igm -elisa
+529 cbr -coxsackie-b-900-virus
+530 anti-parvovirus -ig of igg antist. ind.
+531 anti-parvovirus igm mbv ind.ift
+532 tuba uterina- aanbrengen clips tijdens l
+533 partus      - klin.of poliklin.met voorb
+534 international normalised ratio mbv tromb
+535 sect.caesar.- met voorbehandeling en kra
+536 mri tractus urogenitalis
+537 opspuiten hickman-katheter
+538 ro-gel. als ass. bij punctie - biopsie l
+539 lymf.syst.  - regionale lymfeklierdissec
+540 339849d toegangschir- c.v.d.-catheter v.
+541 hemoglobinen -abnormaal incl. hba2
+542 igg-index
+543 albumineratio
+544 immuno-elektroforese liquor na concentra
+545 dagverpleging - alle spec.beh.kind.-rev.
+546 huid        - verwijderen retentie cyste
+547 ro-gel. als ass. bij inbrengen endoproth
+548 lever       - excisie tumor of metastase
+549 lymf.syst.  - sentinel node procedure li
+550 gipskamer-ok - gebruik
+551 standaard materiaal n.n.o.
+552 zwachtelverband sling - aanleggen
+553 partiele gebitsstatus
+554 interc.consult poliklinisch
+555 vrw.gesl.org- second-look-oper.ovariumca
+556 teletherapie - megavolt fotonen bestrali
+557 190035 dagverpleging    a007
+558 oesofagografie - oraal
+559 1-25-oh2-vitamine d mbv hplc
+560 perif.vaten - verwijderen port-a-cath
+561 perif.vaten - inbrengen port-a-cath syst
+562 rontgenonderzoek onvolledig
+563 mri art. en ven.abdomen
+564 vagina      - extirpatie van vagina met
+565 neuronspecifiek enolase
+566 ct knie
+567 tuba uterina- reanastomose na sterilisat
+568 urinezuur met uricase u.v. spectrofotome
+569 obductie
+570 anesthesie  - epiduraal met bloedpatch
+571 dikke darm  - resectie sigmoid met prima
+572 dikke darm  - appendectomie acuut via me
+573 totaal t3 - trijoodthyronine mbv radiois
+574 t3-uptake latente bindingscap. geb. tbg
+575 echo bekken inhoud muv anatomiecode 83 t
+576 uterus      - tot. laparoscopische hyste
+577 plaatsen van v.cava filter
+578 eerste hulp - niet seh afdeling - elders
+579 melkzuur dehydrogenase - spoed
+580 buik        - second-look-oper.ovariumca
+581 itraconazol mbv hplc
+582 bepaling hepatitis-be-antigeen
+583 bepaling antist. hepatitis-be-antigeen
+584 |>
+585 []
+586 echo abdomen
+587 sediment
+588 klinische kaart - inwendige geneeskunde
+589 inwend.geneesk.   aanv.kaart kosten-out
+590 squamous cell carcinoma mbv eia
+591 ct abdomen
+592 ca-125 mbv meia
+593 aanname laboratoriumonderzoek
+594 telefonisch consult
+595 patient niet verschenen radiologie
+596 homocystine chromatografisch
+597 cytologisch onderzoek - ectocervix -
+598 bilirubine -geconjugeerd
+599 bilirubine - totaal
+600 glucose
+601 alkalische fosfatase -kinetisch-
+602 gammaglutamyltranspeptidase
+603 cea - tumormarker mbv meia
+604 ureum
+605 calcium
+606 albumine
+607 thorax
+608 190204 klasse 3a        a204
+609 buik        - stag.lap-tumorred.-omentec
+610 immunopathologisch onderzoek
+611 cytologisch onderzoek - ascites -
+612 histologisch onderzoek - grote resectiep
+613 glucose - spoed
+614 calcium - spoed
+615 hemoglobine foto-elektrisch
+616 melkzuur enzymatisch - spoed
+617 o2-saturatie
+618 ct thorax
+619 verlosk.-gynaec.  aanv.kaart kosten-out
+620 hematocriet mbv centrifuge
+621 totaal eiwit
+622 vulva       - rad.vulvectomie - opp.en d
+623 microscopisch onderzoek - gekleurd en on
+624 coupe ter inzage
+625 mri bekken
+#
+559 190 1.0
+354 278 1.0
+135 146 1656.0
+131 68 3.0
+557 126 3.0
+557 248 18.0
+557 88 293.0
+557 395 1.0
+126 593 2.0
+457 66 115.0
+457 403 1.0
+457 289 9.0
+457 266 3.0
+457 589 9.0
+457 60 33.0
+457 551 1.0
+457 110 2.0
+457 181 8.0
+608 457 365.0
+146 120 4.0
+146 487 8.0
+43 191 29.0
+0 1 906.0
+540 146 1.0
+593 354 1.0
+593 469 3.0
+593 598 878.0
+593 16 106.0
+593 233 3.0
+593 225 13.0
+593 34 2.0
+593 409 1.0
+593 613 161.0
+593 132 5.0
+593 623 99.0
+593 94 4.0
+593 365 1.0
+593 282 2.0
+593 587 285.0
+593 79 113.0
+593 201 18.0
+593 299 1.0
+407 611 1.0
+39 57 2.0
+53 401 182.0
+1 166 3.0
+1 582 1.0
+1 370 2.0
+1 484 1.0
+1 302 1.0
+1 575 1.0
+1 235 11.0
+1 104 16.0
+1 563 1.0
+1 486 3.0
+1 250 4.0
+144 68 19.0
+606 253 4.0
+606 462 1.0
+15 30 20.0
+543 493 1.0
+17 257 11.0
+140 57 43.0
+469 599 2.0
+20 614 54.0
+601 268 9.0
+275 212 1.0
+178 157 6.0
+200 512 2.0
+177 123 5.0
+156 71 3.0
+14 319 2.0
+116 71 3.0
+263 593 1.0
+570 593 1.0
+517 283 1.0
+518 57 1.0
+422 401 1.0
+426 427 2.0
+427 57 2.0
+425 426 2.0
+378 113 2.0
+310 69 3.0
+69 57 13.0
+530 422 1.0
+531 96 1.0
+516 528 1.0
+528 529 1.0
+442 460 1.0
+418 419 1.0
+419 146 1.0
+503 504 1.0
+504 57 1.0
+234 605 1.0
+440 183 2.0
+492 57 1.0
+498 605 1.0
+380 381 2.0
+129 342 4.0
+129 130 14.0
+203 443 2.0
+203 483 1.0
+61 263 1.0
+493 544 1.0
+90 492 1.0
+90 101 312.0
+297 207 1.0
+311 262 3.0
+347 43 13.0
+89 556 27.0
+166 556 11.0
+445 556 164.0
+148 81 11.0
+84 135 21.0
+85 92 2.0
+117 150 4.0
+117 509 2.0
+583 624 1.0
+582 583 1.0
+138 140 26.0
+29 497 1.0
+51 52 146.0
+599 600 927.0
+598 599 888.0
+16 501 43.0
+400 231 1.0
+137 223 1.0
+221 9 11.0
+74 9 22.0
+187 491 1.0
+8 400 1.0
+398 49 1.0
+323 335 1533.0
+390 128 20.0
+253 434 7.0
+352 57 2.0
+462 83 1.0
+481 406 1.0
+482 96 2.0
+460 461 1.0
+461 605 1.0
+153 594 4.0
+152 153 7.0
+236 246 2.0
+92 93 1.0
+319 334 2.0
+224 146 51.0
+331 605 13.0
+360 11 1.0
+216 57 1.0
+519 315 1.0
+353 611 1.0
+505 567 1.0
+382 56 1.0
+369 247 1.0
+67 610 3.0
+186 382 1.0
+186 496 1.0
+245 593 3.0
+580 4 1.0
+350 49 1.0
+609 555 3.0
+270 610 3.0
+103 532 1.0
+59 198 2.0
+291 471 1.0
+513 146 2.0
+145 531 1.0
+145 147 10.0
+592 145 21.0
+592 244 2.0
+147 57 27.0
+605 264 16.0
+605 431 1.0
+605 139 1.0
+614 52 129.0
+529 530 1.0
+379 390 140.0
+603 605 229.0
+95 481 2.0
+95 437 2.0
+184 418 1.0
+251 325 3.0
+269 108 1.0
+169 237 6.0
+324 251 1.0
+91 6 109.0
+18 19 36.0
+233 2 2.0
+143 412 2.0
+141 142 2.0
+5 255 1.0
+225 57 21.0
+52 13 148.0
+195 146 3.0
+428 429 3.0
+429 602 2.0
+432 430 1.0
+37 57 2.0
+34 39 2.0
+624 5 46.0
+624 134 1.0
+264 212 18.0
+164 423 3.0
+193 179 8.0
+2 91 162.0
+2 37 2.0
+2 54 1.0
+257 18 52.0
+257 141 2.0
+257 279 430.0
+212 29 19.0
+212 456 1.0
+423 57 28.0
+213 146 8.0
+591 249 1.0
+87 607 3.0
+405 11 1.0
+149 594 2.0
+7 68 4.0
+274 618 16.0
+11 146 11.0
+566 146 1.0
+249 619 1.0
+370 68 2.0
+476 594 1.0
+377 149 1.0
+618 7 7.0
+618 536 1.0
+328 68 4.0
+151 246 1.0
+388 594 1.0
+265 593 2.0
+521 334 1.0
+611 612 97.0
+367 4 2.0
+218 593 3.0
+597 593 43.0
+389 246 1.0
+515 56 1.0
+371 76 3.0
+214 593 2.0
+75 593 10.0
+118 76 1.0
+78 76 1.0
+326 593 10.0
+484 593 1.0
+231 593 2.0
+72 246 34.0
+376 56 1.0
+480 246 1.0
+393 593 1.0
+545 245 5.0
+545 393 1.0
+545 397 2.0
+545 454 1.0
+545 133 1.0
+545 396 1.0
+545 508 1.0
+303 59 1.0
+336 161 3.0
+161 450 1.0
+355 285 2.0
+185 607 1.0
+356 57 4.0
+76 243 7.0
+76 163 2.0
+76 330 2.0
+76 77 2.0
+66 68 207.0
+12 57 80.0
+190 346 900.0
+321 605 2.0
+572 103 1.0
+228 103 2.0
+302 246 1.0
+571 228 1.0
+188 49 1.0
+499 500 1.0
+128 341 2.0
+128 154 3.0
+430 590 1.0
+522 121 2.0
+477 59 2.0
+119 607 4.0
+248 593 9.0
+417 80 1.0
+514 611 1.0
+402 43 1.0
+332 8 1.0
+277 146 14.0
+40 137 1.0
+40 171 1.0
+40 386 1.0
+40 267 1.0
+40 384 1.0
+403 0 1.0
+586 520 1.0
+459 146 1.0
+458 459 2.0
+293 0 3.0
+575 624 1.0
+451 146 1.0
+80 337 1.0
+80 394 1.0
+80 478 1.0
+80 538 1.0
+366 594 1.0
+337 490 1.0
+243 246 4.0
+105 210 1.0
+364 135 1.0
+479 246 45.0
+163 246 2.0
+330 334 1.0
+466 586 1.0
+77 594 1.0
+339 340 1.0
+271 146 3.0
+394 135 1.0
+478 594 1.0
+210 246 1.0
+372 112 1.0
+98 9 18.0
+223 593 61.0
+408 593 1.0
+397 43 2.0
+306 593 2.0
+308 309 1.0
+292 277 1.0
+472 146 2.0
+578 246 1.0
+272 57 6.0
+120 68 9.0
+414 415 1.0
+409 410 1.0
+351 434 2.0
+520 256 1.0
+358 146 1.0
+27 28 1.0
+215 621 3.0
+208 68 6.0
+276 57 7.0
+194 190 2.0
+447 448 2.0
+448 96 2.0
+86 57 8.0
+202 203 1.0
+26 446 3.0
+180 157 12.0
+301 312 10.0
+6 601 155.0
+19 20 35.0
+278 517 1.0
+278 280 31.0
+25 412 71.0
+602 498 1.0
+602 331 7.0
+602 432 1.0
+343 385 1.0
+342 343 4.0
+468 144 17.0
+468 208 4.0
+468 420 1.0
+289 68 9.0
+338 470 1.0
+550 232 1.0
+600 499 1.0
+613 50 108.0
+387 57 1.0
+346 23 61.0
+346 63 97.0
+182 234 1.0
+171 176 1.0
+373 374 1.0
+305 68 1.0
+82 148 1.0
+23 357 67.0
+620 259 1.0
+173 593 1.0
+125 57 3.0
+615 177 107.0
+541 434 1.0
+362 606 1.0
+64 53 43.0
+113 380 3.0
+113 387 1.0
+381 310 4.0
+322 69 2.0
+150 246 4.0
+456 57 1.0
+4 593 82.0
+612 593 235.0
+56 593 40.0
+596 246 1.0
+111 453 1.0
+111 114 1.0
+386 71 1.0
+546 593 1.0
+327 612 1.0
+502 503 1.0
+81 135 10.0
+464 246 1.0
+130 352 2.0
+439 440 2.0
+406 57 1.0
+542 215 1.0
+438 439 2.0
+424 412 1.0
+268 13 13.0
+544 57 1.0
+415 416 1.0
+416 434 1.0
+361 411 1.0
+410 361 1.0
+411 542 1.0
+610 218 3.0
+610 371 5.0
+610 252 1.0
+610 99 8.0
+465 146 1.0
+494 401 2.0
+71 593 102.0
+262 495 1.0
+266 593 3.0
+490 146 29.0
+229 146 2.0
+318 146 9.0
+65 146 5.0
+209 146 6.0
+191 1 14.0
+421 135 1.0
+333 146 2.0
+554 146 1.0
+304 146 2.0
+471 146 1.0
+261 146 2.0
+534 321 2.0
+534 202 1.0
+196 246 4.0
+589 68 10.0
+235 0 25.0
+581 605 1.0
+24 559 1.0
+24 178 9.0
+24 180 9.0
+24 301 9.0
+24 41 1.0
+24 320 5.0
+24 197 3.0
+226 272 13.0
+290 200 2.0
+290 21 16.0
+525 526 1.0
+217 68 3.0
+60 68 59.0
+588 68 38.0
+313 68 5.0
+404 421 1.0
+22 190 26.0
+401 182 9.0
+401 362 1.0
+401 136 99.0
+401 616 102.0
+431 212 1.0
+412 15 63.0
+412 275 1.0
+412 164 3.0
+412 351 1.0
+412 338 3.0
+35 543 1.0
+35 452 1.0
+35 46 2569.0
+35 506 1.0
+35 316 2.0
+548 609 1.0
+280 424 1.0
+280 281 5.0
+132 57 7.0
+68 131 2.0
+68 540 1.0
+68 14 86.0
+68 116 8.0
+68 570 1.0
+68 378 1.0
+68 297 2.0
+68 311 1.0
+68 347 23.0
+68 84 16.0
+68 221 10.0
+68 74 19.0
+68 187 2.0
+68 398 2.0
+68 360 1.0
+68 519 1.0
+68 353 1.0
+68 369 1.0
+68 67 9.0
+68 186 11.0
+68 580 1.0
+68 350 1.0
+68 270 7.0
+68 184 2.0
+68 169 5.0
+68 324 1.0
+68 377 1.0
+68 515 1.0
+68 214 2.0
+68 326 10.0
+68 376 1.0
+68 303 1.0
+68 185 1.0
+68 572 1.0
+68 571 1.0
+68 514 1.0
+68 402 1.0
+68 332 1.0
+68 40 144.0
+68 366 1.0
+68 408 1.0
+68 358 1.0
+68 550 1.0
+68 373 1.0
+68 173 1.0
+68 546 1.0
+68 465 1.0
+68 494 1.0
+68 229 2.0
+68 333 1.0
+68 548 1.0
+68 392 2.0
+68 510 2.0
+68 449 1.0
+68 539 2.0
+68 549 5.0
+68 298 9.0
+68 44 33.0
+68 160 37.0
+68 240 10.0
+68 569 1.0
+68 558 1.0
+68 307 2.0
+68 174 2.0
+68 345 1.0
+68 344 29.0
+68 70 3.0
+68 348 1.0
+68 561 2.0
+68 560 3.0
+68 211 11.0
+68 467 1.0
+68 547 1.0
+68 399 2.0
+68 463 1.0
+68 109 3.0
+68 511 1.0
+68 159 14.0
+68 485 2.0
+68 220 5.0
+68 564 1.0
+68 383 1.0
+68 238 3.0
+68 287 1.0
+68 475 1.0
+68 359 1.0
+68 106 8.0
+68 155 3.0
+68 107 7.0
+68 97 1.0
+68 314 2.0
+68 48 15.0
+68 189 9.0
+68 524 2.0
+123 2 5.0
+41 157 1.0
+54 36 1.0
+176 593 18.0
+433 435 2.0
+435 246 1.0
+392 49 1.0
+510 170 1.0
+449 612 1.0
+539 488 2.0
+549 100 3.0
+298 56 4.0
+44 45 33.0
+47 593 31.0
+45 47 33.0
+160 336 3.0
+83 12 15.0
+30 57 46.0
+104 105 10.0
+454 135 1.0
+244 57 3.0
+579 523 79.0
+136 605 156.0
+616 27 1.0
+616 617 133.0
+179 138 25.0
+179 323 569.0
+50 51 102.0
+273 57 2.0
+102 49 1.0
+623 90 302.0
+473 146 2.0
+252 56 1.0
+127 68 92.0
+563 274 1.0
+625 68 18.0
+134 625 1.0
+204 146 6.0
+162 594 2.0
+455 246 1.0
+536 433 1.0
+31 32 2.0
+33 127 3.0
+32 33 5.0
+385 482 1.0
+279 290 745.0
+13 24 3728.0
+13 226 21.0
+94 290 3.0
+565 590 1.0
+240 593 7.0
+420 334 1.0
+486 607 1.0
+617 165 9.0
+569 593 1.0
+365 604 1.0
+558 146 1.0
+283 391 3.0
+391 57 2.0
+93 135 1.0
+341 603 1.0
+198 146 4.0
+250 0 4.0
+307 308 1.0
+307 577 1.0
+509 246 2.0
+537 246 1.0
+57 85 4.0
+57 513 1.0
+57 195 3.0
+57 213 15.0
+57 87 5.0
+57 477 2.0
+57 119 2.0
+57 417 1.0
+57 458 1.0
+57 293 3.0
+57 451 1.0
+57 479 30.0
+57 339 1.0
+57 271 2.0
+57 372 1.0
+57 292 1.0
+57 305 1.0
+57 82 1.0
+57 318 5.0
+57 209 4.0
+57 304 1.0
+57 404 3.0
+57 204 3.0
+57 31 2.0
+57 553 1.0
+57 595 12.0
+57 329 1.0
+57 363 1.0
+57 222 1.0
+57 62 71.0
+57 474 2.0
+57 38 2.0
+57 230 1.0
+57 199 2.0
+242 554 1.0
+320 57 2.0
+28 423 2.0
+174 170 1.0
+167 610 11.0
+345 611 1.0
+496 612 1.0
+344 610 11.0
+88 593 162.0
+500 502 1.0
+413 414 1.0
+241 605 2.0
+553 554 1.0
+533 535 1.0
+70 58 1.0
+595 405 1.0
+115 68 4.0
+348 349 1.0
+227 593 4.0
+349 227 1.0
+561 167 1.0
+560 135 2.0
+488 505 3.0
+452 212 1.0
+211 593 5.0
+577 309 1.0
+467 207 1.0
+281 283 4.0
+282 355 1.0
+497 57 1.0
+437 438 2.0
+443 444 2.0
+444 447 2.0
+96 57 192.0
+63 357 65.0
+255 146 1.0
+99 367 2.0
+99 75 23.0
+99 118 1.0
+175 246 2.0
+121 246 3.0
+256 521 1.0
+256 122 6.0
+329 43 1.0
+101 113 184.0
+368 541 1.0
+335 516 1.0
+335 379 81.0
+335 525 1.0
+335 413 1.0
+317 246 3.0
+395 68 1.0
+363 364 1.0
+547 146 1.0
+538 146 1.0
+340 591 1.0
+562 224 1.0
+436 117 1.0
+232 236 3.0
+434 518 1.0
+434 425 1.0
+434 129 19.0
+434 592 411.0
+434 254 31.0
+535 610 1.0
+587 124 61.0
+79 90 38.0
+286 283 3.0
+157 168 1435.0
+523 22 29.0
+168 193 18.0
+168 194 1.0
+512 579 69.0
+139 124 1.0
+334 445 44.0
+222 246 1.0
+3 246 6.0
+453 115 1.0
+590 581 1.0
+551 552 1.0
+441 442 3.0
+574 590 1.0
+594 78 1.0
+594 162 1.0
+594 562 1.0
+594 158 2.0
+556 464 1.0
+556 217 1.0
+285 356 4.0
+285 286 9.0
+607 566 1.0
+607 317 3.0
+495 207 1.0
+62 291 2.0
+62 466 1.0
+62 65 1.0
+154 401 3.0
+207 61 4.0
+207 265 1.0
+110 111 4.0
+621 216 2.0
+21 512 15.0
+573 574 1.0
+219 573 1.0
+474 242 2.0
+526 527 1.0
+527 35 1.0
+446 57 18.0
+142 157 13.0
+183 441 3.0
+181 468 10.0
+46 95 207.0
+46 428 3.0
+46 276 3.0
+46 26 6.0
+46 125 2.0
+46 322 1.0
+46 565 1.0
+46 241 1.0
+46 368 16.0
+46 192 2.0
+357 143 2.0
+357 25 64.0
+357 64 98.0
+201 57 28.0
+165 57 10.0
+36 42 11.0
+532 533 1.0
+450 172 1.0
+567 401 1.0
+73 328 11.0
+114 115 1.0
+254 57 25.0
+487 68 8.0
+399 146 2.0
+491 622 1.0
+604 615 1340.0
+501 17 5.0
+501 568 21.0
+124 273 2.0
+124 260 2.0
+158 593 2.0
+568 257 25.0
+172 156 2.0
+267 269 1.0
+463 610 1.0
+109 49 2.0
+511 610 1.0
+247 610 15.0
+374 176 1.0
+159 612 6.0
+170 612 5.0
+485 612 2.0
+108 610 7.0
+133 557 1.0
+576 610 1.0
+220 8 4.0
+288 593 1.0
+564 49 1.0
+383 146 1.0
+238 239 1.0
+325 56 3.0
+237 56 8.0
+287 288 1.0
+9 4 70.0
+396 557 1.0
+470 605 2.0
+38 593 4.0
+309 146 2.0
+55 246 105.0
+619 68 40.0
+112 593 87.0
+246 585 365.0
+246 89 6.0
+246 152 3.0
+246 476 1.0
+246 151 1.0
+246 388 1.0
+246 72 15.0
+246 545 244.0
+246 188 1.0
+246 306 1.0
+246 472 1.0
+246 578 1.0
+246 596 1.0
+246 196 2.0
+246 588 19.0
+246 313 2.0
+246 473 1.0
+246 455 1.0
+246 537 1.0
+246 175 2.0
+246 3 6.0
+246 73 4.0
+122 261 1.0
+296 507 1.0
+260 57 5.0
+312 258 2.0
+294 295 1.0
+295 620 1.0
+258 294 2.0
+197 534 1.0
+259 296 2.0
+230 608 1.0
+483 86 1.0
+49 611 25.0
+42 219 2.0
+475 98 1.0
+375 610 2.0
+315 407 1.0
+315 576 1.0
+315 375 2.0
+359 597 1.0
+58 9 6.0
+106 108 10.0
+155 98 2.0
+508 4 1.0
+284 610 3.0
+555 612 2.0
+107 9 3.0
+384 9 1.0
+97 98 1.0
+314 284 1.0
+622 610 6.0
+48 489 1.0
+239 56 8.0
+489 9 1.0
+100 102 1.0
+189 327 1.0
+199 205 2.0
+10 436 1.0
+205 206 2.0
+206 10 2.0
+299 300 1.0
+300 57 1.0
+524 522 2.0
+506 605 1.0
+507 605 1.0
+552 68 1.0
+316 285 1.0
+192 602 1.0
+584 389 1.0
+584 480 1.0
+584 55 122.0

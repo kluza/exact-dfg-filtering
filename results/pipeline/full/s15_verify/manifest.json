@@ -1,0 +1,65 @@
+{
+ "stage": "s15_verify",
+ "key": "d5b3b575182de234ac6c3ee80432066f9091e016483ecd3c5ece2c93e4fd1947",
+ "key_parts": {
+  "stage": "s15_verify",
+  "version": 2,
+  "code": "760fd5d8bdb5360c504a58c6cd9c0f465769f73d756ff261caca892f3941e700",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "f43e71f3dd2858daf53a14f7c817c4957bd1e5229851891b88e47245f26a0678",
+  "depends": {
+   "s01_data": "ac7e2aabfaa5e0ec28e14d8bf6f0872409e686a58afa391c4878e2b0c8e5941e",
+   "s02_facts": "7ff13eba565848edaa50731bd963df5d71e55379c7e21511dd9adb2c93981608",
+   "s03_heuristics": "10084922c1a48bafd81b02706f2e3852d56a2036730af248e15e59eccdffe1cd",
+   "s04_kmin": "d83bc004d7fbfa1cef247b0fd111ac9a3ffe41a2a5c4673246bcbc720d5c9e90",
+   "s06_knee": "b90be76775e445c324e52f4b7fe395098f4dfe20a159d534df1f5bf7b912a268",
+   "s05_frontier": "5843d74461460189b0f36a829948ac057fbf2b4aa5a1873d89dc82f2da9cd67f",
+   "s07_equal_budget": "36e2a066e4422ad374ad0e4af9efb8aee9ad4a0bb80f41ea80a8680ee4039a07",
+   "s08_fitness": "de0eee6922c54c9641fb2f0d723163a047f9f8f7e6f48a4b081ff766aeefaf16",
+   "s09_entropia": "fa84430714872fef70b3aa28cc54fbc44b0ca6a4b561e559fb33d48119c3eaf3",
+   "s11_analysis": "ef7167797c9a44a316bd6607b507ba499438211ca7e3bcd6bfe38bcef7512986",
+   "s12_fig_inputs": "8d00ca58be8f8c2baa42e73573042302dd21e39457ced8f62c34949846f4476f",
+   "s13_runtime": "8d542a7b4f6def0dc4c950d4e308b6832eef33cc9cacbd0fd24da8e763e10dc6",
+   "s14_tables_figures": "dd7c624879f93b8c308d9ad29dea64e30e19add3887a5013bf54539aa737b6d5"
+  },
+  "data": {}
+ },
+ "overrides": {},
+ "started": "2026-11-19T17:22:39+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "passed": true,
+  "gates": 10,
+  "notes": 2
+ },
+ "finished": "2026-11-19T17:22:43+00:00",
+ "seconds": 3.359,
+ "outputs": {
+  "report.md": "6622513727070d5f4d8102bf60bfd6ba0f4a5d172fc1356bc60c7edbcb7d4b46",
+  "verify.json": "e4d012829e97149fab61490db5148efdc496a4c24008a3d926d2211fdeca2d3b"
+ },
+ "outputs_digest": "36a17cbd5443a02811e628f3e94df2de92f3eebe99887fe473e9d9bc541ab467"
+}

@@ -1,0 +1,329 @@
+{
+ "rows": [
+  {
+   "key": "Logboek-3-casus-UWI",
+   "label": "UTI Cases",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 12,
+   "n_edges": 25,
+   "sizes": {
+    "G": 17,
+    "TWE": 17,
+    "TWE+G": 17,
+    "SMf": 17,
+    "SMf+G": 17
+   },
+   "k_min": 16,
+   "w_star": 4451,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 1,
+   "gap_rel": {
+    "fraction": "1/16"
+   }
+  },
+  {
+   "key": "Road-Traffic-Fine-Management-Process",
+   "label": "Road Traffic Fines",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 13,
+   "n_edges": 77,
+   "sizes": {
+    "G": 14,
+    "TWE": 17,
+    "TWE+G": 14,
+    "SMf": 17,
+    "SMf+G": 14
+   },
+   "k_min": 12,
+   "w_star": 531861,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 2,
+   "gap_rel": {
+    "fraction": "1/6"
+   }
+  },
+  {
+   "key": "Sepsis-Cases-Event-Log",
+   "label": "Sepsis Cases",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 18,
+   "n_edges": 130,
+   "sizes": {
+    "G": 22,
+    "TWE": 24,
+    "TWE+G": 22,
+    "SMf": 25,
+    "SMf+G": 22
+   },
+   "k_min": 18,
+   "w_star": 4140,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 4,
+   "gap_rel": {
+    "fraction": "2/9"
+   }
+  },
+  {
+   "key": "Hospital-Billing-Event-Log",
+   "label": "Hospital Billing",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 20,
+   "n_edges": 144,
+   "sizes": {
+    "G": 26,
+    "TWE": 30,
+    "TWE+G": 26,
+    "SMf": 31,
+    "SMf+G": 26
+   },
+   "k_min": 19,
+   "w_star": 278943,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 7,
+   "gap_rel": {
+    "fraction": "7/19"
+   }
+  },
+  {
+   "key": "BPIC-2012",
+   "label": "BPIC 2012",
+   "domain": "Finance",
+   "group": "real",
+   "n_vertices": 26,
+   "n_edges": 130,
+   "sizes": {
+    "G": 33,
+    "TWE": 36,
+    "TWE+G": 33,
+    "SMf": 38,
+    "SMf+G": 33
+   },
+   "k_min": 26,
+   "w_star": 80585,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 7,
+   "gap_rel": {
+    "fraction": "7/26"
+   }
+  },
+  {
+   "key": "BPIC-2017-Application-log",
+   "label": "BPIC 2017",
+   "domain": "Finance",
+   "group": "real",
+   "n_vertices": 28,
+   "n_edges": 178,
+   "sizes": {
+    "G": 37,
+    "TWE": 40,
+    "TWE+G": 37,
+    "SMf": 41,
+    "SMf+G": 37
+   },
+   "k_min": 28,
+   "w_star": 419134,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 9,
+   "gap_rel": {
+    "fraction": "9/28"
+   }
+  },
+  {
+   "key": "Conformance-Checking-Challenge-2019",
+   "label": "CCC 2019",
+   "domain": "Medical training",
+   "group": "real",
+   "n_vertices": 31,
+   "n_edges": 146,
+   "sizes": {
+    "G": 33,
+    "TWE": 35,
+    "TWE+G": 32,
+    "SMf": 39,
+    "SMf+G": 32
+   },
+   "k_min": 30,
+   "w_star": 420,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 2,
+   "gap_rel": {
+    "fraction": "1/15"
+   }
+  },
+  {
+   "key": "BPIC-2014-Detail-Incident-Activity",
+   "label": "BPIC 2014",
+   "domain": "IT service management",
+   "group": "real",
+   "n_vertices": 41,
+   "n_edges": 773,
+   "sizes": {
+    "G": 65,
+    "TWE": 74,
+    "TWE+G": 63,
+    "SMf": 74,
+    "SMf+G": 65
+   },
+   "k_min": 41,
+   "w_star": 149852,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 22,
+   "gap_rel": {
+    "fraction": "22/41"
+   }
+  },
+  {
+   "key": "BPIC-2018",
+   "label": "BPIC 2018",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 43,
+   "n_edges": 592,
+   "sizes": {
+    "G": 57,
+    "TWE": 70,
+    "TWE+G": 57,
+    "SMf": 72,
+    "SMf+G": 57
+   },
+   "k_min": 42,
+   "w_star": 1050031,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 15,
+   "gap_rel": {
+    "fraction": "5/14"
+   }
+  },
+  {
+   "key": "BPIC-2019",
+   "label": "BPIC 2019",
+   "domain": "Procurement",
+   "group": "real",
+   "n_vertices": 44,
+   "n_edges": 517,
+   "sizes": {
+    "G": 58,
+    "TWE": 73,
+    "TWE+G": 58,
+    "SMf": 73,
+    "SMf+G": 58
+   },
+   "k_min": 43,
+   "w_star": 595164,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 15,
+   "gap_rel": {
+    "fraction": "15/43"
+   }
+  },
+  {
+   "key": "BPIC-2020-Permit-Log",
+   "label": "BPIC 2020",
+   "domain": "Travel administration",
+   "group": "real",
+   "n_vertices": 53,
+   "n_edges": 548,
+   "sizes": {
+    "G": 76,
+    "TWE": 85,
+    "TWE+G": 76,
+    "SMf": 85,
+    "SMf+G": 76
+   },
+   "k_min": 55,
+   "w_star": 17335,
+   "optima": {
+    "value": 1,
+    "complete": true
+   },
+   "gap": 21,
+   "gap_rel": {
+    "fraction": "21/55"
+   }
+  },
+  {
+   "key": "BPIC-2015-municipality-1",
+   "label": "BPIC 2015 (Mun.\\ 1)",
+   "domain": "Public administration",
+   "group": "real",
+   "n_vertices": 400,
+   "n_edges": 4812,
+   "sizes": {
+    "G": 496,
+    "TWE": 633,
+    "TWE+G": 489,
+    "SMf": 675,
+    "SMf+G": 495
+   },
+   "k_min": 408,
+   "w_star": 11021,
+   "optima": {
+    "value": 8,
+    "complete": true
+   },
+   "gap": 81,
+   "gap_rel": {
+    "fraction": "27/136"
+   }
+  },
+  {
+   "key": "BPIC-2011",
+   "label": "BPIC 2011 (Hospital Log)",
+   "domain": "Healthcare",
+   "group": "real",
+   "n_vertices": 626,
+   "n_edges": 4124,
+   "sizes": {
+    "G": 918,
+    "TWE": 1121,
+    "TWE+G": 924,
+    "SMf": 1155,
+    "SMf+G": 928
+   },
+   "k_min": 824,
+   "w_star": 27334,
+   "optima": {
+    "value": 10,
+    "complete": false
+   },
+   "gap": 94,
+   "gap_rel": {
+    "fraction": "47/412"
+   }
+  }
+ ]
+}

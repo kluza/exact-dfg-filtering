@@ -1,0 +1,14 @@
+dataset,k,w_star,n_optima,optima_complete,route,model_hash,n_optima_lower_bound
+BPIC-2011,824,27334,10,False,second_stage,128be9e48d2ae433505568c771483d80ba16e6b8d830c55c5906045e6495f076,157464
+BPIC-2012,26,80585,1,True,enumeration,aabcd2db90ccd28a8d2f1f7f606d9fa51c26449c0431ecbd35f1e32a731f48e7,
+BPIC-2014-Detail-Incident-Activity,41,149852,1,True,enumeration,13ea072b0852d9600a8ea016adf393504c2ea65e33c8e7525ab560e89499d42f,
+BPIC-2015-municipality-1,408,11021,8,True,enumeration,84a2cc433cf4715857634fd604ae468a803d4669d11e95b5455c0a248e8e4214,
+BPIC-2017-Application-log,28,419134,1,True,enumeration,1396a76192600715e6b4ed879fb88a1573b1412dbec68d14c027aee9d7a49833,
+BPIC-2018,42,1050031,1,True,enumeration,7c028248ddbca59645ff133eb2de67ac2da777638f15ba30ba751c769045f711,
+BPIC-2019,43,595164,1,True,enumeration,d9a3208644773fa601d2aae968272128138473087f57d32d3384f6b9e7875bf9,
+BPIC-2020-Permit-Log,55,17335,1,True,enumeration,de62546cd33fc8f5fcae70e037210cab5ec155119e3296bced958f1e29f32245,
+Conformance-Checking-Challenge-2019,30,420,1,True,enumeration,5945c8f8581e5e71f0d86ae798cc89e69ea8736a9ef7a3fa13865395ca4a8a61,
+Hospital-Billing-Event-Log,19,278943,1,True,enumeration,308bc82b7f287714c17781d8ddd01ba957434a680fdffbc0da7b6b4e2c490e6f,
+Logboek-3-casus-UWI,16,4451,1,True,enumeration,ea17da1f03b243f30046df9b9bf811c2b446a9af7538d9753ac35bd539622636,
+Road-Traffic-Fine-Management-Process,12,531861,1,True,enumeration,00c54a60c959923e25bab395a097b2697b5a95ad036fde48414ac2c61e36f1bb,
+Sepsis-Cases-Event-Log,18,4140,1,True,enumeration,86fc8bfc1e2eea58914f475a47b0dc9dfe1c6623646f72f59f70396cc2904dda,

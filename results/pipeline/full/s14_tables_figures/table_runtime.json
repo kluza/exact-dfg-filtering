@@ -1,0 +1,660 @@
+{
+ "rows": [
+  {
+   "key": "Logboek-3-casus-UWI",
+   "label": "UTI Cases",
+   "lex": {
+    "median": 3.829041496,
+    "mean": 3.831162513,
+    "sd": 0.021589003,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 8.836250636,
+    "mean": 8.846921078,
+    "sd": 0.03506631097,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 3.924374469,
+    "mean": 3.931750054,
+    "sd": 0.0189065746,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 3.942396492,
+    "mean": 3.944158484,
+    "sd": 0.009171159328,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 12.7606251,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 2.137201797,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "5090909090909091/6400000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "Road-Traffic-Fine-Management-Process",
+   "label": "Road Traffic Fines",
+   "lex": {
+    "median": 11.40760398,
+    "mean": 11.41697073,
+    "sd": 0.06244500815,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 104.6674581,
+    "mean": 104.5632833,
+    "sd": 0.4433802029,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 6.102542044,
+    "mean": 6.105496106,
+    "sd": 0.009617105823,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 9.975333465,
+    "mean": 9.991029301,
+    "sd": 0.03036381006,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 110.7700001,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 3.789750294,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "14027777777777779/20000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "Sepsis-Cases-Event-Log",
+   "label": "Sepsis Cases",
+   "lex": {
+    "median": 18.28099997,
+    "mean": 18.28014997,
+    "sd": 0.08240157854,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 184.9333756,
+    "mean": 184.9807168,
+    "sd": 0.1217967995,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 11.00477052,
+    "mean": 11.01792071,
+    "sd": 0.02237022803,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 12.69739587,
+    "mean": 12.70670814,
+    "sd": 0.02437873865,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 195.9381461,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 5.395188206,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "1599264705882353/1875000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "Hospital-Billing-Event-Log",
+   "label": "Hospital Billing",
+   "lex": {
+    "median": 59.77012496,
+    "mean": 59.7773626,
+    "sd": 0.09994811522,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 227.256791,
+    "mean": 227.221729,
+    "sd": 0.1674169489,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 12.15931249,
+    "mean": 12.16935008,
+    "sd": 0.0249237121,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 49.21508289,
+    "mean": 49.22494574,
+    "sd": 0.108856948,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 239.4161035,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 2.870942904,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "3881578947368421/4750000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "BPIC-2012",
+   "label": "BPIC 2012",
+   "lex": {
+    "median": 95.46993754,
+    "mean": 95.46065824,
+    "sd": 0.1915064857,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 133.5475836,
+    "mean": 133.3803835,
+    "sd": 0.526278593,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 32.31547948,
+    "mean": 32.31246679,
+    "sd": 0.02770001146,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 12.31579145,
+    "mean": 12.32116253,
+    "sd": 0.028336084,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 165.8630631,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 4.294062707,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "20439999999999999/26000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "250000000000001/6500000000000000"
+   }
+  },
+  {
+   "key": "BPIC-2017-Application-log",
+   "label": "BPIC 2017",
+   "lex": {
+    "median": 209.36825,
+    "mean": 209.17025,
+    "sd": 0.6126527853,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 320.4951875,
+    "mean": 320.543146,
+    "sd": 0.2636717881,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 184.0617289,
+    "mean": 183.9849625,
+    "sd": 0.4053858711,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 13.24133354,
+    "mean": 13.2373001,
+    "sd": 0.03152190881,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 504.5569164,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 2.904339926,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "46518518518518519/56000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "Conformance-Checking-Challenge-2019",
+   "label": "CCC 2019",
+   "lex": {
+    "median": 25.55354149,
+    "mean": 25.59686643,
+    "sd": 0.14298648,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 238.9037501,
+    "mean": 239.4877081,
+    "sd": 1.800794456,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 14.68741708,
+    "mean": 14.69127492,
+    "sd": 0.02300061613,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 11.43452106,
+    "mean": 11.43123757,
+    "sd": 0.01896869443,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 253.5911672,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 8.09171412,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "24033333333333337/30000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "BPIC-2014-Detail-Incident-Activity",
+   "label": "BPIC 2014",
+   "lex": {
+    "median": 755.1298545,
+    "mean": 755.1078375,
+    "sd": 0.3384755973,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 1044.847813,
+    "mean": 1046.125066,
+    "sd": 4.605332216,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 1195.235417,
+    "mean": 1195.078421,
+    "sd": 0.7032484844,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 1034.224854,
+    "mean": 1034.210217,
+    "sd": 0.845871494,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 2240.083229,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 2.722511479,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "47125000000000003/51250000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "190000000000009/8200000000000000"
+   }
+  },
+  {
+   "key": "BPIC-2018",
+   "label": "BPIC 2018",
+   "lex": {
+    "median": 888.8993126,
+    "mean": 888.6766627,
+    "sd": 0.6062146766,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 1224.704896,
+    "mean": 1224.629146,
+    "sd": 0.4662812968,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 1135.151354,
+    "mean": 1135.8215,
+    "sd": 2.16155634,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 2682.428188,
+    "mean": 2682.986383,
+    "sd": 3.17465597,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 2359.85625,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 1.735657817,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "38380952380952383/42000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "BPIC-2019",
+   "label": "BPIC 2019",
+   "lex": {
+    "median": 533.4568336,
+    "mean": 533.4017083,
+    "sd": 0.2207406386,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 1349.467292,
+    "mean": 1349.178033,
+    "sd": 0.8147197662,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 268.7004375,
+    "mean": 268.7037707,
+    "sd": 0.1454478162,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 50.690979,
+    "mean": 50.70884994,
+    "sd": 0.05103907007,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 1618.167729,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 7.38459475,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "15916279069767441/17200000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "BPIC-2020-Permit-Log",
+   "label": "BPIC 2020",
+   "lex": {
+    "median": 1062.212375,
+    "mean": 1062.551883,
+    "sd": 2.019396106,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 1314.604896,
+    "mean": 1313.748817,
+    "sd": 1.84884141,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 103.490667,
+    "mean": 103.4763167,
+    "sd": 0.1007091779,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 59.27845812,
+    "mean": 59.29076662,
+    "sd": 0.05666146249,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 1418.095563,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 2.201652075,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "10192307692307693/11000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  },
+  {
+   "key": "BPIC-2015-municipality-1",
+   "label": "BPIC 2015 (Mun.\\ 1)",
+   "lex": {
+    "median": 68588.15888,
+    "mean": 68593.30559,
+    "sd": 99.10967128,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 936383.6379,
+    "mean": 936110.6617,
+    "sd": 2028.179826,
+    "n": 8,
+    "censored": false
+   },
+   "kmin": {
+    "median": 12048.40988,
+    "mean": 12052.28282,
+    "sd": 10.99983656,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 9925.228333,
+    "mean": 9923.872971,
+    "sd": 4.783657759,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 948432.0477,
+    "mean": null,
+    "sd": null,
+    "n": 8,
+    "censored": false
+   },
+   "speedup": {
+    "value": 22.42462171,
+    "censored": true
+   },
+   "lp_gap_nocuts": {
+    "fraction": "806486215538847187/816000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "4999999999999/2040000000000000"
+   }
+  },
+  {
+   "key": "BPIC-2011",
+   "label": "BPIC 2011 (Hospital Log)",
+   "lex": {
+    "median": 1059.481354,
+    "mean": 1059.370775,
+    "sd": 0.4644305777,
+    "n": 10,
+    "censored": false
+   },
+   "minsize": {
+    "median": 25755.4561,
+    "mean": 25757.74292,
+    "sd": 19.41221278,
+    "n": 10,
+    "censored": false
+   },
+   "kmin": {
+    "median": 866.9096255,
+    "mean": 866.8597417,
+    "sd": 0.5317797048,
+    "n": 10,
+    "censored": false
+   },
+   "knee": {
+    "median": 763.1310001,
+    "mean": 763.2936458,
+    "sd": 0.663587075,
+    "n": 10,
+    "censored": false
+   },
+   "two_stage": {
+    "median": 26622.36573,
+    "mean": null,
+    "sd": null,
+    "n": 10,
+    "censored": false
+   },
+   "speedup": {
+    "value": 23.60441732,
+    "censored": false
+   },
+   "lp_gap_nocuts": {
+    "fraction": "1638092800000000091/1648000000000000000"
+   },
+   "lp_gap_cuts": {
+    "fraction": "0/1"
+   }
+  }
+ ],
+ "cv_max": 0.007519360683,
+ "reps": 10,
+ "warmup": 1,
+ "short": true,
+ "censored_without_cuts": [
+  {
+   "key": "BPIC-2015-municipality-1",
+   "label": "BPIC 2015 (Mun.\\ 1)",
+   "problem": "lex"
+  },
+  {
+   "key": "BPIC-2015-municipality-1",
+   "label": "BPIC 2015 (Mun.\\ 1)",
+   "problem": "minsize"
+  }
+ ],
+ "time_limit": 1800.0,
+ "threads": 1,
+ "highs": "1.15.1"
+}

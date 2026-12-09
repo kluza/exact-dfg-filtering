@@ -1,0 +1,119 @@
+{
+  "N_datasets": 13,
+  "K_algorithms": 7,
+  "friedman_chi2": 35.15014164305952,
+  "friedman_pvalue": 4.0302461036297445e-06,
+  "average_ranks": [
+    {
+      "Algorithm": "Heuristic SMf",
+      "Average_Rank": 2.076923076923077
+    },
+    {
+      "Algorithm": "Heuristic TWE",
+      "Average_Rank": 2.8461538461538463
+    },
+    {
+      "Algorithm": "Optimal Rho",
+      "Average_Rank": 3.1923076923076925
+    },
+    {
+      "Algorithm": "Optimal Kappa",
+      "Average_Rank": 3.8846153846153846
+    },
+    {
+      "Algorithm": "Heuristic TWE+G",
+      "Average_Rank": 4.884615384615385
+    },
+    {
+      "Algorithm": "Heuristic SMf+G",
+      "Average_Rank": 4.884615384615385
+    },
+    {
+      "Algorithm": "Optimal Minimal",
+      "Average_Rank": 6.230769230769231
+    }
+  ],
+  "nemenyi_cd_005": 2.4984881958126968,
+  "pairwise_comparisons": [
+    {
+      "comparison": "Optimal Rho vs Heuristic SMf+G",
+      "W_statistic": 12.0,
+      "p_raw": 0.01708984375,
+      "p_holm": 0.068359375,
+      "med_diff_pp": 14.340217813297084,
+      "ci_diff_pp": [
+        2.82907263900648,
+        28.697066386076187
+      ],
+      "cliffs_delta": 0.39644970414201186,
+      "cliffs_ci": [
+        -0.0650887573964497,
+        0.7751479289940828
+      ]
+    },
+    {
+      "comparison": "Optimal Rho vs Heuristic TWE+G",
+      "W_statistic": 12.0,
+      "p_raw": 0.01708984375,
+      "p_holm": 0.068359375,
+      "med_diff_pp": 14.340217813297084,
+      "ci_diff_pp": [
+        1.9502108336036383,
+        28.999266848393624
+      ],
+      "cliffs_delta": 0.42011834319526625,
+      "cliffs_ci": [
+        -0.04142011834319527,
+        0.7988165680473372
+      ]
+    },
+    {
+      "comparison": "Optimal Rho vs Heuristic SMf",
+      "W_statistic": 31.0,
+      "p_raw": 0.339599609375,
+      "p_holm": 0.67919921875,
+      "med_diff_pp": -1.7745510759723748,
+      "ci_diff_pp": [
+        -6.854238699931415,
+        1.3603082956046952
+      ],
+      "cliffs_delta": -0.11242603550295859,
+      "cliffs_ci": [
+        -0.5739644970414202,
+        0.3727810650887574
+      ]
+    },
+    {
+      "comparison": "Optimal Rho vs Heuristic TWE",
+      "W_statistic": 34.0,
+      "p_raw": 0.454833984375,
+      "p_holm": 0.67919921875,
+      "med_diff_pp": -3.0371363803600837,
+      "ci_diff_pp": [
+        -6.32119931612003,
+        4.71118045941552
+      ],
+      "cliffs_delta": -0.07692307692307693,
+      "cliffs_ci": [
+        -0.5384615384615384,
+        0.38461538461538464
+      ]
+    },
+    {
+      "comparison": "Optimal Rho vs Optimal Minimal",
+      "W_statistic": 3.0,
+      "p_raw": 0.001220703125,
+      "p_holm": 0.006103515625,
+      "med_diff_pp": 37.18862702340016,
+      "ci_diff_pp": [
+        14.018055381068805,
+        49.62900346702178
+      ],
+      "cliffs_delta": 0.7159763313609467,
+      "cliffs_ci": [
+        0.3609467455621302,
+        0.9526627218934911
+      ]
+    }
+  ]
+}

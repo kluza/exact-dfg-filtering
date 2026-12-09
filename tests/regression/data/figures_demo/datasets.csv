@@ -1,0 +1,9 @@
+dataset,label,n_vertices,k_min,k_star,k_max,W_full
+UTI_Cases,UTI Cases,12,16,19,22,8623
+Road_Traffic,Road Traffic,13,12,14,18,707534
+Sepsis_Cases,Sepsis Cases,18,18,21,24,15230
+Hospital_Billing,Hospital Billing,20,19,22,27,545801
+BPIC_2012,BPIC 2012,26,26,31,34,169511
+BPIC_2017,BPIC 2017,28,28,33,36,785571
+CCC_2019,CCC 2019,31,30,35,40,709
+BPIC_2020,BPIC 2020,53,55,65,68,91727

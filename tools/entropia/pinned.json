@@ -1,0 +1,12 @@
+{
+  "jbpt_repository": "https://github.com/jbpt/codebase.git",
+  "jbpt_commit": "eced2d94cdc0f91c3e63ff83577d815b4eb9e18f",
+  "entropia_folder": "jbpt-pm/entropia",
+  "files_sha256": {
+    "jbpt-pm-entropia-1.7.jar": "973a10fcb67989fe2e8d2808f4d46b5794907344c6a276ba64d742605bfee5b1",
+    "lib/eigenvalue-0.1.1.jar": "b70610a076ba1a403d635465c75e45713118c616ed3dd2965c70f6893fc75856",
+    "lib/commons-math3-3.6.1.jar": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+  },
+  "main_class": "org.jbpt.pm.tools.QualityMeasuresCLI",
+  "javac_release": "11"
+}

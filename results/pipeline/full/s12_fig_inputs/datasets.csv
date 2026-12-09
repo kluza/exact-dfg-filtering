@@ -1,0 +1,16 @@
+dataset,label,group,n_vertices,k_min,k_star,k_max,k_star4,k_max4,W_full
+example-01,Example 1,synthetic,12,13,15,18,15,22,119
+example-02,Example 2,synthetic,12,13,14,18,18,22,172
+Logboek-3-casus-UWI,UTI Cases,real,12,16,17,21,17,22,8623
+Road-Traffic-Fine-Management-Process,Road Traffic Fines,real,13,12,14,19,16,24,707534
+Sepsis-Cases-Event-Log,Sepsis Cases,real,18,18,21,27,23,34,15230
+Hospital-Billing-Event-Log,Hospital Billing,real,20,19,22,30,23,38,545801
+BPIC-2012,BPIC 2012,real,26,26,31,39,36,50,169511
+BPIC-2017-Application-log,BPIC 2017,real,28,28,35,42,37,54,785571
+Conformance-Checking-Challenge-2019,CCC 2019,real,31,30,35,46,40,60,709
+BPIC-2014-Detail-Incident-Activity,BPIC 2014,real,41,41,49,61,55,80,483290
+BPIC-2018,BPIC 2018,real,43,42,48,64,56,84,2210711
+BPIC-2019,BPIC 2019,real,44,43,52,66,54,86,1637121
+BPIC-2020-Permit-Log,BPIC 2020,real,53,55,62,79,68,104,91727
+BPIC-2015-municipality-1,BPIC 2015 (Mun. 1),real,400,408,461,600,508,798,53285
+BPIC-2011,BPIC 2011 (Hospital Log),real,626,824,852,939,916,1250,124892

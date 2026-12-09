@@ -1,0 +1,116 @@
+1 Affected CI Change
+2 Analysis/Research
+3 Assignment
+4 Callback Request
+5 Caused By CI
+6 Closed
+7 Communication with customer
+8 Communication with vendor
+9 Contact Change
+10 Description Update
+11 Dial-in
+12 External Vendor Assignment
+13 External Vendor Reassignment
+14 External update
+15 Impact Change
+16 Incident reproduction
+17 Mail to Customer
+18 Notify By Change
+19 OO Response
+20 Open
+21 Operator Update
+22 Pending vendor
+23 Problem Closure
+24 Problem Workaround
+25 Quality Indicator
+26 Quality Indicator Fixed
+27 Quality Indicator Set
+28 Reassignment
+29 Referred
+30 Reopen
+31 Resolved
+32 Service Change
+33 Status Change
+34 Update
+35 Update from customer
+36 Urgency Change
+37 Vendor Reference
+38 Vendor Reference Change
+39 []
+40 alert stage 1
+41 |>
+#
+1 32 153
+2 3 248
+3 2 330
+3 6 8089
+3 8 283
+3 11 1
+3 16 9
+3 17 1429
+3 21 16006
+3 27 485
+3 28 14724
+3 29 10
+3 31 413
+3 33 18827
+3 34 8130
+3 37 201
+4 33 21
+5 6 15969
+6 5 17146
+6 25 594
+6 26 2260
+6 39 27188
+7 33 1388
+8 33 239
+9 3 7
+10 3 901
+11 18 1
+12 33 1432
+13 22 11
+14 6 372
+15 36 503
+16 33 4
+17 6 2114
+18 3 76
+19 28 12
+20 1 118
+20 3 16455
+20 9 12
+20 10 881
+21 3 14710
+21 15 204
+21 40 1
+22 13 11
+22 33 1214
+23 33 25
+24 33 70
+25 39 675
+26 39 2660
+27 17 418
+28 3 17765
+28 18 90
+28 19 12
+28 35 893
+29 6 9
+30 34 1022
+31 6 1533
+32 15 55
+33 3 16057
+33 4 26
+33 7 1816
+33 12 1499
+33 14 349
+33 22 1321
+33 23 19
+33 24 72
+34 3 8409
+34 30 869
+34 38 37
+35 28 834
+36 21 201
+37 3 177
+38 34 37
+40 21 1
+41 20 46595

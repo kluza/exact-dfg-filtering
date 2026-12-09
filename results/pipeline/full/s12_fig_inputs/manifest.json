@@ -1,0 +1,75 @@
+{
+ "stage": "s12_fig_inputs",
+ "key": "024f865df688e89e0753863bf09b3c12ebebfe9370a4d2095e28ff63a278553d",
+ "key_parts": {
+  "stage": "s12_fig_inputs",
+  "version": 3,
+  "code": "1bf552039f156515f84294b0752cd0e4b2905309b600a3757047d7f5abf047c4",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "depends": {
+   "s02_facts": "7ff13eba565848edaa50731bd963df5d71e55379c7e21511dd9adb2c93981608",
+   "s03_heuristics": "10084922c1a48bafd81b02706f2e3852d56a2036730af248e15e59eccdffe1cd",
+   "s04_kmin": "d83bc004d7fbfa1cef247b0fd111ac9a3ffe41a2a5c4673246bcbc720d5c9e90",
+   "s06_knee": "b90be76775e445c324e52f4b7fe395098f4dfe20a159d534df1f5bf7b912a268",
+   "s05_frontier": "5843d74461460189b0f36a829948ac057fbf2b4aa5a1873d89dc82f2da9cd67f",
+   "s11_analysis": "ef7167797c9a44a316bd6607b507ba499438211ca7e3bcd6bfe38bcef7512986"
+  },
+  "data": {}
+ },
+ "overrides": {},
+ "started": "2026-11-19T17:22:36+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "datasets": 15,
+  "models": 120,
+  "equal_budget": 65
+ },
+ "finished": "2026-11-19T17:22:36+00:00",
+ "seconds": 0.383,
+ "outputs": {
+  "checks.json": "761495b3dd851e9a862fbf08bbb4dc8e4abb5891eee23692eb080d1f8b9d4fff",
+  "datasets.csv": "a34f1c948492a1a45d4674d8bee57c4ceb9949c7972015223861f59e1a543ded",
+  "equal_budget.csv": "8c9aab5756b37f274b7d830aee249ba2b6f232915a0dd424077e560d75ada023",
+  "models.csv": "708d10e6173c4567fde89c21f4f0c8ea479496a8272c583c6c16a231c6848bdf",
+  "pareto/BPIC-2011.csv": "741186d8f28840ba7ef44c087554ca34eef9cff9b85312bbe9bbd891b9d362a1",
+  "pareto/BPIC-2012.csv": "9acdd5da54f6c4d90e580f888f0eaab2ccd11496c821d7d1f0d47f6b33d50647",
+  "pareto/BPIC-2014-Detail-Incident-Activity.csv": "2e0e5113e0f4536b6327361d48e83e702da90a1d6ee6b21248c4c88275c0f827",
+  "pareto/BPIC-2015-municipality-1.csv": "f8933fd386c99ca22d77874ac93544a654a9f43522cf9918577c8f0aab0dfb17",
+  "pareto/BPIC-2017-Application-log.csv": "8b4597f0a596b979ea60de03cedd18afdd208c034948c6ba04dc4e58091c8034",
+  "pareto/BPIC-2018.csv": "43aa1aceacf1174d1b61d947168216913832642725528e5eb16342311d2aa9a7",
+  "pareto/BPIC-2019.csv": "366f3234f695645c0a4db163c49da46e339c05b57098aaa121365355951c21b1",
+  "pareto/BPIC-2020-Permit-Log.csv": "13faa725ca97d440ebb17866c7f1a6e12a38aa7ed91f1b1aa7ac1795ae4e4930",
+  "pareto/Conformance-Checking-Challenge-2019.csv": "404195697f49bae31123661129ba8675322bb8274352e3e2734a30798070231b",
+  "pareto/Hospital-Billing-Event-Log.csv": "b03b71a6d40355e0eec807f398c7d28115f7302b6b7516c77fb831c29c1ca350",
+  "pareto/Logboek-3-casus-UWI.csv": "8321882ef4dfa436908f60ca0bd622c595837ae7d469585b30f5ddad9d946d3a",
+  "pareto/Road-Traffic-Fine-Management-Process.csv": "88a622e8899768e114da308dc33f81953cab94a2219fa88f2ea8cf29767f1e6b",
+  "pareto/Sepsis-Cases-Event-Log.csv": "61e39407e1b5bfca642de4b13fcd9a2de0fb7d958cab36da821a47ac17c7dc10",
+  "pareto/example-01.csv": "735e5780d010692ade0f770eda8a3ada206b479eddc6f04d1694ecc1ed2cdb6a",
+  "pareto/example-02.csv": "f76f30e76a28e3bc3123d87fdd3ee748b5c12b08c409dad132b67a71f5cfcf27"
+ },
+ "outputs_digest": "8d00ca58be8f8c2baa42e73573042302dd21e39457ced8f62c34949846f4476f"
+}

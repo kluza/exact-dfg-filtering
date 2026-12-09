@@ -1,0 +1,11 @@
+k,W,certified,dual_bound,source,time_run
+13,99,True,1461.0,kmin_lexico,0.0047
+14,104,True,104.0,fixed_k,0.0048
+15,108,True,108.0,fixed_k,0.0045
+16,110,True,110.0,fixed_k,0.0028
+17,112,True,112.0,fixed_k,0.0022
+18,114,True,114.0,fixed_k,0.0053
+19,116,True,116.0,fixed_k,0.004
+20,117,True,117.0,fixed_k,0.0041
+21,118,True,118.0,fixed_k,0.0046
+22,119,True,119.0,fixed_k,0.0003

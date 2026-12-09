@@ -1,0 +1,126 @@
+# Datasets of the pipeline. Paths are relative to the repository root.
+#
+# id          the DFG file stem of [1]; key everywhere in the results and the article's tables
+# group       "real" (13 event logs), "synthetic" (examples of [1], no log) or "example" (the
+#             illustrative example of the article: a log of this repository, no models of [1],
+#             not in the statistics; quick mode)
+# dfg         full DFG; for [1] its SHA-256 is pinned in config/checksums.sha256
+# smf         "published": the SMf model of [1] in data/paper-results/dfg/splitminer-filtering;
+#             "ours": our SMf (the examples have no published SMf model)
+# log         file name of the event log in data/event_logs or in the folder named by the
+#             environment variable DFGX_EVENT_LOGS (not in git, see data/README.md); a path
+#             with "/" is relative to the repository root; needed only by the quality stages
+# lifecycle   lifecycle filter of the log ("" = none); CCC 2019 keeps only "complete"
+#
+# Display names, domains and the order of the tables: dfgx.report.datasets.
+
+[[dataset]]
+id = "illustrative-example"
+group = "example"
+dfg = "tests/data/illustrative_example/illustrative_example.tgf"
+smf = "ours"
+log = "tests/data/illustrative_example/illustrative_example_log.xes"
+
+[[dataset]]
+id = "example-01"
+group = "synthetic"
+dfg = "data/dfgs/synthetic/example-01.dgf"
+smf = "ours"
+
+[[dataset]]
+id = "example-02"
+group = "synthetic"
+dfg = "data/dfgs/synthetic/example-02.dgf"
+smf = "ours"
+
+[[dataset]]
+id = "Logboek-3-casus-UWI"
+group = "real"
+dfg = "data/dfgs/real-life/Logboek-3-casus-UWI-full.tgf"
+smf = "published"
+log = "UTI_Cases.xes"
+
+[[dataset]]
+id = "Road-Traffic-Fine-Management-Process"
+group = "real"
+dfg = "data/dfgs/real-life/Road-Traffic-Fine-Management-Process-full.tgf"
+smf = "published"
+log = "Road_Traffic.xes"
+
+[[dataset]]
+id = "Sepsis-Cases-Event-Log"
+group = "real"
+dfg = "data/dfgs/real-life/Sepsis-Cases-Event-Log-full.tgf"
+smf = "published"
+log = "Sepsis_Cases.xes"
+
+[[dataset]]
+id = "Hospital-Billing-Event-Log"
+group = "real"
+dfg = "data/dfgs/real-life/Hospital-Billing-Event-Log-full.tgf"
+smf = "published"
+log = "Hospital_Billing.xes"
+
+[[dataset]]
+id = "BPIC-2012"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2012-full.tgf"
+smf = "published"
+log = "BPIC_2012.xes"
+
+[[dataset]]
+id = "BPIC-2017-Application-log"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2017-Application-log-full.tgf"
+smf = "published"
+log = "BPIC_2017.xes.gz"
+
+[[dataset]]
+id = "Conformance-Checking-Challenge-2019"
+group = "real"
+dfg = "data/dfgs/real-life/Conformance-Checking-Challenge-2019-full.tgf"
+smf = "published"
+log = "CCC_2019.xes"
+lifecycle = "complete"
+
+[[dataset]]
+id = "BPIC-2014-Detail-Incident-Activity"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2014-Detail-Incident-Activity-full.tgf"
+smf = "published"
+log = "BPIC_2014.xes"
+
+[[dataset]]
+id = "BPIC-2018"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2018-full.tgf"
+smf = "published"
+log = "BPIC_2018.xes"
+
+[[dataset]]
+id = "BPIC-2019"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2019-full.tgf"
+smf = "published"
+log = "BPIC_2019.xes"
+
+[[dataset]]
+id = "BPIC-2020-Permit-Log"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2020-Permit-Log-full.tgf"
+smf = "published"
+log = "BPIC_2020.xes"
+
+[[dataset]]
+id = "BPIC-2015-municipality-1"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2015-municipality-1-full.tgf"
+smf = "published"
+log = "BPIC_2015_Mun1.xes"
+
+[[dataset]]
+id = "BPIC-2011"
+group = "real"
+dfg = "data/dfgs/real-life/BPIC-2011-full.tgf"
+smf = "published"
+log = "Hospital_Log_2011.xes"

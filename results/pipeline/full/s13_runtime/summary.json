@@ -1,0 +1,123 @@
+{
+ "enabled": true,
+ "settings": {
+  "highs": "1.15.1",
+  "solver": {
+   "threads": 1,
+   "random_seed": 0
+  },
+  "exact_code": "c99b62e106c664f39b91c97d3ee2c629197fd4da7af57d32089cfd6336b57020",
+  "reps": 10,
+  "warmup": 1,
+  "time_limit": 1800.0,
+  "budget": 7200.0,
+  "problems": [
+   "lex",
+   "minsize",
+   "kmin",
+   "knee"
+  ],
+  "cuts": [
+   true,
+   false
+  ],
+  "gaps": [
+   0.0
+  ],
+  "machine": {
+   "system": "Darwin",
+   "release": "25.5.0",
+   "machine": "arm64",
+   "processor": "arm",
+   "cpu_count": 8
+  }
+ },
+ "speedup": {
+  "per_dataset": {
+   "BPIC-2011": {
+    "with_cuts": 2.6895219800062478,
+    "without_cuts": 63.484599209041335,
+    "speedup": 23.604417320617642,
+    "censored": false
+   },
+   "BPIC-2012": {
+    "with_cuts": 0.1401012084679678,
+    "without_cuts": 0.6016033744672313,
+    "speedup": 4.294062706852237,
+    "censored": false
+   },
+   "BPIC-2014-Detail-Incident-Activity": {
+    "with_cuts": 2.984590125270188,
+    "without_cuts": 8.125580875668675,
+    "speedup": 2.7225114788360045,
+    "censored": false
+   },
+   "BPIC-2015-municipality-1": {
+    "with_cuts": 90.56179708312266,
+    "without_cuts": 2030.8140412294306,
+    "speedup": 22.42462171289994,
+    "censored": true
+   },
+   "BPIC-2017-Application-log": {
+    "with_cuts": 0.4066713124047965,
+    "without_cuts": 1.181111729471013,
+    "speedup": 2.904339926233465,
+    "censored": false
+   },
+   "BPIC-2018": {
+    "with_cuts": 4.706478854175657,
+    "without_cuts": 8.16883681237232,
+    "speedup": 1.73565781669768,
+    "censored": false
+   },
+   "BPIC-2019": {
+    "with_cuts": 0.8528482500696555,
+    "without_cuts": 6.297938709612936,
+    "speedup": 7.384594749533177,
+    "censored": false
+   },
+   "BPIC-2020-Permit-Log": {
+    "with_cuts": 1.2249815000686795,
+    "without_cuts": 2.696983061847277,
+    "speedup": 2.2016520753138464,
+    "censored": false
+   },
+   "Conformance-Checking-Challenge-2019": {
+    "with_cuts": 0.05167547962628305,
+    "without_cuts": 0.4181432081386447,
+    "speedup": 8.091714119784768,
+    "censored": false
+   },
+   "Hospital-Billing-Event-Log": {
+    "with_cuts": 0.12114452035166323,
+    "without_cuts": 0.34779900102876127,
+    "speedup": 2.8709429037248753,
+    "censored": false
+   },
+   "Logboek-3-casus-UWI": {
+    "with_cuts": 0.011695812456309795,
+    "without_cuts": 0.024996311403810978,
+    "speedup": 2.137201797411318,
+    "censored": false
+   },
+   "Road-Traffic-Fine-Management-Process": {
+    "with_cuts": 0.027485479484312236,
+    "without_cuts": 0.10416310396976769,
+    "speedup": 3.7897502944862356,
+    "censored": false
+   },
+   "Sepsis-Cases-Event-Log": {
+    "with_cuts": 0.04198316636029631,
+    "without_cuts": 0.22650708397850394,
+    "speedup": 5.395188205544993,
+    "censored": false
+   }
+  },
+  "n": 13,
+  "median_speedup": 3.7897502944862356,
+  "faster": 13,
+  "p_two_sided": "1/4096",
+  "p_greater": "1/8192",
+  "censored": 1
+ }
+}

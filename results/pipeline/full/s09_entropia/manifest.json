@@ -1,0 +1,79 @@
+{
+ "stage": "s09_entropia",
+ "key": "8689c7b5607afee8a60bc363131288d4236b4ada380cb4b769b67b02b0350528",
+ "key_parts": {
+  "stage": "s09_entropia",
+  "version": 1,
+  "code": "09257b4cee24ca41c63d3361b971f07d4258832d618f7f7e54daed07e0c1c8c5",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "f43e71f3dd2858daf53a14f7c817c4957bd1e5229851891b88e47245f26a0678",
+  "depends": {
+   "s08_fitness": "de0eee6922c54c9641fb2f0d723163a047f9f8f7e6f48a4b081ff766aeefaf16"
+  },
+  "data": {},
+  "extra": {
+   "available": true,
+   "dense_jar_sha256": "760884e4fe84071c13161d71909f6a9b67bc08942f009c94eee61debeded3db0",
+   "jbpt_commit": "eced2d94cdc0f91c3e63ff83577d815b4eb9e18f",
+   "entropia_files_sha256": {
+    "jbpt-pm-entropia-1.7.jar": "973a10fcb67989fe2e8d2808f4d46b5794907344c6a276ba64d742605bfee5b1",
+    "lib/eigenvalue-0.1.1.jar": "b70610a076ba1a403d635465c75e45713118c616ed3dd2965c70f6893fc75856",
+    "lib/commons-math3-3.6.1.jar": "1e56d7b058d28b65abd256b8458e3885b674c1d588fa43cd7d1cbb9c7ef2b308"
+   },
+   "patch_version": "v3",
+   "java": "openjdk version \"17.0.20.1\" 2026-08-18",
+   "xmx": "8g"
+  }
+ },
+ "overrides": {},
+ "started": "2026-11-14T09:04:11+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "available": true,
+  "self_loops": "none",
+  "models": 66,
+  "statuses": {
+   "none": {
+    "ok": 61,
+    "empty_intersection": 5
+   },
+   "restore": {
+    "ok": 54,
+    "empty_intersection": 5,
+    "too_large": 7
+   }
+  },
+  "workers": 1
+ },
+ "finished": "2026-11-14T09:04:11+00:00",
+ "seconds": 0.229,
+ "outputs": {
+  "precision.csv": "8248d98de168ee6d0dd92f81a8ce40f02769038e0ddb8fcb4a53e92370c9542b",
+  "precision_alt.csv": "6dea58d7cc7276497eae8428a2385f422c29e312be978ee526928ad443661baa",
+  "setup.json": "f073d08d11b65dc87eda68f26551752f1734ea3f3d6b19927476d03f629f5d5c"
+ },
+ "outputs_digest": "fa84430714872fef70b3aa28cc54fbc44b0ca6a4b561e559fb33d48119c3eaf3"
+}

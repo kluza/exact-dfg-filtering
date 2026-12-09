@@ -1,0 +1,70 @@
+1 A_Accepted
+2 A_Cancelled
+3 A_Complete
+4 A_Concept
+5 A_Create Application
+6 A_Denied
+7 A_Incomplete
+8 A_Pending
+9 A_Submitted
+10 A_Validating
+11 O_Accepted
+12 O_Cancelled
+13 O_Create Offer
+14 O_Created
+15 O_Refused
+16 O_Returned
+17 O_Sent (mail and online)
+18 O_Sent (online only)
+19 W_Assess potential fraud
+20 W_Call after offers
+21 W_Call incomplete files
+22 W_Complete application
+23 W_Handle leads
+24 W_Personal Loan collection
+25 W_Shortened completion
+26 W_Validate application
+27 []
+28 |>
+#
+1 13 29966
+2 12 10270
+3 20 30396
+3 25 45
+4 22 22264
+5 9 20423
+6 15 3720
+7 21 22277
+8 26 12291
+9 23 20423
+10 16 20673
+10 26 17925
+11 8 17228
+12 20 9659
+13 14 42995
+14 17 35604
+14 18 1895
+15 26 3289
+16 26 21235
+17 22 30912
+18 21 868
+19 26 166
+20 2 8539
+20 3 31362
+20 26 21880
+21 7 23055
+21 26 16929
+22 1 22249
+22 4 28120
+22 20 31362
+23 22 20423
+24 27 2
+25 20 68
+26 6 3254
+26 10 38816
+26 11 11738
+26 19 248
+26 21 23052
+26 24 2
+26 27 12662
+28 5 31509

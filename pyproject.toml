@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfgx"
+dynamic = ["version"]
+description = "Exact MILP filtering of sound directly-follows graphs and reproduction of the article's results"
+readme = "README.md"
+requires-python = ">=3.14"
+authors = [{ name = "Krzysztof Kluza", email = "kluza@agh.edu.pl" }]
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "data/LICENSE-dfg-edge-filtering.txt",
+                 "src/dfgx/figures/fonts/GUST-FONT-LICENSE.txt"]
+dependencies = [
+    "highspy>=1.15.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "pandas>=3.0.6",
+    "pm4py>=2.7.23.11",
+    "scipy>=1.18.1",
+]
+
+[dependency-groups]
+dev = [
+    "networkx>=3.7",
+    "pytest>=8",
+]
+
+[tool.setuptools.dynamic]
+version = { attr = "dfgx.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# the lettering of the figures (TrueType copies of Latin Modern Roman, GUST Font License)
+"dfgx.figures" = ["fonts/*.ttf", "fonts/*.txt", "fonts/*.md"]
+
+[tool.pytest.ini_options]
+# Run with `uv run pytest`. Tests marked `slow` (minutes to an hour) are skipped by default: `uv run pytest -m slow`
+# runs only them, `uv run pytest -m ""` runs everything.
+testpaths = ["tests/unit", "tests/regression", "tests/pipeline"]
+python_files = ["test_*.py"]
+addopts = ["-ra", "--strict-markers", "-m", "not slow"]
+markers = ["slow: long-running regression tests, skipped by default"]
+xfail_strict = true

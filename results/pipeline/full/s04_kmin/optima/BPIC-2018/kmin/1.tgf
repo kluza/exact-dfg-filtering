@@ -1,0 +1,86 @@
+1 []
+2 abort external
+3 abort payment
+4 approve
+5 begin admissibility check
+6 begin editing
+7 begin editing from refused
+8 begin payment
+9 begin preparations
+10 calculate
+11 calculate protocol
+12 cancel offline
+13 change department
+14 check
+15 check admissibility
+16 clear
+17 correction GFM17
+18 create
+19 decide
+20 discard
+21 finish editing
+22 finish payment
+23 finish pre-check
+24 finish preparations
+25 initialize
+26 insert document
+27 mail income
+28 mail valid
+29 performed
+30 performed offline
+31 plan
+32 prepare external
+33 prepare offline
+34 refuse
+35 remove document
+36 restart editing
+37 revoke approval
+38 revoke decision
+39 revoke withdrawal
+40 save
+41 take original document
+42 withdraw
+43 |>
+#
+2 29 6
+3 41 1
+4 37 11
+5 15 1112
+6 10 263934
+7 26 30
+8 3 32347
+9 32 5395
+10 21 304268
+11 40 182
+12 33 122
+13 22 1
+14 31 6
+15 4 419
+16 18 790
+17 23 1
+18 13 1
+19 8 42925
+20 35 1
+21 19 83450
+22 1 34830
+23 16 3
+24 9 6212
+25 6 144601
+26 11 27
+27 28 39556
+28 25 40059
+29 12 4
+30 2 10
+31 24 641
+32 30 3
+33 17 1
+34 7 77
+35 42 10
+36 20 3
+37 34 10
+38 36 31
+39 5 9
+40 14 10181
+41 38 1
+42 39 137
+43 27 38623

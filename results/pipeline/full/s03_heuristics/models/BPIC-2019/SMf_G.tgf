@@ -1,0 +1,103 @@
+1 Block Purchase Order Item
+2 Cancel Goods Receipt
+3 Cancel Invoice Receipt
+4 Cancel Subsequent Invoice
+5 Change Approval for Purchase Order
+6 Change Currency
+7 Change Delivery Indicator
+8 Change Final Invoice Indicator
+9 Change Price
+10 Change Quantity
+11 Change Rejection Indicator
+12 Change Storage Location
+13 Change payment term
+14 Clear Invoice
+15 Create Purchase Order Item
+16 Create Purchase Requisition Item
+17 Delete Purchase Order Item
+18 Reactivate Purchase Order Item
+19 Receive Order Confirmation
+20 Record Goods Receipt
+21 Record Invoice Receipt
+22 Record Service Entry Sheet
+23 Record Subsequent Invoice
+24 Release Purchase Order
+25 Release Purchase Requisition
+26 Remove Payment Block
+27 SRM: Awaiting Approval
+28 SRM: Change was Transmitted
+29 SRM: Complete
+30 SRM: Created
+31 SRM: Deleted
+32 SRM: Document Completed
+33 SRM: Held
+34 SRM: In Transfer to Execution Syst.
+35 SRM: Incomplete
+36 SRM: Ordered
+37 SRM: Transaction Completed
+38 SRM: Transfer Failed (E.Sys.)
+39 Set Payment Block
+40 Update Order Confirmation
+41 Vendor creates debit memo
+42 Vendor creates invoice
+43 []
+44 |>
+#
+1 43 167
+2 20 896
+3 14 3002
+4 14 226
+5 43 1346
+6 42 21
+7 8 5
+8 14 4
+9 6 29
+10 7 1130
+11 18 1
+12 20 195
+13 20 4
+14 23 55
+14 43 181328
+15 1 252
+15 10 11760
+15 12 250
+15 13 3
+15 17 6890
+15 19 30837
+15 24 746
+16 25 467
+17 11 1
+17 37 3
+18 20 260
+19 40 182
+20 2 1063
+20 21 112182
+20 22 23151
+21 3 2697
+21 26 37621
+21 39 103
+22 20 19183
+23 14 97
+24 5 1489
+25 15 467
+26 14 49424
+27 32 1626
+28 15 821
+29 27 1628
+30 35 6
+31 9 110
+32 34 1131
+33 29 6
+34 36 1118
+34 38 45
+35 33 6
+36 28 775
+36 31 132
+37 43 6
+38 43 44
+39 43 61
+40 20 105
+41 4 228
+42 41 2715
+44 16 46526
+44 30 1360

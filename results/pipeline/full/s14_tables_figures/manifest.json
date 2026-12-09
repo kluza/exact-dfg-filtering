@@ -1,0 +1,111 @@
+{
+ "stage": "s14_tables_figures",
+ "key": "02e0a16250fbdc7a141f097f3dfbe176f001610cbb25b36162a28f8bfdbb5adc",
+ "key_parts": {
+  "stage": "s14_tables_figures",
+  "version": 2,
+  "code": "b93ab63002022154817b8877e297785e87b6f19571d1ceeb6779c471016b20e3",
+  "mode": "full",
+  "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
+  "config": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "depends": {
+   "s02_facts": "7ff13eba565848edaa50731bd963df5d71e55379c7e21511dd9adb2c93981608",
+   "s03_heuristics": "10084922c1a48bafd81b02706f2e3852d56a2036730af248e15e59eccdffe1cd",
+   "s04_kmin": "d83bc004d7fbfa1cef247b0fd111ac9a3ffe41a2a5c4673246bcbc720d5c9e90",
+   "s06_knee": "b90be76775e445c324e52f4b7fe395098f4dfe20a159d534df1f5bf7b912a268",
+   "s05_frontier": "5843d74461460189b0f36a829948ac057fbf2b4aa5a1873d89dc82f2da9cd67f",
+   "s10_nesting": "20489336b228cb91b39c644e93e3332ec5c0dcddc631ae6173625a8a3e5b6cfd",
+   "s08_fitness": "de0eee6922c54c9641fb2f0d723163a047f9f8f7e6f48a4b081ff766aeefaf16",
+   "s11_analysis": "ef7167797c9a44a316bd6607b507ba499438211ca7e3bcd6bfe38bcef7512986",
+   "s12_fig_inputs": "8d00ca58be8f8c2baa42e73573042302dd21e39457ced8f62c34949846f4476f",
+   "s13_runtime": "8d542a7b4f6def0dc4c950d4e308b6832eef33cc9cacbd0fd24da8e763e10dc6"
+  },
+  "data": {
+   "config/article_macros.txt": "c539eb6b4789252f810611f71fef546b370537192b6ec7e724f943a301122e3c"
+  }
+ },
+ "overrides": {},
+ "started": "2026-11-19T17:22:36+00:00",
+ "versions": {
+  "python": "3.14.8",
+  "dfgx": "1.0.0",
+  "highs": "1.15.1",
+  "highspy": "1.15.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "matplotlib": "3.11.2",
+  "pm4py": "2.7.23.11"
+ },
+ "machine": {
+  "system": "Darwin",
+  "release": "25.5.0",
+  "machine": "arm64",
+  "processor": "arm",
+  "cpu_count": 8
+ },
+ "git": {
+  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "dirty": true
+ },
+ "status": "ok",
+ "summary": {
+  "files": [
+   "figures",
+   "numbers.json",
+   "numbers.tex",
+   "table_equal_size.json",
+   "table_equal_size.tex",
+   "table_knee_comparison.json",
+   "table_knee_comparison.tex",
+   "table_optima_comparison.json",
+   "table_optima_comparison.tex",
+   "table_pareto_summary.json",
+   "table_pareto_summary.tex",
+   "table_runtime.json",
+   "table_runtime.tex"
+  ],
+  "figures": [
+   "fig_decomposition.pdf",
+   "fig_decomposition.png",
+   "fig_decomposition_components.csv",
+   "fig_equal_budget.pdf",
+   "fig_equal_budget.png",
+   "fig_equal_budget_stats.csv",
+   "fig_knee_box.pdf",
+   "fig_knee_box.png",
+   "fig_knee_box_stats.csv",
+   "fig_pareto_grid.pdf",
+   "fig_pareto_grid.png"
+  ],
+  "macros_missing": []
+ },
+ "finished": "2026-11-19T17:22:39+00:00",
+ "seconds": 2.936,
+ "outputs": {
+  "figures/fig_decomposition.pdf": "63e5cd63e7b03b29e50a56c49799583024fdcd7621f81a429ff3ae19ed005f5c",
+  "figures/fig_decomposition.png": "3493ef160216877b85343fed469e4c532295e74e284ded5e6e984692620f9a53",
+  "figures/fig_decomposition_components.csv": "3cafd37d06d7ffed864873d388ec8c11cc613ab11a3c2d67d60e42b4b58f977f",
+  "figures/fig_equal_budget.pdf": "dcd6206e600a542d447e11b196a903f30e80d0c042fa219752a169142be5212d",
+  "figures/fig_equal_budget.png": "2dd5432655a36a4eb0978766a2b60f8fbad57b882d4da1301aafb491398cdd29",
+  "figures/fig_equal_budget_stats.csv": "5434879b16d2e4d9c17cbe0093cd787aaf99bb7c5e2d9066aa8697c02361462c",
+  "figures/fig_knee_box.pdf": "a0bdc1d754991d5dc9f494de58a6a09b9c5cc3351f849be52177d3ad21033661",
+  "figures/fig_knee_box.png": "778761218353c9fb032deb0515291726ac24f97ef46bf251bfa7a267538d4b3b",
+  "figures/fig_knee_box_stats.csv": "483a5100e5a9658104df0f4a6df6cebfbe2ef6219c46e07aca88e1e0f1ff3a35",
+  "figures/fig_pareto_grid.pdf": "902111fe6583efe31bddbba53ca93da3d54ca1f7d6b324ab6718f4488d7a737e",
+  "figures/fig_pareto_grid.png": "96f3fc478d389d4bf9642e8bf8c425bb353248e032d0038e8bb027e5c530581b",
+  "numbers.json": "463d6ddd190012e3f07ecc1e09e0ffbfc0f4533846fe3dacee3cc2a4b76b8429",
+  "numbers.tex": "0d0edcae2385f0606c251b945c94460bbe43628284c377ad0bc3a31113c44901",
+  "table_equal_size.json": "0c18d1a06966c4fb9ba94c414dbcc15ca391613f25340fd8f6440b36ffe8d5b3",
+  "table_equal_size.tex": "8f898dcbba5b351a6cfe1899e8f467554ce324b23e7050e21dc6652660875c77",
+  "table_knee_comparison.json": "3f3f6b0fc60081474bab8360e2e147f4edc71758a93b33e33ecd03af498aec30",
+  "table_knee_comparison.tex": "71c4b690c53aec92ae1be7d1ba897f6830fa64bff2cc35cac38400a672c5bfb7",
+  "table_optima_comparison.json": "bb2e19df0231b78b3d9fe538c0975da28198b5ecc48f3a0626da42cbfd93a938",
+  "table_optima_comparison.tex": "114c3b73e4ede1dbb7cfa529e2e2a6824c390c9a3b879b4030b5c707767755dd",
+  "table_pareto_summary.json": "393b2046838d8a53d1b53d2f527263cc86d52a0add52d957d97c6c373f419b3d",
+  "table_pareto_summary.tex": "900147b089ce94d6aae8bf382299f6950bc9f8a94f7a1b856065ace542574dfb",
+  "table_runtime.json": "ca6c68a9b9c477d7a73e37d062c6ed417dbea017b99930485299dee1476fbd29",
+  "table_runtime.tex": "b3fd5a350effad2b6f8487a1102e3eda65088bced3749908fe74e8ada144ef8b"
+ },
+ "outputs_digest": "dd7c624879f93b8c308d9ad29dea64e30e19add3887a5013bf54539aa737b6d5"
+}

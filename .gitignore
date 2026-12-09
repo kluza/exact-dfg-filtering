@@ -1,0 +1,18 @@
+# Python and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Event logs: downloaded by the user (data/README.md), never committed
+/data/event_logs
+*.xes
+*.xes.gz
+!/tests/data/illustrative_example/illustrative_example_log.xes
+
+# Pipeline runs other than the published full run, and files built from the event logs
+/results/pipeline/quick/
+/results/pipeline/full/cache/variants/
+/results/pipeline/full/cache/entropia_work/
+/results/pipeline/full/cache/sha256.json

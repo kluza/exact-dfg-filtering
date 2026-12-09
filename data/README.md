@@ -13,7 +13,7 @@ directly-follows graphs for process mining.* Information Sciences 610 (2022) 830
 
 These files are copied unchanged from <https://github.com/david-chapela/dfg-edge-filtering>,
 commit `d73d1f3`, under the MIT licence of that repository (`LICENSE-dfg-edge-filtering.txt`).
-Their SHA-256 sums are pinned in `config/checksums.sha256`; stage `s00_data` of the pipeline
+Their SHA-256 sums are pinned in `config/checksums.sha256`; stage `s01_data` of the pipeline
 checks them before anything else runs.
 
 All structural results (minimum sound DFGs, fronts, budgets, heuristic models) are computed from
@@ -22,7 +22,7 @@ these DFGs. The TWE files of [1] list some edges twice; the pipeline counts ever
 ## Event logs (not in this repository)
 
 The event logs are needed only for the quality measures (fitness and precision; stages
-`s10_fitness` and `s10_entropia`). They are not redistributed here. Put them in
+`s08_fitness` and `s09_entropia`). They are not redistributed here. Put them in
 `data/event_logs/` (a folder or a symbolic link; it is not tracked by git), or in any folder
 named by the environment variable `DFGX_EVENT_LOGS`, under the names that
 `config/datasets.toml` expects:
@@ -44,8 +44,8 @@ named by the environment variable `DFGX_EVENT_LOGS`, under the names that
 | `BPIC-2011` | `Hospital_Log_2011.xes` |
 
 Without the logs the pipeline still runs: the structural stages are computed, the quality
-stages report the missing logs and leave them out, and `verify` lists them (in the `full` mode
-the results are then incomplete and `verify` fails).
+stages report the missing logs and leave them out, and `s15_verify` lists them (in the `full` mode
+the results are then incomplete and `s15_verify` fails).
 
 `event_logs.sha256` lists the SHA-256 sums of the files used for the article:
 

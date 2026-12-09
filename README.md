@@ -34,12 +34,13 @@ doi:10.1016/j.ins.2022.07.170
 
 ## Installation
 
-Python 3.14 and [uv](https://docs.astral.sh/uv/):
+Python 3.14 (pinned in `.python-version`) and [uv](https://docs.astral.sh/uv/):
 
 ```
-uv sync                      # creates .venv with the locked versions (uv.lock)
+uv sync                      # creates .venv with Python 3.14 and the locked versions (uv.lock)
 uv run pytest                # unit, regression and pipeline tests (a few minutes)
-uv run pytest -m slow        # also the long regression tests (fronts of the large logs; about an hour)
+uv run pytest -m slow        # only the long regression tests (fronts of the large logs; about an hour)
+uv run pytest -m ""          # all tests
 ```
 
 The tests need no event log of [1]: the tests of the quality measures on those logs are skipped
@@ -47,7 +48,13 @@ when the logs are missing, and the illustrative example of the article
 (`tests/data/illustrative_example/`, the only log in the repository) is checked end to end in
 every run.
 
-Without uv: `python -m venv .venv && .venv/bin/pip install -e .` (unlocked versions).
+Without uv: `python3.14 -m venv .venv && .venv/bin/pip install -e . pytest networkx` (unlocked
+versions; pytest and networkx for the tests).
+
+The pipeline decides whether a stage is current from, among other things, a hash of the code the
+stage uses, taken from Python's syntax tree. That tree can change between Python versions (it does
+from 3.14 to 3.15), so with another Python version the stages of the published run can count as
+changed and be computed again.
 
 Precision additionally needs Java 11 or newer and Entropia 1.7 with the patch in
 `tools/entropia` (deterministic largest eigenvalue; see `tools/entropia/README.md`):
@@ -93,14 +100,19 @@ From scratch the full run takes many hours on a laptop: mostly the frontiers (BP
 about two hours), the timing benchmark (stage `s13_runtime`, about four hours, best run on an
 otherwise idle machine) and Entropia (up to 4 h per model). The fronts, the quality values and
 the solve times are kept in `results/pipeline/<mode>/cache/` and reused when the stages run
-again; each cache is keyed by what its values depend on (the fronts and the solve times also by
-the code of the exact model and the machine, because their times are reported).
+again; each cache is keyed by what its values depend on (the solve times also by the code of the
+exact model and the machine, because they are reported). A file of front points
+(`cache/fronts/<dataset>.jsonl`) starts with a header that names the DFG, the version of `dfgx`,
+HiGHS and its settings, the code of the exact model and the machine (the solve time of every point
+is kept too); a file whose header differs is refused, and `s05_frontier` stops until the file is
+deleted. On another machine, `s05_frontier` of the published run can therefore be run again only
+after the files in `results/pipeline/full/cache/fronts/` are deleted.
 
 The repository contains `results/pipeline/full/`, the run of the article: every stage with its
 manifest, the models, the certified fronts, the quality values, the tables, the numbers and
 the figures. Left out are what is built from the event logs (their trace variants, Entropia's
-work files) and the local file hashes. Rerunning the full mode without the event logs would
-replace the quality results; `--results <folder>` writes a run elsewhere.
+work files) and the local file hashes. Rerunning the full mode without the event logs or without
+Entropia would replace the quality results; `--results <folder>` writes a run elsewhere.
 
 | Stage | What it computes |
 |---|---|

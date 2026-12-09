@@ -12,5 +12,5 @@ The code of this repository is licensed under the GNU Affero General Public Lice
 
 Python dependencies (installed, not included): HiGHS/highspy (MIT), NumPy and SciPy (BSD),
 pandas (BSD), matplotlib (matplotlib licence), pm4py (AGPL-3.0) with its own dependencies (among
-them cvxopt, GPL-3.0); for the tests only: pytest (MIT) and NetworkX (BSD). `uv.lock` lists every
-installed package with its version.
+them cvxopt, GPL-3.0, and NetworkX, BSD, which the tests use too); for the tests only: pytest
+(MIT). `uv.lock` lists every installed package with its version.

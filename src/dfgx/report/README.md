@@ -14,7 +14,7 @@ the gate also computes the data again from the results and compares it with the 
 | minimum `tab:mwm_dfg_comparison` | `tables.optima` | `table_optima_comparison` | facts, heuristic sizes, k_min and the number of optima, ΔE and ΔE/k_min |
 | runtime `tab:runtime_benchmark` | `tables.runtime` | `table_runtime` | solve times (s13, medians): Λ, Σx (first stage), k_min, the two-stage sum, k\*_3 with cuts at gap 0, speed-up of the cuts; LP gaps of the minimum-size model (s04) |
 | equal size `tab:equal_size` | `tables.equal_size` | `table_equal_size` | OPT(k_H) against each heuristic: weight gap, fitness with Wilcoxon–Holm tests, precision described |
-| knee `tab:knee_comparison` | `tables.comparison` | `table_knee_comparison` | the knee DFGs OPT(k\*_3) and OPT(k\*_4) against each heuristic: size, fitness with Wilcoxon–Holm tests (Holm over all ten), precision described, dominance |
+| knee `tab:knee_comparison` | `tables.comparison` | `table_knee_comparison` | the knee DFGs OPT(k\*_3) and OPT(k\*_4) against each heuristic: size, fitness with Wilcoxon–Holm tests (Holm over all ten), precision described |
 | fronts `tab:pareto_summary` | `tables.pareto` | `table_pareto_summary` | certified fronts (`frontier.FrontInfo`), the knees k\*_3 and k\*_4, the budgets solved and the time for each window and for the bisection (s05) |
 
 The pipeline (`python -m dfgx.pipeline`, stage `s14_tables_figures`) writes them with their data.
@@ -55,7 +55,7 @@ prefixed by the source. Tables and figures call the exact models OPT(k_min), OPT
 * `Time…`: solve times (s13), e.g. `\TimeLexMax`, `\TimeLexUnderOne`, `\TimeCutsSpeedupMedian`,
   `\TimeCutsP`, `\TimeTwoStageRatioMax`, `\TimeHeurMax`; `Lp…`: LP bounds (s04);
 * `Nest…`: non-nested consecutive optima (s10); `Loop…`: directly repeated activities and the
-  setting without self-loops; `Alt…`: the log-level fitness.
+  other setting of the self-loops (in the article: with the self-loops of the full DFG restored); `Alt…`: the log-level fitness.
 
 Macros expand to text-mode material: write `$k^* - k_{\min}$ = \FrontMedianDk{}`, not inside
 math. A duplicate name stops LaTeX (`\newcommand`), which keeps names unique.

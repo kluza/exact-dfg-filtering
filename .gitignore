@@ -16,3 +16,8 @@ __pycache__/
 /results/pipeline/full/cache/variants/
 /results/pipeline/full/cache/entropia_work/
 /results/pipeline/full/cache/sha256.json
+
+# Output of the extra tools (README.md)
+/tools/entropia/build/
+/results/classifier/
+/results/illustrative/

@@ -57,6 +57,8 @@ EqbWGapGMedian
 EqbWGapTWEMedian
 EqbWPairs
 EqbWZeroN
+ExcessSMfMedian
+ExcessTWEMedian
 FitKneeBelowKminN
 FitNonMonotoneN
 FitOKneeThreevsGMedianDiff
@@ -77,6 +79,7 @@ FrontSolveMaxBpicFifteen
 FrontSolveMedianBpicFifteen
 FrontSolveSmallMax
 FrontSolveSmallMedian
+FrontSolveSmallMedianAll
 FrontWindowBudgetsBpicEleven
 FrontWindowBudgetsBpicFifteen
 FrontWindowBudgetsMedian
@@ -127,6 +130,7 @@ TimeLexMax
 TimeLexMedian
 TimeLexUnderOne
 TimeTwoStageRatioMax
+TimeTwoStageRatioMin
 TimeTwoStageSlowerN
 BisectSolvesMax
 BoxEdgesOKneeFourGreedyMedian

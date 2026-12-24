@@ -491,6 +491,24 @@
    "kind": "integer",
    "options": {}
   },
+  "ExcessSMfMedian": {
+   "value": {
+    "fraction": "13/28"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
+  "ExcessTWEMedian": {
+   "value": {
+    "fraction": "3/7"
+   },
+   "kind": "percent",
+   "options": {
+    "places": 0
+   }
+  },
   "FitHolmAllM": {
    "value": 10,
    "kind": "integer",
@@ -743,6 +761,15 @@
    "kind": "sig",
    "options": {
     "digits": 2
+   }
+  },
+  "FrontSolveSmallMedianAll": {
+   "value": {
+    "fraction": "6124895493223875/144115188075855872"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 2
    }
   },
   "FrontWindowBudgetsBpicEleven": {
@@ -1153,6 +1180,15 @@
   "TimeTwoStageRatioMax": {
    "value": {
     "fraction": "57171095075/2275218884"
+   },
+   "kind": "decimal",
+   "options": {
+    "places": 1
+   }
+  },
+  "TimeTwoStageRatioMin": {
+   "value": {
+    "fraction": "12181348131/9124334824"
    },
    "kind": "decimal",
    "options": {

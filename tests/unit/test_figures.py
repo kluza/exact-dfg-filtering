@@ -194,11 +194,19 @@ def test_fronts_legend_pairs_the_greedy_variants():
 def test_fronts_show_the_heuristics_and_the_window():
     front = pd.DataFrame({"k": range(10, 31), "W": range(100, 121)})
     heur = pd.DataFrame({"k": [13, 15], "W": [100, 101], "model": ["G", "SMf"]})
-    r = {"k_min": 10, "k_star": 12, "k_star4": 20}
-    assert k_range(r, front, heur) == (10, 21)            # one past the second knee
-    assert k_range({**r, "k_star4": 14}, front, heur) == (10, 17)      # two past the densest heuristic
-    assert k_range({**r, "k_star4": float("nan")}, front.head(5), heur) == (10, 14)   # within the computed front
-    assert k_range({**r, "k_star": 25, "k_star4": 14}, front, heur) == (10, 26)      # the knee is shown
+    r = {"dataset": "T", "n_vertices": 10, "k_min": 10, "k_star": 12, "k_star4": 20}
+    notes: list[str] = []
+    assert k_range(r, front, heur, report=notes.append) == (10, 21)                       # one past the second knee
+    assert k_range({**r, "k_star4": 14}, front, heur, report=notes.append) == (10, 17)    # two past the densest heuristic
+    assert k_range({**r, "n_vertices": 14, "k_star4": 14}, front, heur, report=notes.append) == (10, 21)  # floor(1.5|V|)
+    assert k_range({"dataset": "S", "n_vertices": 8, "k_min": 10}, front, heur.iloc[0:0], report=notes.append) == (10, 15)  # k_min + 5
+    assert k_range({**r, "k_star4": float("nan")}, front.head(5), heur, report=notes.append) == (10, 14)  # within the computed front
+    assert any("T: front ends at 14, before 17" in m for m in notes)
+    assert k_range({**r, "k_star": 25, "k_star4": 14}, front, heur, report=notes.append) == (10, 26)      # the knee is shown
+    big_front = pd.DataFrame({"k": range(100, 301), "W": range(100, 301)})
+    big_heur = pd.DataFrame({"k": [200], "W": [150], "model": ["SMf"]})
+    assert k_range({"dataset": "B", "n_vertices": 100, "k_min": 100, "k_star": 120, "k_star4": 140},
+                   big_front, big_heur, report=notes.append) == (100, 205)                # 5% past the densest heuristic
 
 
 def test_markers_that_would_overlap_are_spread():
@@ -247,3 +255,18 @@ def test_equal_budget_without_rows(tmp_path):
                                "d_pent_hi", "pent_opt"])
     pdf, png = plot(ds, df, ["G", "TWE"], (-15.0, 45.0), tmp_path / "eqb")
     assert pdf.exists() and png.exists()
+
+
+def test_equal_budget_split_produces_aligned_subfigures(tmp_path):
+    """Split writes <out>_a and <out>_b with identical width even when one block has much longer labels."""
+    import matplotlib.image as mpimg
+
+    d = write_inputs(tmp_path / "d", n_logs=4)
+    edit(d / "datasets.csv", lambda df: df.__setitem__("label", df["label"].where(df.dataset != "L00", "A Very Long Process Name")))
+    edit(d / "equal_budget.csv", lambda df: df.__setitem__("pent_opt", df["pent_opt"].where(~df.dataset.isin(["L02", "L03"]), float("nan"))))
+    files, _, _ = figure("equal_budget").make(d, tmp_path / "eqb", report=lambda m: None)
+    names = [p.name for p in files]
+    assert names == ["eqb_a.pdf", "eqb_a.png", "eqb_b.pdf", "eqb_b.png"]
+    assert all(p.exists() for p in files) and not (tmp_path / "eqb.pdf").exists()
+    img_a, img_b = mpimg.imread(tmp_path / "eqb_a.png"), mpimg.imread(tmp_path / "eqb_b.png")
+    assert img_a.shape[1] == img_b.shape[1]

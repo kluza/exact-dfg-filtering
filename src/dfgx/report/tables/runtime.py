@@ -10,10 +10,11 @@ for k_min (objective Λ); the two-stage alternative, its first stage (fewest edg
 knee k*; the speed-up of the degree cuts (sum of the median times of the distinct problems
 Λ, k_min and k* without the cuts over the sum with them, a budget equal to another one counted
 once; "≥" when a run without the cuts reached the time limit); and the gap of the LP relaxation
-of the minimum-size model, (k_min − LP bound) / k_min, without and with the degree cuts.
+of the minimum-size model in edges, k_min − LP bound, without and with the degree cuts (below 1,
+the bound rounds up to k_min).
 
-The caption explains "(n = …)" only when a cell has fewer timed runs, and names the
-configurations without the cuts that reached the time limit (the "≥" of the speed-up).
+The caption explains "(n = …)" only when a cell has fewer timed runs, and "≥" of the speed-up
+only when a run without the cuts reached the time limit.
 
 Input of :func:`data`: the rows of ``summary.csv`` of s13 (with numbers), its ``speedup`` and
 ``settings``, and per log k_min and the two LP bounds (s04).
@@ -25,7 +26,7 @@ from collections.abc import Mapping, Sequence
 from ..cells import Cells
 from ..datasets import DATASETS, ordered
 from ..latex import row, table
-from .common import lp_gap
+from .common import lp_gap_edges
 
 FILE = "table_runtime"
 LABEL = "tab:runtime_benchmark"
@@ -59,8 +60,8 @@ def data(summary: Sequence[Mapping], speedup: Mapping, settings: Mapping, kmin: 
         rows.append({"key": key, "label": DATASETS[key].label, **cells,
                      "speedup": None if not sp or sp["speedup"] is None else
                      {"value": sp["speedup"], "censored": bool(sp["censored"])},
-                     "lp_gap_nocuts": None if k is None else lp_gap(k, km.get("lp_bound_nocuts")),
-                     "lp_gap_cuts": None if k is None else lp_gap(k, km.get("lp_bound_cuts"))})
+                     "lp_gap_nocuts": None if k is None else lp_gap_edges(k, km.get("lp_bound_nocuts")),
+                     "lp_gap_cuts": None if k is None else lp_gap_edges(k, km.get("lp_bound_cuts"))})
     cv = [r[p]["sd"] / r[p]["mean"] for r in rows for p in PROBLEMS
           if r[p] is not None and r[p]["mean"] and r[p]["sd"] is not None and not r[p]["censored"]]
     reps = int(settings.get("reps", 0) or 0)
@@ -96,48 +97,40 @@ def _row(c: Cells, i: int) -> str:
     speed = c.num(f"{p}/speedup", "decimal", places=1) if sp is None else c.num(
         f"{p}/speedup/value", "decimal", places=1, prefix=r"$\geq$\," if sp["censored"] else "") + r"$\times$"
     return row([c.lit(r["label"]), *(_time(c, f"{p}/{q}") for q in TIMES), speed,
-                c.num(f"{p}/lp_gap_nocuts", "percent", places=0), c.num(f"{p}/lp_gap_cuts", "percent", places=0)])
+                _gap(c, f"{p}/lp_gap_nocuts"), _gap(c, f"{p}/lp_gap_cuts")])
+
+
+def _gap(c: Cells, p: str) -> str:
+    """LP gap in edges: "0" when the bound is k_min, otherwise two decimals (1.00 does not round up)."""
+    v = c.get(p)
+    return c.num(p, "integer") if v == 0 else c.num(p, "decimal", places=2)
 
 
 SPEEDUP_PROBLEMS = ("lex", "kmin", "knee")      # the configurations in the speed-up sum
-PROBLEM_TEXT = {"lex": "the lexicographic model", "minsize": r"the first stage ($\Sigma x$)",
-                "kmin": r"the fixed budget $k_{\min}$", "knee": r"the fixed budget $k^*_3$"}
 
 
-def _censored_text(c: Cells) -> str:
-    """What "≥" in the speed-up column means: the configurations without the cuts that reached
-    the time limit, by name (empty when there are none)."""
-    cases = [x for x in c.get("censored_without_cuts") or [] if x["problem"] in SPEEDUP_PROBLEMS]
-    if not cases:
-        return ""
-    by_label: dict[str, list[str]] = {}
-    for x in cases:
-        by_label.setdefault(x["label"], []).append(PROBLEM_TEXT[x["problem"]])
-    parts = [c.lit(" and ".join(problems) + " on " + label) for label, problems in by_label.items()]
-    which = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
-    limit = "" if c.get("time_limit") is None else " of " + c.num("time_limit", "integer") + r"\,s"
-    return r" ($\geq$: without the cuts, " + which + " reached the time limit" + limit + ")"
+def _censored(c: Cells) -> bool:
+    """A run without the cuts of a problem in the speed-up sum reached the time limit (the "≥")."""
+    return any(x["problem"] in SPEEDUP_PROBLEMS for x in c.get("censored_without_cuts") or [])
 
 
 def render(c: Cells) -> str:
-    header = [c.lit(r"& \multicolumn{5}{c}{\textbf{Degree cuts, gap 0}: time (ms)} & \textbf{Cuts} & "
-                    r"\multicolumn{2}{c}{\textbf{LP gap}} \\"),
+    header = [c.lit(r"& \multicolumn{5}{c}{Degree cuts, gap 0: time (ms)} & Cuts & "
+                    r"\multicolumn{2}{c}{LP gap} \\"),
               c.lit(r"\cmidrule(lr){2-6} \cmidrule(lr){8-9}"),
-              c.lit(r"\textbf{Dataset} & $\Lambda$ & $\Sigma x$ & $k = k_{\min}$ & \textbf{Two-stage} & $k = k^*_3$ & "
-                    r"\textbf{speed-up} & \textbf{no cuts} & \textbf{cuts} \\")]
-    caption = (c.lit(r"Solve times of the exact model (HiGHS ") + c.lit(c.get("highs")) + ", threads = "
-               + c.num("threads", "integer") + c.lit(r"; time of \texttt{Highs.run()}): median of ")
-               + c.num("reps", "integer") + " timed runs (after " + c.num("warmup", "integer")
-               + " warm-up), in ms; the largest standard deviation is "
-               + c.num("cv_max", "percent", places=1) + c.lit(
-                   r" of its mean. $\Lambda$: lexicographic model, which finds $k_{\min}$ and $W^*(k_{\min})$ in one "
-                   r"solve; $\Sigma x$: fewest edges only; \textbf{Two-stage}: $\Sigma x$ followed by the fixed budget "
-                   r"$k_{\min}$; $k = k_{\min}$, $k = k^*_3$: fixed-budget model at the minimum size and at the sparse knee")
-               + (c.lit(r"; ($n$ = \dots): fewer timed runs within the time budget of a configuration")
+              c.lit(r"Dataset & Lex & $\sum_e x_e$ & $k = k_{\min}$ & Two-stage & $k = k^*_3$ & "
+                    r"speed-up & no cuts & cuts \\")]
+    caption = (c.lit(r"Solve times of the exact models, in ms (median of ") + c.num("reps", "integer")
+               + " runs; the largest standard deviation is " + c.num("cv_max", "percent", places=1)
+               + c.lit(r" of its mean). Lex: lexicographic model~\eqref{eq:direct}; $\sum_e x_e$: fewest edges only; "
+                       r"Two-stage: $\sum_e x_e$ followed by the fixed budget $k_{\min}$; $k = k_{\min}$, $k = k^*_3$: "
+                       r"fixed-budget model at $k_{\min}$ and at the sparse knee")
+               + ((c.lit(r"; ($n$ = \dots): number of runs, if fewer than ") + c.num("reps", "integer"))
                   if c.get("short") else "")
-               + c.lit(r". \textbf{Cuts speed-up}: sum of the median times of $\Lambda$, $k_{\min}$ and $k^*_3$ "
-                       r"(equal budgets once) without the degree cuts over the sum with them") + _censored_text(c)
-               + c.lit(r". \textbf{LP gap}: $(k_{\min} - z_{\text{LP}})/k_{\min}$, with $z_{\text{LP}}$ the optimum "
-                       r"of the LP relaxation of the minimum-size model, without and with the degree cuts."))
+               + c.lit(r". Cuts speed-up: summed median time of Lex, $k = k_{\min}$ and $k = k^*_3$ without the degree "
+                       r"cuts over that with them")
+               + (c.lit(r" ($\geq$: a run without the cuts reached the time limit)") if _censored(c) else "")
+               + c.lit(r". LP gap: $k_{\min} - z_{\text{LP}}$, in edges, with $z_{\text{LP}}$ the optimum of the LP "
+                       r"relaxation of the minimum-size model; below 1, the bound rounds up to $k_{\min}$."))
     body = [_row(c, i) for i in range(len(c.get("rows")))]
     return table(FILE, LABEL, caption, "lrrrrrrrr", header, body, wide=True)

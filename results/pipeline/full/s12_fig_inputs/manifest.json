@@ -1,10 +1,10 @@
 {
  "stage": "s12_fig_inputs",
- "key": "024f865df688e89e0753863bf09b3c12ebebfe9370a4d2095e28ff63a278553d",
+ "key": "dd4468c3a20f13dade40a41fe974259275f24a09e010d86af9a3e210211c24f7",
  "key_parts": {
   "stage": "s12_fig_inputs",
   "version": 3,
-  "code": "1bf552039f156515f84294b0752cd0e4b2905309b600a3757047d7f5abf047c4",
+  "code": "599b4b6aa478a4639722a2d79c0bd3f2a8f5d29f7a92cfeafd14ae332705a83b",
   "mode": "full",
   "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
   "config": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
@@ -19,7 +19,7 @@
   "data": {}
  },
  "overrides": {},
- "started": "2026-11-19T17:22:36+00:00",
+ "started": "2026-12-24T10:27:25+00:00",
  "versions": {
   "python": "3.14.8",
   "dfgx": "1.0.0",
@@ -33,13 +33,13 @@
  },
  "machine": {
   "system": "Darwin",
-  "release": "25.5.0",
+  "release": "25.6.0",
   "machine": "arm64",
   "processor": "arm",
   "cpu_count": 8
  },
  "git": {
-  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "commit": "3a5234d5054c56d6cd2c8557cbd57fec25cc6c8a",
   "dirty": true
  },
  "status": "ok",
@@ -48,8 +48,8 @@
   "models": 120,
   "equal_budget": 65
  },
- "finished": "2026-11-19T17:22:36+00:00",
- "seconds": 0.383,
+ "finished": "2026-12-24T10:27:26+00:00",
+ "seconds": 0.335,
  "outputs": {
   "checks.json": "761495b3dd851e9a862fbf08bbb4dc8e4abb5891eee23692eb080d1f8b9d4fff",
   "datasets.csv": "a34f1c948492a1a45d4674d8bee57c4ceb9949c7972015223861f59e1a543ded",

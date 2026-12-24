@@ -26,10 +26,12 @@ def group_row(text: str, ncols: int) -> str:
 
 
 def table(name: str, label: str, caption: str, colspec: str, header: Sequence[str], body: Sequence[str],
-          wide: bool = False, resize: bool = True, placement: str = "htbp") -> str:
+          wide: bool = False, resize: bool = True, placement: str = "htbp", font: str | None = None) -> str:
     env = "table*" if wide else "table"
     lines = [HEADER.format(name=name).rstrip("\n"), rf"\begin{{{env}}}[{placement}]", r"\centering",
              rf"\caption{{{caption}}}", rf"\label{{{label}}}"]
+    if font:                       # e.g. "footnotesize": narrow tables that \resizebox does not shrink
+        lines.append(rf"\{font}")
     if resize:                     # shrink to the text width if wider; never enlarge a narrow table
         lines.append(r"\resizebox{\ifdim\width>\textwidth\textwidth\else\width\fi}{!}{%")
     lines += [rf"\begin{{tabular}}{{{colspec}}}", r"\toprule", *header, r"\midrule", *body, r"\bottomrule",

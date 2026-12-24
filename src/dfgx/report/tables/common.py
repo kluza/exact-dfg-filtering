@@ -65,6 +65,17 @@ def describe(xs: Sequence[Fraction]) -> dict:
             "q1": quantile(xs, Fraction(1, 4)), "q3": quantile(xs, Fraction(3, 4))}
 
 
+def lp_gap_edges(k_min: int, bound) -> Fraction | None:
+    """Gap k_min - z_LP of an LP bound of the minimum-size model, in edges, as an exact fraction of the
+    stored bound; a gap within 1e-6 of an integer is that integer (solver tolerance: a bound of
+    24.999999999999996 gives 1, a bound 1e-9 above k_min gives 0)."""
+    if bound in (None, ""):
+        return None
+    gap = Fraction(k_min) - Fraction(str(bound))
+    near = round(gap)
+    return Fraction(near) if abs(gap - near) <= Fraction(1, 10 ** 6) else gap
+
+
 def lp_gap(k_min: int, bound) -> Fraction | None:
     """Relative gap (k_min - z_LP) / k_min of an LP bound of the minimum-size model, as an exact
     fraction of the stored bound; 0 when the bound is within 1e-6 of k_min (solver tolerance)."""

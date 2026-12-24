@@ -171,7 +171,7 @@ def test_tables_figures_and_times(quick, tmp_path, compile_tables):
     assert {r["problem"] for r in exact} == {"lex", "minsize", "kmin", "knee"} and {r["cuts"] for r in exact} == {"True", "False"}
     assert {p.name for p in (paper / "figures").glob("*.pdf")} == {"fig_equal_budget.pdf", "fig_decomposition.pdf",
                                                                   "fig_knee_box.pdf", "fig_pareto_grid.pdf"}
-    assert "LP gap" in runtime and r"\Sigma x" in runtime
+    assert "LP gap" in runtime and r"\sum_e x_e" in runtime
     fig_ds = rows(results / "s12_fig_inputs" / "datasets.csv")      # the fronts show the synthetic examples too
     assert [(r["group"], r["k_star"] != "") for r in fig_ds][:2] == [("synthetic", True), ("synthetic", True)]
     assert {r["dataset"] for r in rows(results / "s12_fig_inputs" / "equal_budget.csv")} == {UTI, ROAD}

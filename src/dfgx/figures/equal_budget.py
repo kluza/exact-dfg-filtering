@@ -5,8 +5,9 @@ Rows: logs by
 budget. Marker: the canonical optimum; bar: range over the optima found (at most ten per budget);
 no marker: not computed; values outside the axis are drawn at its edge with their value
 (with "P_ent = 0" when the canonical optimum has an empty intersection). With ``split`` (the
-default) two blocks: (a) the logs with P_ent, (b) the others, fitness only, on an axis that
-holds all of their values.
+default) two aligned subfigure files of identical width and left margin: ``<out>_a`` for the
+logs with P_ent (with the legend) and ``<out>_b`` for the others (fitness only, on an axis that
+holds all of their values).
 
 ``<out>_stats.csv``: per family and metric the number of logs, wins / losses / ties of the
 canonical optimum, outcomes that depend on the optimum, median and mean difference, and the
@@ -17,12 +18,13 @@ m = 5); otherwise the row is descriptive (``tested`` = False), as for Entropia p
 logs. This file is a check computed from the figure inputs, on floats; the numbers of the
 article come from :func:`dfgx.stats.quality.equal_budget_stats` on exact values (stage s11).
 
-Caption template (EN; numbers from the stats file): *Difference between the exact model and
-each heuristic at the heuristic's edge budget, in percentage points: (a) the logs with P_ent,
-(b) the logs for which P_ent is not computed. Rows: logs, ordered by |V| (in brackets).
-Circles: trace fitness (DFG alignments); diamonds: P_ent (Entropia, 3 skips). Markers show the
-canonical optimum; bars show the range over the optima found (at most ten per budget). Values outside the axis: a
-triangle at its edge, with the value. Panel headers: medians over the logs of the block.*
+Caption template (EN; numbers from the stats file; subfigures ``<out>_a`` and ``<out>_b``):
+*Difference between the optimal DFG and each heuristic at the heuristic's size, in percentage
+points: (a) the logs with P_ent; (b) the other logs, on a wider axis (P_ent not computed).
+Rows: logs, ordered by |V| (in brackets). Circles: trace fitness (DFG alignments); diamonds:
+P_ent (Entropia, 3 skips). Markers show the canonical optimum; bars show the range over the
+optima found (at most ten per budget). Values outside the axis: a triangle at its edge, with
+the value. Panel headers: medians over the logs of the subfigure.*
 
 usage: python -m dfgx.figures.equal_budget --data DIR --out PATH [--families ...] [--xlim -15,45]
 """
@@ -162,41 +164,41 @@ def _upper(values, base: float) -> float:
 
 
 def plot(ds, df, families, xlim, out, split: bool = True):
-    """One block of panels, or with ``split`` two: (a) the logs with P_ent, (b) the others
-    (fitness only, on an axis wide enough for all of their values, so that no value of (b)
-    lies outside it). The panels of both blocks share their columns."""
+    """One block of panels, or with ``split`` two, each in its own file for the subfigures of
+    the article: ``<out>_a``, the logs with P_ent, with the legend; ``<out>_b``, the others
+    (fitness only, on an axis wide enough for all of their values). Both files have the same
+    width and left margin, so that their panels line up."""
     import matplotlib.pyplot as plt
     from matplotlib.lines import Line2D
     from matplotlib.text import Text
 
     apply_style()
     has_pent = set(df.loc[df["d_pent"].notna(), "dataset"])
-    blocks = [(ds, True, tuple(xlim), None)]
+    blocks = [(ds, True, tuple(xlim))]
     if split and has_pent and len(has_pent) < len(ds):
         a = ds[ds["dataset"].isin(has_pent)].reset_index(drop=True)
         b = ds[~ds["dataset"].isin(has_pent)].reset_index(drop=True)
         xb = (xlim[0], _upper(df.loc[df["dataset"].isin(b["dataset"]), "d_fit"], xlim[1]))
-        blocks = [(a, True, tuple(xlim), f"(a) {len(a)} logs with $P_{{ent}}$"),
-                  (b, False, xb, f"(b) {len(b)} logs for which $P_{{ent}}$ is not computed")]
-    # layout in inches: left margin from the widest row label, rows of 0.235 in
-    fig = plt.figure(figsize=(WIDTH_FULL, 1.0))
-    renderer = fig.canvas.get_renderer()
+        blocks = [(a, True, tuple(xlim)), (b, False, xb)]
+    # left margin from the widest row label of all logs, the same in both files
+    probe = plt.figure(figsize=(WIDTH_FULL, 1.0))
+    renderer = probe.canvas.get_renderer()
     size = plt.rcParams["ytick.labelsize"]
-    label_w = max((Text(0, 0, row_label(r), fontsize=size, figure=fig).get_window_extent(renderer).width
-                   for _, r in ds.iterrows()), default=0.0) / fig.dpi          # no rows: an empty figure
-    LEGEND, BLOCK_TITLE, TITLES, TICKS, XLABEL, GAP = 0.28, 0.24, 0.36, 0.26, 0.26, 0.10
+    label_w = max((Text(0, 0, row_label(r), fontsize=size, figure=probe).get_window_extent(renderer).width
+                   for _, r in ds.iterrows()), default=0.0) / probe.dpi
+    plt.close(probe)
+    LEGEND, TITLES, TICKS, XLABEL = 0.28, 0.36, 0.26, 0.26
     left, right, wgap = label_w + 0.10, 0.04, 0.14
-    heights = [0.235 * len(blk[0]) + 0.12 for blk in blocks]
-    total = LEGEND + sum((BLOCK_TITLE if blk[3] else 0) + TITLES + h + TICKS for blk, h in zip(blocks, heights)) \
-        + GAP * (len(blocks) - 1) + XLABEL
-    fig.set_size_inches(WIDTH_FULL, total)
     pw = (WIDTH_FULL - left - right - wgap * (len(families) - 1)) / len(families)
-    top = total - LEGEND
-    for (rows, with_pent, xl, title), h in zip(blocks, heights):
-        if title:
-            fig.text(0.004, (top - BLOCK_TITLE / 2) / total, title, ha="left", va="center", fontsize=8)
-            top -= BLOCK_TITLE
-        top -= TITLES
+    handles = [Line2D([], [], ls="", marker=m, color=c, mec="white", ms=5, label=lab) for _, _, lab, c, m, _ in METRICS]
+    handles.append(Line2D([], [], color=COL["muted"], lw=1.6, alpha=0.6, label="range over the optima found"))
+    files = []
+    for i, (rows, with_pent, xl) in enumerate(blocks):
+        legend = i == 0
+        h = 0.235 * len(rows) + 0.12
+        total = (LEGEND if legend else 0) + TITLES + h + TICKS + XLABEL
+        fig = plt.figure(figsize=(WIDTH_FULL, total))
+        top = total - (LEGEND if legend else 0) - TITLES
         axes = []
         for j in range(len(families)):
             rect = ((left + j * (pw + wgap)) / WIDTH_FULL, (top - h) / total, pw / WIDTH_FULL, h / total)
@@ -204,13 +206,13 @@ def plot(ds, df, families, xlim, out, split: bool = True):
         for ax in axes[1:]:
             ax.tick_params(labelleft=False)
         _block(axes, rows, df, families, xl, with_pent)
-        top -= h + TICKS + GAP
-    fig.text(0.5 + left / WIDTH_FULL / 2, 0.30 * XLABEL / total, "optimal DFG minus heuristic DFG at the heuristic's edge "
-             "budget [pp]", ha="center", va="bottom", fontsize=8)
-    handles = [Line2D([], [], ls="", marker=m, color=c, mec="white", ms=5, label=lab) for _, _, lab, c, m, _ in METRICS]
-    handles.append(Line2D([], [], color=COL["muted"], lw=1.6, alpha=0.6, label="range over the optima found"))
-    fig.legend(handles=handles, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.0))
-    return save(fig, out)
+        fig.text(0.5 + left / WIDTH_FULL / 2, 0.30 * XLABEL / total, "optimal DFG minus heuristic DFG at the "
+                 "heuristic's edge budget [pp]", ha="center", va="bottom", fontsize=8)
+        if legend:
+            fig.legend(handles=handles, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.0))
+        part = out if len(blocks) == 1 else f"{out}_{'ab'[i]}"
+        files += save(fig, part, tight=False)
+    return files
 
 
 def make(data_dir, out, families=FAMILIES, xlim=(-15.0, 45.0), strict=False, report=print):

@@ -128,9 +128,14 @@ def test_optima_table(tmp_path):
     assert r["gap"] == 0 and r["gap_rel"] == 0 and r["optima"] == {"value": 10, "complete": False}
     write(optima, d, tmp_path)
     tex = (tmp_path / "table_optima_comparison.tex").read_text()
-    assert r"\textbf{26} & 36" in tex and r"$\geq$\,10 & 0 & 0\% \\" in tex and "Time (ms)" not in tex
-    kmin["BPIC-2012"]["optima_complete"] = True
-    assert r"$\geq$\," not in optima.render(Cells(optima.data(FACTS, heur, kmin)))
+    assert r"26 & 36" in tex and r"$>$\,10 & 0 & 0\% \\" in tex and "Time (ms)" not in tex
+    assert "time limit" not in tex                                      # ten found and one more: more than ten
+    kmin["BPIC-2012"]["n_optima"] = 7                                   # stopped by the time limit: a lower bound
+    tex7 = optima.render(Cells(optima.data(FACTS, heur, kmin)))
+    assert r"$\geq$\,7 & 0 & 0\% \\" in tex7 and "time limit reached" in tex7
+    kmin["BPIC-2012"].update(n_optima=10, optima_complete=True)
+    tex10 = optima.render(Cells(optima.data(FACTS, heur, kmin)))
+    assert r"$>$\," not in tex10 and r"$\geq$\," not in tex10
     with pytest.raises(ValueError):
         optima.data(FACTS, {"BPIC-2012": dict(heur["BPIC-2012"], G=25)}, kmin)
     heur["BPIC-2012"]["G"] = 33

@@ -430,7 +430,7 @@ def runtime(summary, speedup: Mapping, settings: Mapping, real) -> MacroSet:
 
     ``TimeLex…`` (Λ), ``TimeFixedMax`` (k_min and k*), ``TimeTwoStage…`` (first stage Σx plus the
     fixed budget k_min), ``TimeTwoStageSlowerN`` (logs where it is slower than Λ) and
-    ``TimeTwoStageRatioMax`` (its largest time relative to Λ; a censored first stage counts with the time
+    ``TimeTwoStageRatioMax`` / ``TimeTwoStageRatioMin`` (its largest / smallest time relative to Λ; a censored first stage counts with the time
     limit, a lower bound), ``TimeMinsizeCensoredN`` (logs where the first stage reached the time limit),
     ``TimeCuts…`` (speed-up of the cuts),
     ``TimeHeurMax`` (the slowest heuristic run, G, TWE, TWE+G or SMf+G, in milliseconds)."""
@@ -471,6 +471,7 @@ def runtime(summary, speedup: Mapping, settings: Mapping, real) -> MacroSet:
         if both:
             m.add("TimeTwoStageSlowerN", sum(1 for d in both if two[d] > lex[d]), "integer")
             m.add("TimeTwoStageRatioMax", max(Fraction(two[d]) / Fraction(lex[d]) for d in both), places=1)
+            m.add("TimeTwoStageRatioMin", min(Fraction(two[d]) / Fraction(lex[d]) for d in both), places=1)
             m.add("TimeTwoStageRatioMedian", _med([Fraction(two[d]) / Fraction(lex[d]) for d in both]), places=1)
     heur = [s for s in summary if s["dataset"] in real and s["problem"] in ("G", "TWE", "TWE+G", "SMf+G")
             and s["median"] not in (None, "")]
@@ -510,7 +511,8 @@ def lp_bounds(kmin: Mapping[str, Mapping], logs) -> MacroSet:
 def frontier_time(pareto: Mapping) -> MacroSet:
     """The time of the window frontier (single runs of s05) from the data of the front table:
     ``FrontWindowBudgetsMedian``, ``FrontWindowTotalMedian`` [s] over the real-life logs,
-    ``FrontSolveSmallMedian/Max`` (one budget, the logs other than the two largest),
+    ``FrontSolveSmallMedian/Max`` (one budget, the logs other than the two largest; the median is over the
+    per-log medians), ``FrontSolveSmallMedianAll`` (median over all budgets of their sparse windows),
     and per log ``FrontWindowTotal<Slug>``, ``FrontWindowBudgets<Slug>``,
     ``FrontSolveMedian<Slug>``, ``FrontSolveMax<Slug>`` and, above an hour, ``FrontWindowHours<Slug>``."""
     from .datasets import DATASETS
@@ -530,6 +532,9 @@ def frontier_time(pareto: Mapping) -> MacroSet:
         m.add("FrontSmallN", len(small), "integer")
         m.add("FrontSolveSmallMedian", _med([Fraction(r["time_median"]) for r in small]), "sig", digits=2)
         m.add("FrontSolveSmallMax", max(r["time_max"] for r in small), "sig", digits=2)
+        allb = [Fraction(t) for r in small for t in r.get("time_budgets") or []]
+        if allb:
+            m.add("FrontSolveSmallMedianAll", _med(allb), places=2)
         m.add("FrontWindowTotalSmallMax", max(r["time"] for r in small), "sig", digits=2)
         m.add("FrontSmallMaxVertices", max(r["n_vertices"] for r in small), "integer")
     for r in timed:
@@ -674,7 +679,8 @@ def structure(pareto: Mapping, fronts, heur: Mapping, kmin: Mapping, eqb_rows=()
       ``KneePromMin/Max/Median`` (prominence: the largest normalised distance above the chord);
     * heuristics: ``HeurAtKminN`` (logs where a heuristic reaches ``k_min``),
       ``DeltaEBestMin/Max`` (smallest heuristic model minus ``k_min``), ``DeltaERelBestMin/Max/Median``
-      (the same relative to ``k_min``), ``DeltaEMax<Family>``,
+      (the same relative to ``k_min``), ``Excess<Family>Median`` (median of ``(k_H - k_min) / k_min`` per
+      heuristic), ``DeltaEMax<Family>``,
       ``GreedyWithinBound`` (logs where G, TWE+G and SMf+G have at most ``floor(1.5|V|)``
       edges) and, for a single exception, ``GreedyOverBoundMin/Max/Limit``,
       ``TWEOverBound``, ``SMfOverBound``;
@@ -738,6 +744,9 @@ def structure(pareto: Mapping, fronts, heur: Mapping, kmin: Mapping, eqb_rows=()
     m.add("DeltaERelBestMin", min(rel), "percent", places=0)
     m.add("DeltaERelBestMax", max(rel), "percent", places=0)
     m.add("DeltaERelBestMedian", _med(rel), "percent", places=0)
+    for fam in FAMILIES:
+        m.add(f"Excess{MODEL_NAMES[fam]}Median",
+              _med([Fraction(h[k][fam] - r["k_min"], r["k_min"]) for k, r in rows.items()]), "percent", places=0)
     for fam in FAMILIES:
         m.add(f"DeltaEMax{MODEL_NAMES[fam]}", max(h[k][fam] - r["k_min"] for k, r in rows.items()), "integer")
     within = [k for k in rows if all(h[k][fam] <= bound[k] for fam in GREEDY_FAMILIES)]

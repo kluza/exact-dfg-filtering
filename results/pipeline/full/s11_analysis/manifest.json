@@ -1,10 +1,10 @@
 {
  "stage": "s11_analysis",
- "key": "d1dfb21ed2256d5a53f07362b6ea35d4efceb6393c7ab75f8cdebbb8dd3bac6e",
+ "key": "525ec570f338c05d66b44b81578343cfd5c6c339be1051c242a4d36e8cda78f6",
  "key_parts": {
   "stage": "s11_analysis",
   "version": 1,
-  "code": "f48f88f8e5d5600b33e39afb50c10b11a4428dab5e102eea384be26dd7164a4b",
+  "code": "7da5c8f12cad84bae95b644890921a63c1f390201cd8ea578d8e0b26c946c6e8",
   "mode": "full",
   "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
   "config": "d1eedb139f3d7a914008883261605fd803c3fe3d9fdffebb2fc2aa661ce3228b",
@@ -17,7 +17,7 @@
   "data": {}
  },
  "overrides": {},
- "started": "2026-11-14T09:04:11+00:00",
+ "started": "2026-12-24T10:27:24+00:00",
  "versions": {
   "python": "3.14.8",
   "dfgx": "1.0.0",
@@ -31,13 +31,13 @@
  },
  "machine": {
   "system": "Darwin",
-  "release": "25.5.0",
+  "release": "25.6.0",
   "machine": "arm64",
   "processor": "arm",
   "cpu_count": 8
  },
  "git": {
-  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "commit": "3a5234d5054c56d6cd2c8557cbd57fec25cc6c8a",
   "dirty": true
  },
  "status": "ok",
@@ -59,8 +59,8 @@
    "precision": "14/35"
   }
  },
- "finished": "2026-11-14T09:04:12+00:00",
- "seconds": 1.03,
+ "finished": "2026-12-24T10:27:25+00:00",
+ "seconds": 1.022,
  "outputs": {
   "analysis.json": "82f28be3c5d78b3beb5253999607626ef1f78dd7da5ebbef16a151b1509d2054",
   "values.json": "fb082fa5de246d63fd165fe701f841dcbe87b71de2b5f2dbe25b1d3067c81301",

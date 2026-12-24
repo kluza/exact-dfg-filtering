@@ -43,7 +43,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "5090909090909091/6400000000000000"
+    "fraction": "5090909090909091/400000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -92,7 +92,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "14027777777777779/20000000000000000"
+    "fraction": "42083333333333337/5000000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -141,7 +141,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "1599264705882353/1875000000000000"
+    "fraction": "4797794117647059/312500000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -190,7 +190,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "3881578947368421/4750000000000000"
+    "fraction": "3881578947368421/250000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -239,10 +239,10 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "20439999999999999/26000000000000000"
+    "fraction": "20439999999999999/1000000000000000"
    },
    "lp_gap_cuts": {
-    "fraction": "250000000000001/6500000000000000"
+    "fraction": "1/1"
    }
   },
   {
@@ -288,7 +288,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "46518518518518519/56000000000000000"
+    "fraction": "46518518518518519/2000000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -337,7 +337,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "24033333333333337/30000000000000000"
+    "fraction": "24033333333333337/1000000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -386,10 +386,10 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "47125000000000003/51250000000000000"
+    "fraction": "47125000000000003/1250000000000000"
    },
    "lp_gap_cuts": {
-    "fraction": "190000000000009/8200000000000000"
+    "fraction": "190000000000009/200000000000000"
    }
   },
   {
@@ -435,7 +435,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "38380952380952383/42000000000000000"
+    "fraction": "38380952380952383/1000000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -484,7 +484,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "15916279069767441/17200000000000000"
+    "fraction": "15916279069767441/400000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -533,7 +533,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "10192307692307693/11000000000000000"
+    "fraction": "10192307692307693/200000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"
@@ -582,10 +582,10 @@
     "censored": true
    },
    "lp_gap_nocuts": {
-    "fraction": "806486215538847187/816000000000000000"
+    "fraction": "806486215538847187/2000000000000000"
    },
    "lp_gap_cuts": {
-    "fraction": "4999999999999/2040000000000000"
+    "fraction": "1/1"
    }
   },
   {
@@ -631,7 +631,7 @@
     "censored": false
    },
    "lp_gap_nocuts": {
-    "fraction": "1638092800000000091/1648000000000000000"
+    "fraction": "1638092800000000091/2000000000000000"
    },
    "lp_gap_cuts": {
     "fraction": "0/1"

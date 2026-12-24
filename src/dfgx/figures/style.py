@@ -89,14 +89,16 @@ def row_label(r) -> str:
     return f"{short_label(r['label'])} ({int(r['n_vertices'])})"
 
 
-def save(fig, out: str | Path) -> tuple[Path, Path]:
-    """PDF (no creation date, so the same data give the same file) and PNG."""
+def save(fig, out: str | Path, tight: bool = True) -> tuple[Path, Path]:
+    """PDF (no creation date, so the same data give the same file) and PNG; ``tight=False``
+    keeps the whole figure, so that the parts of one figure keep their width and line up."""
     import matplotlib.pyplot as plt
 
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     pdf, png = out.with_suffix(".pdf"), out.with_suffix(".png")
-    fig.savefig(pdf, metadata={"CreationDate": None, "Producer": None})
-    fig.savefig(png, metadata={"Software": None})
+    kw = {} if tight else {"bbox_inches": fig.bbox_inches}
+    fig.savefig(pdf, metadata={"CreationDate": None, "Producer": None}, **kw)
+    fig.savefig(png, metadata={"Software": None}, **kw)
     plt.close(fig)
     return pdf, png

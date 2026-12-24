@@ -53,18 +53,18 @@ def _row(c: Cells, i: int) -> str:
 
 
 def render(c: Cells) -> str:
-    header = [c.lit(r"& & \multicolumn{4}{c}{\textbf{Trace fitness}, ") + c.num("n_logs", "integer")
+    header = [c.lit(r"& & \multicolumn{4}{c}{Trace fitness, ") + c.num("n_logs", "integer")
               + c.lit(r" logs} & \multicolumn{2}{c}{$P_{\text{ent}}$, ") + c.num("n_prec", "integer")
               + c.lit(r" logs} \\"),
               c.lit(r"\cmidrule(lr){3-6} \cmidrule(lr){7-8}"),
-              c.lit(r"\textbf{Heuristic} $H$ & $\operatorname{gap}_W$ & W/T/L & $\tilde\Delta F$ & $r_{\text{rb}}$ & "
-                    r"$p_{\text{Holm}}$ & W/T/L & $\tilde\Delta P$ \\")]
+              c.lit(r"Heuristic $H$ & $\operatorname{gap}_W$ & $+/=/-$ & $\tilde\Delta F$ & $r_{\text{rb}}$ & "
+                    r"$p_{\text{Holm}}$ & $+/=/-$ & $\tilde\Delta P$ \\")]
     caption = c.lit(
         r"Optimal DFGs of the same size, $\mathrm{OPT}(k_H)$, against the heuristics of~\cite{chapelacampa2022efficient} "
-        r"on the real-life logs. $\operatorname{gap}_W$: median selection loss of $H$, $(W^*(k_H) - W_H)/W^*(k_H)$; W/T/L: logs on "
-        r"which $\mathrm{OPT}(k_H)$ is better, equal or worse; $\tilde\Delta F$, $\tilde\Delta P$: median of "
+        r"on the real-life logs. $\operatorname{gap}_W$: median selection loss of $H$, $(W^*(k_H) - W_H)/W^*(k_H)$; $+/=/-$: numbers of logs on "
+        r"which $\mathrm{OPT}(k_H)$ is better ($+$), tied ($=$) or worse ($-$); $\tilde\Delta F$, $\tilde\Delta P$: median of "
         r"$\mathrm{OPT}(k_H)$ minus $H$, in percentage points; $r_{\text{rb}}$: matched-pairs rank-biserial correlation; "
-        r"$p_{\text{Holm}}$: exact two-sided Wilcoxon signed-rank test, Holm-corrected over the five heuristics. "
-        r"$P_{\text{ent}}$ is reported without tests.")
+        r"$p_{\text{Holm}}$: Holm-corrected $p$-value of the exact two-sided Wilcoxon signed-rank test "
+        r"(Section~\ref{sec:setup_stats}).")
     body = [_row(c, i) for i in range(len(c.get("rows")))]
-    return table(FILE, LABEL, caption, "lrrrrrrr", header, body, wide=False)
+    return table(FILE, LABEL, caption, "lrrrrrrr", header, body, wide=False, font="footnotesize")

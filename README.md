@@ -159,7 +159,7 @@ Stage `s14_tables_figures` writes to `results/pipeline/full/s14_tables_figures/`
 | `table_knee_comparison` | both knee DFGs against the heuristics |
 | `numbers` | the single numbers quoted in the text, by name |
 | `figures/fig_decomposition.pdf` | selection and budget shift |
-| `figures/fig_equal_budget.pdf` | equal sizes per log |
+| `figures/fig_equal_budget_a.pdf`, `_b.pdf` | equal sizes per log: (a) logs with P_ent, (b) the others (one file `fig_equal_budget.pdf` if all or none have P_ent) |
 | `figures/fig_pareto_grid.pdf` | the exact frontiers and their knees |
 | `figures/fig_knee_box.pdf` | the knee DFGs against the heuristics (box plots) |
 

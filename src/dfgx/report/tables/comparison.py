@@ -22,8 +22,8 @@ from ..latex import group_row, row, table
 FILE = "table_knee_comparison"
 LABEL = "tab:knee_comparison"
 # knee model -> block title
-CONTROLS = {"OKnee3": r"$\mathrm{OPT}(k^*_3)$, sparse knee (window up to mean degree 3)",
-            "OKnee4": r"$\mathrm{OPT}(k^*_4)$, wide knee (window up to $2(|V|-1)$ edges)"}
+CONTROLS = {"OKnee3": r"$\mathrm{OPT}(k^*_3)$, sparse knee",
+            "OKnee4": r"$\mathrm{OPT}(k^*_4)$, wide knee"}
 HEURISTICS = ("G", "TWE", "TWE+G", "SMf", "SMf+G")
 NCOLS = 7
 
@@ -89,24 +89,21 @@ def _row(c: Cells, b: int, i: int) -> str:
 
 
 def render(c: Cells) -> str:
-    header = [c.lit(r"& & \multicolumn{4}{c}{\textbf{Trace fitness}, ") + c.num("n_logs", "integer")
+    header = [c.lit(r"& & \multicolumn{4}{c}{Trace fitness, ") + c.num("n_logs", "integer")
               + c.lit(r" logs} & $P_{\text{ent}}$, ") + c.num("n_prec", "integer") + c.lit(r" logs \\"),
               c.lit(r"\cmidrule(lr){3-6} \cmidrule(lr){7-7}"),
-              c.lit(r"\textbf{Heuristic} $H$ & $\tilde\Delta k$ & W/T/L & $\tilde\Delta F$ & $r_{\text{rb}}$ & "
-                    r"$p_{\text{Holm}}$ & W/T/L \\")]
-    caption = (c.lit(
-        r"Knee DFGs against the heuristics of~\cite{chapelacampa2022efficient} on the real-life logs: "
-        r"$\mathrm{OPT}(k^*_3)$, the sparse knee (window up to mean degree 3), and $\mathrm{OPT}(k^*_4)$, the wide knee "
-        r"(window up to $2(|V|-1)$ edges). $\tilde\Delta k$: median size of the knee DFG relative to $H$, "
-        r"$(k^* - k_H)/k_H$; W/T/L: logs on which the knee DFG is better, equal or worse; $\tilde\Delta F$: median of "
-        r"the knee DFG minus $H$, in percentage points; $r_{\text{rb}}$: matched-pairs rank-biserial correlation; "
-        r"$p_{\text{Holm}}$: exact two-sided Wilcoxon signed-rank test, Holm-corrected over the ")
-        + c.num("holm_over", "integer")
-        + c.lit(r" comparisons of the table. $P_{\text{ent}}$ is reported without tests."))
+              c.lit(r"Heuristic $H$ & $\tilde\Delta k$ & $+/=/-$ & $\tilde\Delta F$ & $r_{\text{rb}}$ & "
+                    r"$p_{\text{Holm}}$ & $+/=/-$ \\")]
+    caption = c.lit(
+        r"Knee DFGs $\mathrm{OPT}(k^*_3)$ and $\mathrm{OPT}(k^*_4)$ against the heuristics of~\cite{chapelacampa2022efficient}. "
+        r"$\tilde\Delta k$: median of $(k^* - k_H)/k_H$; $+/=/-$: numbers of logs on which the knee DFG is better ($+$), "
+        r"tied ($=$) or worse ($-$); $\tilde\Delta F$: median of the knee DFG minus $H$, in percentage points; "
+        r"$r_{\text{rb}}$: matched-pairs rank-biserial correlation; $p_{\text{Holm}}$: Holm-corrected $p$-value of the "
+        r"exact two-sided Wilcoxon signed-rank test (Section~\ref{sec:setup_stats}).")
     body = []
     for b, block in enumerate(c.get("blocks")):
         if b:
             body.append(r"\midrule")
         body.append(group_row(c.lit(CONTROLS[block["control"]]), NCOLS))
         body += [_row(c, b, i) for i in range(len(block["rows"]))]
-    return table(FILE, LABEL, caption, "lrrrrrr", header, body, wide=False)
+    return table(FILE, LABEL, caption, "lrrrrrr", header, body, wide=False, font="footnotesize")

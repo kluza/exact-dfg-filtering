@@ -1,10 +1,10 @@
 {
  "stage": "s15_verify",
- "key": "d5b3b575182de234ac6c3ee80432066f9091e016483ecd3c5ece2c93e4fd1947",
+ "key": "7a33950f62b06a009b2d8359255da29a1b563cd29a562dc8a0c08e3705bd7108",
  "key_parts": {
   "stage": "s15_verify",
   "version": 2,
-  "code": "760fd5d8bdb5360c504a58c6cd9c0f465769f73d756ff261caca892f3941e700",
+  "code": "b7f2730fa573787b38f310023f512369bbef92253c59abfc0e48cc13b27478a8",
   "mode": "full",
   "datasets": "835097ac59dd5dcb90ac9c20c954ff98871fe850af9a8200585a08627a3c02aa",
   "config": "f43e71f3dd2858daf53a14f7c817c4957bd1e5229851891b88e47245f26a0678",
@@ -21,12 +21,12 @@
    "s11_analysis": "ef7167797c9a44a316bd6607b507ba499438211ca7e3bcd6bfe38bcef7512986",
    "s12_fig_inputs": "8d00ca58be8f8c2baa42e73573042302dd21e39457ced8f62c34949846f4476f",
    "s13_runtime": "8d542a7b4f6def0dc4c950d4e308b6832eef33cc9cacbd0fd24da8e763e10dc6",
-   "s14_tables_figures": "dd7c624879f93b8c308d9ad29dea64e30e19add3887a5013bf54539aa737b6d5"
+   "s14_tables_figures": "a0cc14d47a2064d22af2a05cc5e95effd2111d3218cb1a8410c4ea84d2e5dfad"
   },
   "data": {}
  },
  "overrides": {},
- "started": "2026-11-19T17:22:39+00:00",
+ "started": "2026-12-24T10:28:45+00:00",
  "versions": {
   "python": "3.14.8",
   "dfgx": "1.0.0",
@@ -40,13 +40,13 @@
  },
  "machine": {
   "system": "Darwin",
-  "release": "25.5.0",
+  "release": "25.6.0",
   "machine": "arm64",
   "processor": "arm",
   "cpu_count": 8
  },
  "git": {
-  "commit": "329297b1ebdbb559f06afd1e1c576acd63f5628b",
+  "commit": "3a5234d5054c56d6cd2c8557cbd57fec25cc6c8a",
   "dirty": true
  },
  "status": "ok",
@@ -55,8 +55,8 @@
   "gates": 10,
   "notes": 2
  },
- "finished": "2026-11-19T17:22:43+00:00",
- "seconds": 3.359,
+ "finished": "2026-12-24T10:28:49+00:00",
+ "seconds": 3.328,
  "outputs": {
   "report.md": "6622513727070d5f4d8102bf60bfd6ba0f4a5d172fc1356bc60c7edbcb7d4b46",
   "verify.json": "e4d012829e97149fab61490db5148efdc496a4c24008a3d926d2211fdeca2d3b"

@@ -23,7 +23,7 @@ from ...frontier.knee import _difference, knee_bisection
 from ...frontier.windows import FrontInfo, knee, window_end
 from ..cells import Cells
 from ..datasets import ordered
-from ..latex import bold, row, table
+from ..latex import row, table
 from .common import dataset_fields, describe, grouped_body, label
 
 FILE = "table_pareto_summary"
@@ -59,7 +59,8 @@ def _window(f: FrontInfo, t: Mapping[int, float], window: str) -> dict:
             f"time{s}": sum(window_t) if window_t and None not in window_t else None,
             f"time_bisection{s}": sum(bis_t) if bis_t and None not in bis_t else None,
             f"time_median{s}": _median(window_t) if window_t and None not in window_t else None,
-            f"time_max{s}": max(window_t) if window_t and None not in window_t else None}
+            f"time_max{s}": max(window_t) if window_t and None not in window_t else None,
+            f"time_budgets{s}": window_t if window_t and None not in window_t else None}   # for the text macros
 
 
 def data(fronts: Sequence[FrontInfo], times: Mapping[str, Mapping[int, float]] | None = None) -> dict:
@@ -103,8 +104,8 @@ def _row(c: Cells, i: int) -> str:
     p = f"rows/{i}"
     return row([label(c, f"{p}/label"), c.num(f"{p}/n_vertices", "integer"), c.num(f"{p}/n_edges", "integer"),
                 c.num(f"{p}/k_min", "integer") + " (" + c.num(f"{p}/cov_min", "percent", places=0) + ")",
-                bold(c.num(f"{p}/k_star", "integer")) + " (" + c.num(f"{p}/cov_star", "percent", places=0) + ")",
-                bold(c.num(f"{p}/k_star4", "integer")) + " (" + c.num(f"{p}/cov_star4", "percent", places=0) + ")",
+                c.num(f"{p}/k_star", "integer") + " (" + c.num(f"{p}/cov_star", "percent", places=0) + ")",
+                c.num(f"{p}/k_star4", "integer") + " (" + c.num(f"{p}/cov_star4", "percent", places=0) + ")",
                 _pair(c, p, "points"), _pair(c, p, "bisection"), _pair(c, p, "time", "sig", digits=2),
                 _pair(c, p, "time_bisection", "sig", digits=2)])
 
@@ -113,27 +114,25 @@ def _summary_rows(c: Cells) -> list[str]:
     if not c.get("n_real"):
         return []
     n = c.num("n_real", "integer")
-    med = [c.lit(r"\textbf{Median}"), "", "", "(" + c.num("cov_min_median", "percent", places=0) + ")",
+    med = [c.lit(r"Median"), "", "", "(" + c.num("cov_min_median", "percent", places=0) + ")",
            "(" + c.num("cov_median", "percent", places=0) + ")", "(" + c.num("cov_median4", "percent", places=0) + ")",
            "", "", c.num("time_median", "sig", digits=2) + " / " + c.num("time_median4", "sig", digits=2),
            c.num("time_bisection_median", "sig", digits=2) + " / "
            + c.num("time_bisection_median4", "sig", digits=2)]
-    tot = [r"\textbf{Total} ($N = " + n + "$)", "", "", "", "", "",
+    tot = [r"Total ($N = " + n + "$)", "", "", "", "", "",
            c.num("points_real", "integer") + " / " + c.num("points_real4", "integer"),
            c.num("bisection_real", "integer") + " / " + c.num("bisection_real4", "integer"), "", ""]
     return [r"\midrule", row(med), row(tot)]
 
 
 def render(c: Cells) -> str:
-    header = [r"& & & & & & \multicolumn{2}{c}{\textbf{Budgets solved}} & \multicolumn{2}{c}{\textbf{Time (s)}} \\",
+    header = [r"& & & & & & \multicolumn{2}{c}{Budgets solved} & \multicolumn{2}{c}{Time (s)} \\",
               r"\cmidrule(lr){7-8} \cmidrule(lr){9-10}",
-              c.lit(r"\textbf{Dataset} & $|V|$ & $|E|$ & $k_{\min}$ (ret.) & $k^*_3$ (ret.) & $k^*_4$ (ret.) & "
+              c.lit(r"Dataset & $|V|$ & $|E|$ & $k_{\min}$ (ret.) & $k^*_3$ (ret.) & $k^*_4$ (ret.) & "
                     r"window & bisection & window & bisection \\")]
-    caption = (r"The exact frontier and its knees (Kneedle): the sparse knee $k^*_3$ in the window $[k_{\min}, k^{(3)}_{\max}]$ with "
-               r"$k^{(3)}_{\max} = \min(|E|, \max(\lfloor 1.5|V| \rfloor, k_{\min} + 5))$ (mean degree at most 3) and "
-               r"the wide knee $k^*_4$ in the window $[k_{\min}, k^{(4)}_{\max}]$ with $k^{(4)}_{\max} = \min(|E|, 2(|V|-1))$. ret.: retained weight $W^*(k)/W_{\text{full}}$. "
-               r"\textbf{Budgets solved}: fixed-budget solves for the whole window and for the bisection, which finds the "
-               r"same knee; \textbf{Time}: total time of these solves (single runs). Pairs: $k^*_3$ / $k^*_4$. Summary "
-               r"rows over the real-life logs.")
+    caption = (r"Exact frontier and its knees: $k_{\min}$, the sparse knee $k^*_3$ and the wide knee $k^*_4$ "
+               r"(Section~\ref{sec:pareto}), with the retained weight $W^*(k)/W_{\text{full}}$ (ret.). Budgets solved: "
+               r"number of solves for the whole window and for the bisection; Time: total time of these solves (single "
+               r"runs); $a$ / $b$: sparse / wide window.")
     body = grouped_body(c, 10, _row) + _summary_rows(c)
     return table(FILE, LABEL, c.lit(caption), "lrrrrrrrrr", header, body, wide=True)

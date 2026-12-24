@@ -62,13 +62,21 @@ def _known(r, key) -> bool:
     return key in r and r[key] == r[key] and r[key] is not None          # present and not NaN
 
 
-def k_range(r, front, heur) -> tuple[int, int]:
-    """Budgets shown: from k_min to the largest of the knees plus one and two edges past the densest
-    heuristic, within the computed front."""
-    want = [int(r["k_min"]) + 1, *(int(r[c]) + 1 for c in ("k_star", "k_star4") if _known(r, c))]
+def k_range(r, front, heur, report=print) -> tuple[int, int]:
+    """Budgets shown: from k_min to at least the end of the sparse window,
+    max(floor(1.5|V|), k_min + 5), one edge past the knees, and past the densest
+    heuristic by 2 edges or 5% of its distance from k_min, whichever is larger,
+    within the computed front (which also caps them at |E|)."""
+    k_min = int(r["k_min"])
+    want = [max(3 * int(r["n_vertices"]) // 2, k_min + 5),
+            *(int(r[c]) + 1 for c in ("k_star", "k_star4") if _known(r, c))]
     if len(heur):
-        want.append(int(heur["k"].max()) + 2)
-    return int(r["k_min"]), min(int(front["k"].max()), max(want))
+        k_h = int(heur["k"].max())
+        want.append(k_h + max(2, round(0.05 * (k_h - k_min))))
+    end = int(front["k"].max())
+    if end < max(want):
+        report(f"{r.get('dataset', '?')}: front ends at {end}, before {max(want)}")
+    return k_min, min(end, max(want))
 
 
 def coverage(front, k: int, w_full: int) -> float:
@@ -120,10 +128,10 @@ def spread_markers(points, x_range: float, y_range: float, fixed=(), sep_x: floa
     return out
 
 
-def panel(ax, r, front, heur):
+def panel(ax, r, front, heur, report=print):
     from matplotlib.ticker import MaxNLocator
 
-    k_lo, k_hi = k_range(r, front, heur)
+    k_lo, k_hi = k_range(r, front, heur, report=report)
     f = front[(front["k"] >= k_lo) & (front["k"] <= k_hi)]
     y = 100 * f["W"] / r["W_full"]
     span = k_hi - k_lo + 2
@@ -205,7 +213,7 @@ def make(data_dir, out, ncols=3, strict=False, report=print, with_examples=False
     axes = axes.ravel()
     for ax, (_, r) in zip(axes, ds.iterrows()):
         heur = inp.models[(inp.models["dataset"] == r["dataset"]) & inp.models["model"].isin(FAMILIES)]
-        panel(ax, r, inp.fronts[r["dataset"]], heur)
+        panel(ax, r, inp.fronts[r["dataset"]], heur, report=report)
     for ax in axes[len(ds):]:
         ax.axis("off")
     fig.supxlabel("edge budget $k$", fontsize=8, y=0.004)

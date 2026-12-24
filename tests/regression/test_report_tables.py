@@ -119,10 +119,10 @@ def test_values_against_their_sources(built):
 def test_rendered_lines(built):
     out = built[0]
     minimum = (out / "table_optima_comparison.tex").read_text()
-    assert r"BPIC 2011 (Hospital Log) & 626 & 4\,124 & 918 & 1\,121 & 924 & 1\,155 & 928 & \textbf{824} & 27\,334 & " \
-           r"$\geq$\,10 & $+94$ & 11\% \\" in minimum
+    assert r"BPIC 2011 (Hospital Log) & 626 & 4\,124 & 918 & 1\,121 & 924 & 1\,155 & 928 & 824 & 27\,334 & " \
+           r"$>$\,10 & $+94$ & 11\% \\" in minimum
     front = (out / "table_pareto_summary.tex").read_text()
-    assert r"UTI Cases & 12 & 25 & 16 (52\%) & \textbf{17} (90\%) & \textbf{17} (90\%) & 6 / 7 & 4 / 5 & " \
+    assert r"UTI Cases & 12 & 25 & 16 (52\%) & 17 (90\%) & 17 (90\%) & 6 / 7 & 4 / 5 & " \
            r"--- / --- & --- / --- \\" in front            # no solve times in the golden data
     nums = (out / "numbers.tex").read_text()
     assert r"\newcommand{\FitOKneeThreevsGPHolm}{0.085}" in nums

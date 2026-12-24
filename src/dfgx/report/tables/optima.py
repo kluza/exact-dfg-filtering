@@ -18,11 +18,12 @@ from typing import Mapping
 
 from ..cells import Cells
 from ..datasets import ordered
-from ..latex import bold, row, table
+from ..latex import row, table
 from .common import REF1, dataset_fields, grouped_body, label
 
 FILE = "table_optima_comparison"
 LABEL = "tab:mwm_dfg_comparison"
+CAP = 10        # the cap of ExactModel.enumerate_optima: an incomplete count of CAP means more than CAP optima
 HEURISTICS = ("G", "TWE", "TWE+G", "SMf", "SMf+G")
 
 
@@ -54,28 +55,33 @@ def data(facts: Mapping, heuristics: Mapping, kmin: Mapping) -> dict:
     return {"rows": rows}
 
 
+def _optima_prefix(complete: bool, value: int) -> str:
+    """Prefix of the number of optima: none for an exact count; ``$>$`` when the enumeration stopped at one more
+    optimum than CAP; ``$\\geq$`` when it stopped earlier (time limit), so the count is a lower bound."""
+    return "" if complete else (r"$>$\," if value >= CAP else r"$\geq$\,")
+
+
 def _row(c: Cells, i: int) -> str:
     p = f"rows/{i}"
-    k = c.get(f"{p}/k_min")
-    sizes = [bold(c.num(f"{p}/sizes/{h}", "integer"), c.get(f"{p}/sizes/{h}") == k) for h in HEURISTICS]
-    complete = c.get(f"{p}/optima/complete")
-    optima = c.num(f"{p}/optima/value", "integer", prefix="" if complete else r"$\geq$\,")
+    sizes = [c.num(f"{p}/sizes/{h}", "integer") for h in HEURISTICS]
+    optima = c.num(f"{p}/optima/value", "integer",
+                   prefix=_optima_prefix(c.get(f"{p}/optima/complete"), c.get(f"{p}/optima/value")))
     return row([label(c, f"{p}/label"), c.num(f"{p}/n_vertices", "integer"), c.num(f"{p}/n_edges", "integer"),
-                *sizes, bold(c.num(f"{p}/k_min", "integer")), c.num(f"{p}/w_star", "integer"), optima,
+                *sizes, c.num(f"{p}/k_min", "integer"), c.num(f"{p}/w_star", "integer"), optima,
                 c.num(f"{p}/gap", "signed"), c.num(f"{p}/gap_rel", "percent", places=0)])
 
 
 def render(c: Cells) -> str:
-    header = [r"\multirow{2}{*}{\textbf{Dataset}} & \multicolumn{2}{c}{\textbf{Full DFG}} & "
-              r"\multicolumn{5}{c}{\textbf{Heuristics} " + REF1 + r" ($|E|$)} & "
-              r"\multicolumn{3}{c}{\textbf{Minimum sound DFG (MILP)}} & \multirow{2}{*}{$\Delta E$} & "
+    header = [r"\multirow{2}{*}{Dataset} & \multicolumn{2}{c}{Full DFG} & "
+              r"\multicolumn{5}{c}{Heuristics " + REF1 + r" ($|E|$)} & "
+              r"\multicolumn{3}{c}{Minimum sound DFG (MILP)} & \multirow{2}{*}{$\Delta E$} & "
               r"\multirow{2}{*}{$\Delta E / k_{\min}$} \\",
               r"\cmidrule(lr){2-3} \cmidrule(lr){4-8} \cmidrule(lr){9-11}",
-              r" & $|V|$ & $|E|$ & \textbf{G} & \textbf{TWE} & \textbf{TWE+G} & \textbf{SMf} & \textbf{SMf+G} & "
-              r"$k_{\min}$ & $W^*(k_{\min})$ & \textbf{Optima} & & \\"]
-    caption = (r"Sizes of the heuristic DFGs " + REF1 + r" and of the minimum sound DFG. $|E|$ without "
-               r"self-loops; every edge is counted once. Bold: $k_{\min}$ and the heuristic DFGs that reach it. "
-               r"\textbf{Optima}: number of sound DFGs with $k_{\min}$ edges and weight $W^*(k_{\min})$ "
-               r"($\geq$: lower bound, the enumeration was stopped). $\Delta E$: smallest heuristic DFG minus "
-               r"$k_{\min}$.")
+              r" & $|V|$ & $|E|$ & G & TWE & TWE+G & SMf & SMf+G & "
+              r"$k_{\min}$ & $W^*(k_{\min})$ & Optima & & \\"]
+    time_limited = any(not r["optima"]["complete"] and r["optima"]["value"] < CAP for r in c.get("rows"))
+    caption = (r"Sizes of the heuristic DFGs " + REF1 + r" and of the minimum sound DFG; $|E|$ without "
+               r"self-loops; every edge is counted once. Optima: number of minimum sound DFGs ($>$: more than ten "
+               r"optima; enumeration stopped)." + (r" $\geq$: lower bound, time limit reached." if time_limited else "")
+               + r" $\Delta E$: excess size of the smallest heuristic DFG (its number of edges minus $k_{\min}$).")
     return table(FILE, LABEL, caption, "lrrrrrrrrrrrr", header, grouped_body(c, 13, _row), wide=True)

@@ -59,7 +59,8 @@ def test_knee_table_with_two_knee_models():
     assert next(r for r in four if r["model"] == "TWE")["size"] == F(-2, 25)
     assert problems(comparison, data) == []
     tex = comparison.render(Cells(data))
-    assert r"\mathrm{OPT}(k^*_4)$, wide knee (window up to $2(|V|-1)$ edges)" in tex and "over the 10 comparisons" in tex
+    assert r"\textit{$\mathrm{OPT}(k^*_4)$, wide knee}" in tex and r"(Section~\ref{sec:setup_stats})" in tex
+    assert r"Heuristic $H$ & $\tilde\Delta k$ & $+/=/-$" in tex and r"\textbf" not in tex and "\\footnotesize" in tex
 
 
 def test_equal_size_table():
@@ -114,27 +115,27 @@ def test_runtime_table():
     data = runtime.data(summary, speed, settings, kmin)
     assert [r["key"] for r in data["rows"]] == [UTI, ROAD]
     u, r = data["rows"]
-    assert u["two_stage"]["median"] == 5.0 and u["lp_gap_cuts"] == 0 and u["lp_gap_nocuts"] == F(16 - F("3.2"), 16)
-    assert r["lp_gap_cuts"] == F(1, 24)
+    assert u["two_stage"]["median"] == 5.0 and u["lp_gap_cuts"] == 0 and u["lp_gap_nocuts"] == F("12.8")
+    assert r["lp_gap_cuts"] == F(1, 2) and r["lp_gap_nocuts"] == 9          # LP gaps in edges, k_min - z_LP
     assert problems(runtime, data) == []
     tex = runtime.render(Cells(data))
-    assert r"UTI Cases & 1 & 4 & 1 & 5 & 1 & 3.0$\times$ & 80\% & 0\% \\" in tex and "time (ms)" in tex
+    assert r"UTI Cases & 1 & 4 & 1 & 5 & 1 & 3.0$\times$ & 12.80 & 0 \\" in tex and "time (ms)" in tex
     assert r"Road Traffic Fines & 10 & 40 & 10 & 50 & 10" in tex and "largest standard deviation is 10.0\\% of its mean" in tex
-    assert r"$\geq$\,3.0$\times$" in tex and "HiGHS 1.15.1" in tex
-    assert "fewer timed runs" not in tex                      # no cell with n < reps
+    assert r"$\geq$\,3.0$\times$" in tex and r"Road Traffic Fines & 10 & 40 & 10 & 50 & 10 & $\geq$\,3.0$\times$ & 9.00 & 0.50 \\" in tex
+    assert "number of runs, if fewer than" not in tex         # no cell with n < reps
     assert data["censored_without_cuts"] == [{"key": ROAD, "label": "Road Traffic Fines", "problem": "lex"}]
-    assert r"($\geq$: without the cuts, the lexicographic model on Road Traffic Fines reached the time limit)" in tex
-    tex = runtime.render(Cells(runtime.data(summary, speed, dict(settings, time_limit=1800.0), kmin)))
-    assert r"on Road Traffic Fines reached the time limit of 1\,800\,s)" in tex
+    assert r"($\geq$: a run without the cuts reached the time limit)" in tex
     two = [dict(s, censored="True") if (s["dataset"], s["problem"], s["cuts"]) == (UTI, "kmin", "False") else s
            for s in summary]
     tex = runtime.render(Cells(runtime.data(two, speed, settings, kmin)))
-    assert (r"without the cuts, the fixed budget $k_{\min}$ on UTI Cases and the lexicographic model on Road "
-            r"Traffic Fines reached") in tex
+    assert tex.count("reached the time limit") == 1                 # one generic note for any number of cases
+    plain = [dict(s, censored="False") for s in summary]
+    assert "reached the time limit" not in runtime.render(Cells(runtime.data(plain, speed, settings, kmin)))
     summary[0]["n"] = "4"                                     # UTI, lex with cuts
     data = runtime.data(summary, speed, settings, kmin)
     assert data["short"] and problems(runtime, data) == []
-    assert r"UTI Cases & 1 {\scriptsize($n$ = 4)} & 4" in runtime.render(Cells(data))
+    tex = runtime.render(Cells(data))
+    assert r"UTI Cases & 1 {\scriptsize($n$ = 4)} & 4" in tex and r"($n$ = \dots): number of runs, if fewer than" in tex
     empty = runtime.data([], {}, {}, kmin)                     # runtime disabled: the LP gaps only
     assert [r["lex"] for r in empty["rows"]] == [None, None] and problems(runtime, empty) == []
     m = macros.runtime(summary, speed, settings, [UTI, ROAD]).macros

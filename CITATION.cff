@@ -14,11 +14,14 @@ keywords:
   - directly-follows graph
   - mixed-integer linear programming
 preferred-citation:
-  type: unpublished
+  type: article
   authors:
     - family-names: Kluza
       given-names: Krzysztof
       affiliation: "AGH University of Krakow"
   title: "Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget–frequency frontier"
-  status: submitted
-  notes: "Manuscript submitted for publication"
+  year: 2026
+  status: preprint
+  doi: "10.48550/arXiv.2612.40797"
+  url: "https://arxiv.org/abs/2612.40797"
+  notes: "arXiv:2612.40797, submitted for publication"

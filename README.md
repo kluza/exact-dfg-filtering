@@ -4,7 +4,8 @@ Exact models for filtering directly-follows graphs (DFGs), and the pipeline that
 every number, table and figure of the article
 
 > K. Kluza. *Exact sound edge filtering of directly-follows graphs for process mining: heuristic
-> gaps and the budget–frequency frontier.* Manuscript submitted for publication.
+> gaps and the budget–frequency frontier.* Preprint, arXiv:2612.40797, 2026, submitted for
+> publication. https://arxiv.org/abs/2612.40797
 
 The article compares the five filtering heuristics of Chapela-Campa et al. [1] with certified
 optima of the same problem: the smallest sound DFG that keeps every activity on a path from the
